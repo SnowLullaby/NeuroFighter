@@ -1,0 +1,11 @@
+              precision    recall  f1-score   support
+
+        REST       0.67      0.39      0.49      2580
+   LEFT_HAND       0.20      0.29      0.23       712
+  RIGHT_HAND       0.21      0.23      0.22       674
+  BOTH_HANDS       0.24      0.39      0.30       715
+   BOTH_FEET       0.17      0.24      0.20       671
+
+    accuracy                           0.34      5352
+   macro avg       0.30      0.31      0.29      5352
+weighted avg       0.43      0.34      0.36      5352

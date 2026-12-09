@@ -1,0 +1,1663 @@
+[
+  {
+    "subject": 81,
+    "validation": 0.5646087666522028,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9785714285714284,
+      "val": 0.5646087666522028
+    }
+  },
+  {
+    "subject": 45,
+    "validation": 0.5611070999756448,
+    "model": {
+      "mode": "rest",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8964285714285716,
+      "val": 0.5611070999756448
+    }
+  },
+  {
+    "subject": 29,
+    "validation": 0.556409309357029,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9357142857142856,
+      "val": 0.556409309357029
+    }
+  },
+  {
+    "subject": 69,
+    "validation": 0.5466801166710554,
+    "model": {
+      "mode": "rest",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8678571428571429,
+      "val": 0.5466801166710554
+    }
+  },
+  {
+    "subject": 103,
+    "validation": 0.46529846910805334,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9928571428571429,
+      "val": 0.46529846910805334
+    }
+  },
+  {
+    "subject": 72,
+    "validation": 0.4612131035209782,
+    "model": {
+      "mode": "rest",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.7607142857142858,
+      "val": 0.4612131035209782
+    }
+  },
+  {
+    "subject": 25,
+    "validation": 0.45616060245802237,
+    "model": {
+      "mode": "rest",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.7178571428571429,
+      "val": 0.45616060245802237
+    }
+  },
+  {
+    "subject": 35,
+    "validation": 0.45181296598322457,
+    "model": {
+      "mode": "rest",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8071428571428572,
+      "val": 0.45181296598322457
+    }
+  },
+  {
+    "subject": 42,
+    "validation": 0.4348387936172178,
+    "model": {
+      "mode": "raw",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.7464285714285714,
+      "val": 0.4348387936172178
+    }
+  },
+  {
+    "subject": 54,
+    "validation": 0.43024657130611815,
+    "model": {
+      "mode": "raw",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.875,
+      "val": 0.43024657130611815
+    }
+  },
+  {
+    "subject": 62,
+    "validation": 0.42434606700074706,
+    "model": {
+      "mode": "raw",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8857142857142856,
+      "val": 0.42434606700074706
+    }
+  },
+  {
+    "subject": 7,
+    "validation": 0.41894449665831246,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8535714285714286,
+      "val": 0.41894449665831246
+    }
+  },
+  {
+    "subject": 85,
+    "validation": 0.4188524590163934,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8821428571428571,
+      "val": 0.4188524590163934
+    }
+  },
+  {
+    "subject": 34,
+    "validation": 0.4177880184331797,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9392857142857143,
+      "val": 0.4177880184331797
+    }
+  },
+  {
+    "subject": 49,
+    "validation": 0.41230035906483165,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9142857142857143,
+      "val": 0.41230035906483165
+    }
+  },
+  {
+    "subject": 61,
+    "validation": 0.4122292626728111,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8928571428571429,
+      "val": 0.4122292626728111
+    }
+  },
+  {
+    "subject": 23,
+    "validation": 0.410336077507616,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9714285714285715,
+      "val": 0.410336077507616
+    }
+  },
+  {
+    "subject": 51,
+    "validation": 0.39541218637992837,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9785714285714284,
+      "val": 0.39541218637992837
+    }
+  },
+  {
+    "subject": 17,
+    "validation": 0.39469962370015255,
+    "model": {
+      "mode": "raw",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.7571428571428571,
+      "val": 0.39469962370015255
+    }
+  },
+  {
+    "subject": 86,
+    "validation": 0.38674928842504747,
+    "model": {
+      "mode": "raw",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.6071428571428571,
+      "val": 0.38674928842504747
+    }
+  },
+  {
+    "subject": 16,
+    "validation": 0.38335342333654776,
+    "model": {
+      "mode": "raw",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8785714285714284,
+      "val": 0.38335342333654776
+    }
+  },
+  {
+    "subject": 102,
+    "validation": 0.38276497695852535,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9857142857142858,
+      "val": 0.38276497695852535
+    }
+  },
+  {
+    "subject": 15,
+    "validation": 0.3819427680931356,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9285714285714285,
+      "val": 0.3819427680931356
+    }
+  },
+  {
+    "subject": 93,
+    "validation": 0.37857574094923424,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9928571428571429,
+      "val": 0.37857574094923424
+    }
+  },
+  {
+    "subject": 48,
+    "validation": 0.37456551214100825,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "logcov",
+      "components": null,
+      "classifier": "lda",
+      "train": 1.0,
+      "val": 0.37456551214100825
+    }
+  },
+  {
+    "subject": 50,
+    "validation": 0.373041596457049,
+    "model": {
+      "mode": "raw",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8642857142857142,
+      "val": 0.373041596457049
+    }
+  },
+  {
+    "subject": 8,
+    "validation": 0.37154826958105647,
+    "model": {
+      "mode": "raw",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9035714285714285,
+      "val": 0.37154826958105647
+    }
+  },
+  {
+    "subject": 59,
+    "validation": 0.36442765648476916,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8571428571428571,
+      "val": 0.36442765648476916
+    }
+  },
+  {
+    "subject": 13,
+    "validation": 0.3625314564394416,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9714285714285715,
+      "val": 0.3625314564394416
+    }
+  },
+  {
+    "subject": 70,
+    "validation": 0.36205031351514694,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9,
+      "val": 0.36205031351514694
+    }
+  },
+  {
+    "subject": 73,
+    "validation": 0.3597798259088582,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 1.0,
+      "val": 0.3597798259088582
+    }
+  },
+  {
+    "subject": 30,
+    "validation": 0.3588479262672811,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8071428571428572,
+      "val": 0.3588479262672811
+    }
+  },
+  {
+    "subject": 1,
+    "validation": 0.35458940431011116,
+    "model": {
+      "mode": "rest",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.7857142857142858,
+      "val": 0.35458940431011116
+    }
+  },
+  {
+    "subject": 44,
+    "validation": 0.35234905525756927,
+    "model": {
+      "mode": "rest",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8607142857142858,
+      "val": 0.35234905525756927
+    }
+  },
+  {
+    "subject": 21,
+    "validation": 0.3516666666666667,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "logcov",
+      "components": null,
+      "classifier": "lda",
+      "train": 1.0,
+      "val": 0.3516666666666667
+    }
+  },
+  {
+    "subject": 68,
+    "validation": 0.35153433557452596,
+    "model": {
+      "mode": "raw",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9,
+      "val": 0.35153433557452596
+    }
+  },
+  {
+    "subject": 20,
+    "validation": 0.3507266606757845,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9857142857142858,
+      "val": 0.3507266606757845
+    }
+  },
+  {
+    "subject": 75,
+    "validation": 0.35046426320191343,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 1.0,
+      "val": 0.35046426320191343
+    }
+  },
+  {
+    "subject": 14,
+    "validation": 0.3501457194899818,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9785714285714284,
+      "val": 0.3501457194899818
+    }
+  },
+  {
+    "subject": 36,
+    "validation": 0.34978183170236277,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9321428571428572,
+      "val": 0.34978183170236277
+    }
+  },
+  {
+    "subject": 41,
+    "validation": 0.34788018433179724,
+    "model": {
+      "mode": "rest",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9,
+      "val": 0.34788018433179724
+    }
+  },
+  {
+    "subject": 4,
+    "validation": 0.34682457409193185,
+    "model": {
+      "mode": "rest",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9,
+      "val": 0.34682457409193185
+    }
+  },
+  {
+    "subject": 46,
+    "validation": 0.34679547491039425,
+    "model": {
+      "mode": "raw",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.95,
+      "val": 0.34679547491039425
+    }
+  },
+  {
+    "subject": 12,
+    "validation": 0.3458087909510282,
+    "model": {
+      "mode": "raw",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8821428571428573,
+      "val": 0.3458087909510282
+    }
+  },
+  {
+    "subject": 33,
+    "validation": 0.34396128696498873,
+    "model": {
+      "mode": "raw",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.7535714285714286,
+      "val": 0.34396128696498873
+    }
+  },
+  {
+    "subject": 2,
+    "validation": 0.3420301843916425,
+    "model": {
+      "mode": "raw",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.7035714285714285,
+      "val": 0.3420301843916425
+    }
+  },
+  {
+    "subject": 31,
+    "validation": 0.33701275045537343,
+    "model": {
+      "mode": "rest",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.75,
+      "val": 0.33701275045537343
+    }
+  },
+  {
+    "subject": 9,
+    "validation": 0.33622930448820776,
+    "model": {
+      "mode": "raw",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8821428571428571,
+      "val": 0.33622930448820776
+    }
+  },
+  {
+    "subject": 32,
+    "validation": 0.3351674284578696,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9857142857142858,
+      "val": 0.3351674284578696
+    }
+  },
+  {
+    "subject": 43,
+    "validation": 0.332468095972901,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9785714285714284,
+      "val": 0.332468095972901
+    }
+  },
+  {
+    "subject": 71,
+    "validation": 0.3321398024018992,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "logcov",
+      "components": null,
+      "classifier": "lda",
+      "train": 1.0,
+      "val": 0.3321398024018992
+    }
+  },
+  {
+    "subject": 22,
+    "validation": 0.3305902777777777,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8321428571428571,
+      "val": 0.3305902777777777
+    }
+  },
+  {
+    "subject": 106,
+    "validation": 0.33030573677125397,
+    "model": {
+      "mode": "raw",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9035714285714285,
+      "val": 0.33030573677125397
+    }
+  },
+  {
+    "subject": 89,
+    "validation": 0.32665778578110544,
+    "model": {
+      "mode": "rest",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8857142857142858,
+      "val": 0.32665778578110544
+    }
+  },
+  {
+    "subject": 52,
+    "validation": 0.32632058287795995,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9857142857142858,
+      "val": 0.32632058287795995
+    }
+  },
+  {
+    "subject": 55,
+    "validation": 0.3253660398585664,
+    "model": {
+      "mode": "rest",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8142857142857143,
+      "val": 0.3253660398585664
+    }
+  },
+  {
+    "subject": 90,
+    "validation": 0.32138886790393933,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9714285714285713,
+      "val": 0.32138886790393933
+    }
+  },
+  {
+    "subject": 76,
+    "validation": 0.31939068100358425,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9857142857142858,
+      "val": 0.31939068100358425
+    }
+  },
+  {
+    "subject": 64,
+    "validation": 0.3163799283154122,
+    "model": {
+      "mode": "raw",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8392857142857142,
+      "val": 0.3163799283154122
+    }
+  },
+  {
+    "subject": 10,
+    "validation": 0.3146128047873156,
+    "model": {
+      "mode": "rest",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8428571428571429,
+      "val": 0.3146128047873156
+    }
+  },
+  {
+    "subject": 83,
+    "validation": 0.3123751876876877,
+    "model": {
+      "mode": "raw",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8035714285714285,
+      "val": 0.3123751876876877
+    }
+  },
+  {
+    "subject": 28,
+    "validation": 0.30419285919717326,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 1.0,
+      "val": 0.30419285919717326
+    }
+  },
+  {
+    "subject": 109,
+    "validation": 0.3029605662257875,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9,
+      "val": 0.3029605662257875
+    }
+  },
+  {
+    "subject": 65,
+    "validation": 0.3016097689075631,
+    "model": {
+      "mode": "rest",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9321428571428572,
+      "val": 0.3016097689075631
+    }
+  },
+  {
+    "subject": 84,
+    "validation": 0.2986734154264562,
+    "model": {
+      "mode": "rest",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8892857142857142,
+      "val": 0.2986734154264562
+    }
+  },
+  {
+    "subject": 100,
+    "validation": 0.2975607287449392,
+    "model": {
+      "mode": "raw",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8695652173913043,
+      "val": 0.2975607287449392
+    }
+  },
+  {
+    "subject": 19,
+    "validation": 0.2967152844744455,
+    "model": {
+      "mode": "rest",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.7785714285714286,
+      "val": 0.2967152844744455
+    }
+  },
+  {
+    "subject": 91,
+    "validation": 0.29221575885774725,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 1.0,
+      "val": 0.29221575885774725
+    }
+  },
+  {
+    "subject": 11,
+    "validation": 0.29198084460944834,
+    "model": {
+      "mode": "raw",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8928571428571429,
+      "val": 0.29198084460944834
+    }
+  },
+  {
+    "subject": 74,
+    "validation": 0.28737327188940087,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9214285714285715,
+      "val": 0.28737327188940087
+    }
+  },
+  {
+    "subject": 24,
+    "validation": 0.2859799600251999,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8964285714285714,
+      "val": 0.2859799600251999
+    }
+  },
+  {
+    "subject": 104,
+    "validation": 0.2843089038894246,
+    "model": {
+      "mode": "raw",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9071428571428573,
+      "val": 0.2843089038894246
+    }
+  },
+  {
+    "subject": 57,
+    "validation": 0.28341123949579833,
+    "model": {
+      "mode": "raw",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8857142857142858,
+      "val": 0.28341123949579833
+    }
+  },
+  {
+    "subject": 58,
+    "validation": 0.2822520284815367,
+    "model": {
+      "mode": "raw",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.7821428571428573,
+      "val": 0.2822520284815367
+    }
+  },
+  {
+    "subject": 26,
+    "validation": 0.27634402121504337,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9928571428571429,
+      "val": 0.27634402121504337
+    }
+  },
+  {
+    "subject": 82,
+    "validation": 0.2760638789596943,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9857142857142858,
+      "val": 0.2760638789596943
+    }
+  },
+  {
+    "subject": 60,
+    "validation": 0.2750930713374721,
+    "model": {
+      "mode": "raw",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.75,
+      "val": 0.2750930713374721
+    }
+  },
+  {
+    "subject": 99,
+    "validation": 0.27406193078324226,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.6642857142857143,
+      "val": 0.27406193078324226
+    }
+  },
+  {
+    "subject": 96,
+    "validation": 0.27166170634920633,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8785714285714284,
+      "val": 0.27166170634920633
+    }
+  },
+  {
+    "subject": 105,
+    "validation": 0.27128428693881923,
+    "model": {
+      "mode": "raw",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.85,
+      "val": 0.27128428693881923
+    }
+  },
+  {
+    "subject": 5,
+    "validation": 0.2671526780992672,
+    "model": {
+      "mode": "raw",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8714285714285716,
+      "val": 0.2671526780992672
+    }
+  },
+  {
+    "subject": 80,
+    "validation": 0.26696062384058156,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 1.0,
+      "val": 0.26696062384058156
+    }
+  },
+  {
+    "subject": 67,
+    "validation": 0.265165823071693,
+    "model": {
+      "mode": "rest",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8321428571428571,
+      "val": 0.265165823071693
+    }
+  },
+  {
+    "subject": 95,
+    "validation": 0.2648611111111111,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8928571428571429,
+      "val": 0.2648611111111111
+    }
+  },
+  {
+    "subject": 107,
+    "validation": 0.2640972222222222,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.875,
+      "val": 0.2640972222222222
+    }
+  },
+  {
+    "subject": 66,
+    "validation": 0.2636172385620915,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.7678571428571429,
+      "val": 0.2636172385620915
+    }
+  },
+  {
+    "subject": 18,
+    "validation": 0.26154113469819446,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9928571428571429,
+      "val": 0.26154113469819446
+    }
+  },
+  {
+    "subject": 94,
+    "validation": 0.2608583788706739,
+    "model": {
+      "mode": "raw",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8821428571428571,
+      "val": 0.2608583788706739
+    }
+  },
+  {
+    "subject": 108,
+    "validation": 0.2607633838695098,
+    "model": {
+      "mode": "rest",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8142857142857143,
+      "val": 0.2607633838695098
+    }
+  },
+  {
+    "subject": 87,
+    "validation": 0.2598866923818708,
+    "model": {
+      "mode": "rest",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8571428571428571,
+      "val": 0.2598866923818708
+    }
+  },
+  {
+    "subject": 40,
+    "validation": 0.2593533277933066,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8392857142857142,
+      "val": 0.2593533277933066
+    }
+  },
+  {
+    "subject": 39,
+    "validation": 0.25899174164920497,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9928571428571429,
+      "val": 0.25899174164920497
+    }
+  },
+  {
+    "subject": 3,
+    "validation": 0.25791445572809,
+    "model": {
+      "mode": "raw",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8892857142857142,
+      "val": 0.25791445572809
+    }
+  },
+  {
+    "subject": 101,
+    "validation": 0.25774305555555554,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8607142857142858,
+      "val": 0.25774305555555554
+    }
+  },
+  {
+    "subject": 53,
+    "validation": 0.24704918032786888,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9428571428571428,
+      "val": 0.24704918032786888
+    }
+  },
+  {
+    "subject": 63,
+    "validation": 0.2413712096860602,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8178571428571428,
+      "val": 0.2413712096860602
+    }
+  },
+  {
+    "subject": 56,
+    "validation": 0.24102003642987252,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.875,
+      "val": 0.24102003642987252
+    }
+  },
+  {
+    "subject": 98,
+    "validation": 0.24062854121024402,
+    "model": {
+      "mode": "raw",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.7928571428571429,
+      "val": 0.24062854121024402
+    }
+  },
+  {
+    "subject": 78,
+    "validation": 0.2370311521244252,
+    "model": {
+      "mode": "rest",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.775,
+      "val": 0.2370311521244252
+    }
+  },
+  {
+    "subject": 79,
+    "validation": 0.23688813025210081,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "logcov",
+      "components": null,
+      "classifier": "lda",
+      "train": 1.0,
+      "val": 0.23688813025210081
+    }
+  },
+  {
+    "subject": 27,
+    "validation": 0.23411038207928275,
+    "model": {
+      "mode": "raw",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8678571428571429,
+      "val": 0.23411038207928275
+    }
+  },
+  {
+    "subject": 97,
+    "validation": 0.23333009277209574,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9,
+      "val": 0.23333009277209574
+    }
+  },
+  {
+    "subject": 37,
+    "validation": 0.23260199240986718,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9428571428571428,
+      "val": 0.23260199240986718
+    }
+  },
+  {
+    "subject": 77,
+    "validation": 0.22612206525479928,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8785714285714284,
+      "val": 0.22612206525479928
+    }
+  },
+  {
+    "subject": 47,
+    "validation": 0.2194899817850638,
+    "model": {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.9928571428571429,
+      "val": 0.2194899817850638
+    }
+  },
+  {
+    "subject": 38,
+    "validation": 0.21765505779255118,
+    "model": {
+      "mode": "rest",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.875,
+      "val": 0.21765505779255118
+    }
+  },
+  {
+    "subject": 6,
+    "validation": 0.2162864956533696,
+    "model": {
+      "mode": "rest",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.8821428571428571,
+      "val": 0.2162864956533696
+    }
+  }
+]

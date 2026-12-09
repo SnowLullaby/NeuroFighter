@@ -1,0 +1,4502 @@
+{
+  "train": [
+    {
+      "file": "data\\S001\\S001R04.edf",
+      "name": "S001R04.edf",
+      "sha256": "3d161f88e1c00632585287d2ce584c2bc0f08862438eb255ea8723e00fac693d",
+      "subject": 1,
+      "windows": 58
+    },
+    {
+      "file": "data\\S001\\S001R06.edf",
+      "name": "S001R06.edf",
+      "sha256": "5369364f2c4e81ca141679d6dd2ba6ece61c7eb53d7fae31241b308876e1b6b3",
+      "subject": 1,
+      "windows": 58
+    },
+    {
+      "file": "data\\S001\\S001R08.edf",
+      "name": "S001R08.edf",
+      "sha256": "358fb5189220725141968ae285fbe9e3f36210b834ffba71d940af308e3aca68",
+      "subject": 1,
+      "windows": 58
+    },
+    {
+      "file": "data\\S001\\S001R10.edf",
+      "name": "S001R10.edf",
+      "sha256": "20de1c7746c2349d16bda5e9f1b0ac7b7ad1581102a2e30dd2ac422696f62fb1",
+      "subject": 1,
+      "windows": 58
+    },
+    {
+      "file": "data\\S001\\S001R12.edf",
+      "name": "S001R12.edf",
+      "sha256": "2b281c9b687b4c4176e83251d74743721f2d6ebd76656a972a3b9c44d9d88cd5",
+      "subject": 1,
+      "windows": 58
+    },
+    {
+      "file": "data\\S001\\S001R14.edf",
+      "name": "S001R14.edf",
+      "sha256": "2110c48e3106898e3dbca47e39b330637afd3d3b8bc2da3ba1e44f4ac1118137",
+      "subject": 1,
+      "windows": 58
+    },
+    {
+      "file": "data\\S002\\S002R04.edf",
+      "name": "S002R04.edf",
+      "sha256": "fcd37831378c411d50c223d97ffbc00949be2271d093f1d8e56bbe7c02bd1539",
+      "subject": 2,
+      "windows": 57
+    },
+    {
+      "file": "data\\S002\\S002R06.edf",
+      "name": "S002R06.edf",
+      "sha256": "08b07a8495a51ddca66a91fcc1275651f2d3e6b0a7a56711f06769b4ecbb8d53",
+      "subject": 2,
+      "windows": 57
+    },
+    {
+      "file": "data\\S002\\S002R08.edf",
+      "name": "S002R08.edf",
+      "sha256": "02d64941f6bcd1635bc7dd187a9553331b73933e9771f4e7c59249dfc5632c5a",
+      "subject": 2,
+      "windows": 57
+    },
+    {
+      "file": "data\\S002\\S002R10.edf",
+      "name": "S002R10.edf",
+      "sha256": "817961f28a7acfebc45c664f1a9e40dcf4a8e1e1e51dc089062d7e3e2cef44e9",
+      "subject": 2,
+      "windows": 57
+    },
+    {
+      "file": "data\\S002\\S002R12.edf",
+      "name": "S002R12.edf",
+      "sha256": "a3d166b23375942a5ccf352924f7766f0ca9cfd1bac7951175e710d978f5239f",
+      "subject": 2,
+      "windows": 57
+    },
+    {
+      "file": "data\\S002\\S002R14.edf",
+      "name": "S002R14.edf",
+      "sha256": "21e20c72ae3f52cc95f6fd6d4b5b958e28fc85bc0d3886f494de97a82c2aa24d",
+      "subject": 2,
+      "windows": 57
+    },
+    {
+      "file": "data\\S003\\S003R04.edf",
+      "name": "S003R04.edf",
+      "sha256": "7d0732eea963488a53153835524e55c2b68220b0a0c7c5be99e535a9f5367e7f",
+      "subject": 3,
+      "windows": 58
+    },
+    {
+      "file": "data\\S003\\S003R06.edf",
+      "name": "S003R06.edf",
+      "sha256": "8d48a46397416bbea19eb6b97474aaade72029364231202295bbda805ed79c97",
+      "subject": 3,
+      "windows": 58
+    },
+    {
+      "file": "data\\S003\\S003R08.edf",
+      "name": "S003R08.edf",
+      "sha256": "0f50978bb972e693b8c758a9223a2d9fa35c7f117226391090bcc32a83ce765d",
+      "subject": 3,
+      "windows": 58
+    },
+    {
+      "file": "data\\S003\\S003R10.edf",
+      "name": "S003R10.edf",
+      "sha256": "99429f0075f59216a10b75eea4029a7ded7bccec34d17100b08a55770cf1f014",
+      "subject": 3,
+      "windows": 58
+    },
+    {
+      "file": "data\\S003\\S003R12.edf",
+      "name": "S003R12.edf",
+      "sha256": "bbf7137bfa7905724741e95359fa090439d4422c07bdba16c792acb09ebd6421",
+      "subject": 3,
+      "windows": 58
+    },
+    {
+      "file": "data\\S003\\S003R14.edf",
+      "name": "S003R14.edf",
+      "sha256": "c80a7a0fab93074cdead76450b49ba8d27b7183f1baa406daf5207d2c1825194",
+      "subject": 3,
+      "windows": 58
+    },
+    {
+      "file": "data\\S004\\S004R04.edf",
+      "name": "S004R04.edf",
+      "sha256": "c9ddf0294961f0b877192a2479802b9c6c88403682a17b5ad679fd6485aa6f59",
+      "subject": 4,
+      "windows": 57
+    },
+    {
+      "file": "data\\S004\\S004R06.edf",
+      "name": "S004R06.edf",
+      "sha256": "2d9afd10462b0dc93c07e605ce6dd49ddf42c856c843a18a8236cbf08c9af7fa",
+      "subject": 4,
+      "windows": 57
+    },
+    {
+      "file": "data\\S004\\S004R08.edf",
+      "name": "S004R08.edf",
+      "sha256": "1ab5909b183413283a7ea76e35311a68a4688558f0044b9faab3987291cbdb92",
+      "subject": 4,
+      "windows": 57
+    },
+    {
+      "file": "data\\S004\\S004R10.edf",
+      "name": "S004R10.edf",
+      "sha256": "8f8034251a5bc4bf8dd8ecc1869da6ffd9e61bb9d9f8a4ae0df9003d72d40e9f",
+      "subject": 4,
+      "windows": 57
+    },
+    {
+      "file": "data\\S004\\S004R12.edf",
+      "name": "S004R12.edf",
+      "sha256": "c44b7be0464d86be4d460ec66432869b7b3e8dcaa2067af02d6e772abf5c11de",
+      "subject": 4,
+      "windows": 57
+    },
+    {
+      "file": "data\\S004\\S004R14.edf",
+      "name": "S004R14.edf",
+      "sha256": "06a3c88276f1db76214f8b1068878add45b22836327fe6b95d0231d415cce752",
+      "subject": 4,
+      "windows": 57
+    },
+    {
+      "file": "data\\S005\\S005R04.edf",
+      "name": "S005R04.edf",
+      "sha256": "956d0857b17b040955fee9b2384f818f85bfb02248c387d9aa7930c42934ca0c",
+      "subject": 5,
+      "windows": 57
+    },
+    {
+      "file": "data\\S005\\S005R06.edf",
+      "name": "S005R06.edf",
+      "sha256": "07260f0bc56394b88fc506823779ebaf9e0b6ab6286608b010900155a4d206dc",
+      "subject": 5,
+      "windows": 57
+    },
+    {
+      "file": "data\\S005\\S005R08.edf",
+      "name": "S005R08.edf",
+      "sha256": "eeed6c328ee256dd2c20d1808e05819bed4ce56b8de1c57914ded00565b6b7bc",
+      "subject": 5,
+      "windows": 57
+    },
+    {
+      "file": "data\\S005\\S005R10.edf",
+      "name": "S005R10.edf",
+      "sha256": "a5721f5a8229799b6323e26f5f2fa149c121ff87d4ba73b30fe9280602aee140",
+      "subject": 5,
+      "windows": 57
+    },
+    {
+      "file": "data\\S005\\S005R12.edf",
+      "name": "S005R12.edf",
+      "sha256": "dfaf07c8ecc583b07363485596258e66a75fb33169496c62918c6dd0803814ce",
+      "subject": 5,
+      "windows": 57
+    },
+    {
+      "file": "data\\S005\\S005R14.edf",
+      "name": "S005R14.edf",
+      "sha256": "77d5b9b1f03074e96c0e42234f57363272fa90501661cbe038bd387f3ce922e0",
+      "subject": 5,
+      "windows": 57
+    },
+    {
+      "file": "data\\S006\\S006R04.edf",
+      "name": "S006R04.edf",
+      "sha256": "4bd532bb728e1f2ed2afc0a5c162830a07465b6a4a58e105d1316c6ff1921f3b",
+      "subject": 6,
+      "windows": 57
+    },
+    {
+      "file": "data\\S006\\S006R06.edf",
+      "name": "S006R06.edf",
+      "sha256": "fc5e1cc21df8b1de6a63fe1a063db27d14ac882d6105057c9d4f924365730a4d",
+      "subject": 6,
+      "windows": 57
+    },
+    {
+      "file": "data\\S006\\S006R08.edf",
+      "name": "S006R08.edf",
+      "sha256": "006e55ec16590f5f5b9230ac53a2f8fd0660960fa7b4b512ff61f8f7e2f8714e",
+      "subject": 6,
+      "windows": 57
+    },
+    {
+      "file": "data\\S006\\S006R10.edf",
+      "name": "S006R10.edf",
+      "sha256": "d4a1d432d4c703decce7f7ce0a6d7c05a030fd19f562fe2be52d4c581ca24365",
+      "subject": 6,
+      "windows": 57
+    },
+    {
+      "file": "data\\S006\\S006R12.edf",
+      "name": "S006R12.edf",
+      "sha256": "296b5cb14549098dc55ee047cc9ff63faccf480e432b94797ff73cc7209b7353",
+      "subject": 6,
+      "windows": 57
+    },
+    {
+      "file": "data\\S006\\S006R14.edf",
+      "name": "S006R14.edf",
+      "sha256": "4fb5946ed7a29268af9b1770db80d4c6a3dbeacab4be573b6da9c095b8a5e68b",
+      "subject": 6,
+      "windows": 57
+    },
+    {
+      "file": "data\\S007\\S007R04.edf",
+      "name": "S007R04.edf",
+      "sha256": "3b31e50c4a5ebbb25459b1ebdf802b7ca86010857637580aacd53067350553a6",
+      "subject": 7,
+      "windows": 58
+    },
+    {
+      "file": "data\\S007\\S007R06.edf",
+      "name": "S007R06.edf",
+      "sha256": "9f6e8d2367dd2965fe71380ad6d42c94e13848d589516fda86fa0eb93481998e",
+      "subject": 7,
+      "windows": 58
+    },
+    {
+      "file": "data\\S007\\S007R08.edf",
+      "name": "S007R08.edf",
+      "sha256": "fa8cfc38727e908be4626cf82b19533f7a761f102319696e53e4ee2d61b1092b",
+      "subject": 7,
+      "windows": 58
+    },
+    {
+      "file": "data\\S007\\S007R10.edf",
+      "name": "S007R10.edf",
+      "sha256": "acd9571b0a6b1f864807e556d09d913592d1eff978e7469bb68a9fefed62e172",
+      "subject": 7,
+      "windows": 58
+    },
+    {
+      "file": "data\\S007\\S007R12.edf",
+      "name": "S007R12.edf",
+      "sha256": "70cd3287d6b4821661521954206f86dde9f5e62904edd76cc0cf1d03fe112df3",
+      "subject": 7,
+      "windows": 58
+    },
+    {
+      "file": "data\\S007\\S007R14.edf",
+      "name": "S007R14.edf",
+      "sha256": "d6245b9bf35efde8522982146138e2f03fc352217579cb0c8f4d83eedd7d8c9c",
+      "subject": 7,
+      "windows": 58
+    },
+    {
+      "file": "data\\S008\\S008R04.edf",
+      "name": "S008R04.edf",
+      "sha256": "034a26131e1425e6374a459e5887b1f831f7bfdb101a3658d2cd07620cf2c06b",
+      "subject": 8,
+      "windows": 57
+    },
+    {
+      "file": "data\\S008\\S008R06.edf",
+      "name": "S008R06.edf",
+      "sha256": "c2afadf0b5cbc8764825fbe26ae358df677c46ce44c6e8622e4fa3d47d6abb14",
+      "subject": 8,
+      "windows": 57
+    },
+    {
+      "file": "data\\S008\\S008R08.edf",
+      "name": "S008R08.edf",
+      "sha256": "534c25b65a4fa68afe29a5c0272a686ac474e638c86521b177660d888401f374",
+      "subject": 8,
+      "windows": 57
+    },
+    {
+      "file": "data\\S008\\S008R10.edf",
+      "name": "S008R10.edf",
+      "sha256": "6a7934c18466078caf899f724cf13b665d98e41fac9d978d9521f89021e0377c",
+      "subject": 8,
+      "windows": 57
+    },
+    {
+      "file": "data\\S008\\S008R12.edf",
+      "name": "S008R12.edf",
+      "sha256": "ddced4ba4dc801313554039823fa1826d0dd52648f87a5ee5ada8e9cdd0678c8",
+      "subject": 8,
+      "windows": 57
+    },
+    {
+      "file": "data\\S008\\S008R14.edf",
+      "name": "S008R14.edf",
+      "sha256": "19c943fb32f7749b7e37d8765f84a3bbf76c4ac7ea48ff29fa074322ebcad885",
+      "subject": 8,
+      "windows": 57
+    },
+    {
+      "file": "data\\S009\\S009R04.edf",
+      "name": "S009R04.edf",
+      "sha256": "705f53460954e465e7a6ef45bd1f64e675548c08e9238dfb1f448713f9e559f8",
+      "subject": 9,
+      "windows": 57
+    },
+    {
+      "file": "data\\S009\\S009R06.edf",
+      "name": "S009R06.edf",
+      "sha256": "c6665f0c93288610a0f3cc379edb8064072e7b276722358912a76e899bd6b194",
+      "subject": 9,
+      "windows": 57
+    },
+    {
+      "file": "data\\S009\\S009R08.edf",
+      "name": "S009R08.edf",
+      "sha256": "a8121c688ffca3db1d3b1f61dd53d6636ac91763cd2269b39636c65dfc6e4fe2",
+      "subject": 9,
+      "windows": 57
+    },
+    {
+      "file": "data\\S009\\S009R10.edf",
+      "name": "S009R10.edf",
+      "sha256": "eeeeb3a1fad45ab52993a7696c8f86b0f4cb7de3aa68a62cb2b1379fe87b4084",
+      "subject": 9,
+      "windows": 57
+    },
+    {
+      "file": "data\\S009\\S009R12.edf",
+      "name": "S009R12.edf",
+      "sha256": "0c3f9700d6bfd8a8dd797803d61b80852688709011e5863f4e13e9ec3948191f",
+      "subject": 9,
+      "windows": 57
+    },
+    {
+      "file": "data\\S009\\S009R14.edf",
+      "name": "S009R14.edf",
+      "sha256": "e9ffb381cf76880a63c95ffe80106e9339a290f1fa9632e7575515b4900a820b",
+      "subject": 9,
+      "windows": 57
+    },
+    {
+      "file": "data\\S010\\S010R04.edf",
+      "name": "S010R04.edf",
+      "sha256": "8e68b22936cbcb7f84ed8ff037cb4a99f01064589d181c8056dbef06c1c7159b",
+      "subject": 10,
+      "windows": 57
+    },
+    {
+      "file": "data\\S010\\S010R06.edf",
+      "name": "S010R06.edf",
+      "sha256": "5f5c213f1f7db4bdb52d8d54e8074d7f5e73655b1e040d41a7916d3d0a00b666",
+      "subject": 10,
+      "windows": 57
+    },
+    {
+      "file": "data\\S010\\S010R08.edf",
+      "name": "S010R08.edf",
+      "sha256": "b468e77d0c8a73377b4510220c6be95bdefd572f6ed5c4b5f539c9dc0bdef485",
+      "subject": 10,
+      "windows": 57
+    },
+    {
+      "file": "data\\S010\\S010R10.edf",
+      "name": "S010R10.edf",
+      "sha256": "693b0d9240095c01eb8ec5b2d0b3887cfbb8fbfeb85a04076b79c297b5b7d42c",
+      "subject": 10,
+      "windows": 57
+    },
+    {
+      "file": "data\\S010\\S010R12.edf",
+      "name": "S010R12.edf",
+      "sha256": "0983609a12e6fd9b3ae99fd6968938ec5a3b012948894602233a65b720ac3975",
+      "subject": 10,
+      "windows": 57
+    },
+    {
+      "file": "data\\S010\\S010R14.edf",
+      "name": "S010R14.edf",
+      "sha256": "138893d950405102e1536365290ac15255688eaab181170afbd5178e6714ae2e",
+      "subject": 10,
+      "windows": 57
+    },
+    {
+      "file": "data\\S011\\S011R04.edf",
+      "name": "S011R04.edf",
+      "sha256": "072b75496dd935be460bc8ac9c3bf2d1fdcdb62f32ffb552955319abcb24cfe9",
+      "subject": 11,
+      "windows": 57
+    },
+    {
+      "file": "data\\S011\\S011R06.edf",
+      "name": "S011R06.edf",
+      "sha256": "05e960ac5207e35af7dc1fe492b78c7f473340aa88a6639a8e9d711d27c80270",
+      "subject": 11,
+      "windows": 57
+    },
+    {
+      "file": "data\\S011\\S011R08.edf",
+      "name": "S011R08.edf",
+      "sha256": "70b05e696e9faff6566cabda58b9144e1cd8ca3b16e04178309b22ef7bb612b7",
+      "subject": 11,
+      "windows": 57
+    },
+    {
+      "file": "data\\S011\\S011R10.edf",
+      "name": "S011R10.edf",
+      "sha256": "f3941502e7692576978f24c14c837b07e760fb94cdc65f2358790375d5537d87",
+      "subject": 11,
+      "windows": 57
+    },
+    {
+      "file": "data\\S011\\S011R12.edf",
+      "name": "S011R12.edf",
+      "sha256": "9034d085bc01c1c738d80a48fdc43059f88c13d587b5de1c59d4a85ecd194ccb",
+      "subject": 11,
+      "windows": 57
+    },
+    {
+      "file": "data\\S011\\S011R14.edf",
+      "name": "S011R14.edf",
+      "sha256": "ba4007cd1ab12e9f87fb8a0d158b55e9b236cf29190db21709482290a05adbb9",
+      "subject": 11,
+      "windows": 57
+    },
+    {
+      "file": "data\\S012\\S012R04.edf",
+      "name": "S012R04.edf",
+      "sha256": "974d6c7558c8d8ee48449bf9a1f40cda596febb6365e69e8e65c2d952644017e",
+      "subject": 12,
+      "windows": 57
+    },
+    {
+      "file": "data\\S012\\S012R06.edf",
+      "name": "S012R06.edf",
+      "sha256": "fe617707aa63e902238e4de12cd8ec22c55822d05d09f60bccab9d08ac53055a",
+      "subject": 12,
+      "windows": 57
+    },
+    {
+      "file": "data\\S012\\S012R08.edf",
+      "name": "S012R08.edf",
+      "sha256": "5d7d13ad211f615a21db64c3a4dbc8ff4ef10dc3f777b8e6441d8942e8d40336",
+      "subject": 12,
+      "windows": 57
+    },
+    {
+      "file": "data\\S012\\S012R10.edf",
+      "name": "S012R10.edf",
+      "sha256": "f70b4292ae24574f7f4835ae89e7d5fc6350c26d0d8da86b347ea0bf4956a17a",
+      "subject": 12,
+      "windows": 57
+    },
+    {
+      "file": "data\\S012\\S012R12.edf",
+      "name": "S012R12.edf",
+      "sha256": "2b76c97a6cbc894a85a4f54385997b6aa07d3e9ec040ec1adf61a310b26f5caa",
+      "subject": 12,
+      "windows": 57
+    },
+    {
+      "file": "data\\S012\\S012R14.edf",
+      "name": "S012R14.edf",
+      "sha256": "e1b65406fcdf9107d1cb5ec813b7dac9a074a212172d1f79fc403304125900ff",
+      "subject": 12,
+      "windows": 57
+    },
+    {
+      "file": "data\\S013\\S013R04.edf",
+      "name": "S013R04.edf",
+      "sha256": "796eb8df7d12b32e6ebbfb6756e527217c7b59a282735eb782dd50f5f16c39c8",
+      "subject": 13,
+      "windows": 57
+    },
+    {
+      "file": "data\\S013\\S013R06.edf",
+      "name": "S013R06.edf",
+      "sha256": "2e615fe7a657d7047f4fbe789b66968dbde9394c16cdb9d0995f1c0d376a94a6",
+      "subject": 13,
+      "windows": 57
+    },
+    {
+      "file": "data\\S013\\S013R08.edf",
+      "name": "S013R08.edf",
+      "sha256": "dac533ea38aaa6c7505565059a5a8e19825702e68f5d27f47edd11cff0035736",
+      "subject": 13,
+      "windows": 57
+    },
+    {
+      "file": "data\\S013\\S013R10.edf",
+      "name": "S013R10.edf",
+      "sha256": "14c0536c6a2bbc572cf7b4b7e128aa2f1bd5b3a65e84a16184fd4b382609459d",
+      "subject": 13,
+      "windows": 57
+    },
+    {
+      "file": "data\\S013\\S013R12.edf",
+      "name": "S013R12.edf",
+      "sha256": "5a4d97f54f5769fb61a64854d46108b2554f1013f0e664810746911f69ea241d",
+      "subject": 13,
+      "windows": 57
+    },
+    {
+      "file": "data\\S013\\S013R14.edf",
+      "name": "S013R14.edf",
+      "sha256": "ebdbc2b8c8d86022a8f285bf4b42674364d91cc46eecc1e1abc04043ef12c17b",
+      "subject": 13,
+      "windows": 57
+    },
+    {
+      "file": "data\\S014\\S014R04.edf",
+      "name": "S014R04.edf",
+      "sha256": "7e443b4a4bb000506137ffd79eae9fd915a282f4c6c5aac71ad8b8612072227d",
+      "subject": 14,
+      "windows": 57
+    },
+    {
+      "file": "data\\S014\\S014R06.edf",
+      "name": "S014R06.edf",
+      "sha256": "2effc21654d198aa9b98432717d66111358ee5795b929bb4c433d5d9ab066e97",
+      "subject": 14,
+      "windows": 57
+    },
+    {
+      "file": "data\\S014\\S014R08.edf",
+      "name": "S014R08.edf",
+      "sha256": "a63bc896da7b0fa302c3c3b0ad53a4c54f1a35fd1f66bebb2cedc81cbabc9320",
+      "subject": 14,
+      "windows": 57
+    },
+    {
+      "file": "data\\S014\\S014R10.edf",
+      "name": "S014R10.edf",
+      "sha256": "c0fdc474a78421cc6048a9c8dfc8cafa8424dd4379135b60d68a77c4ee0b2b6a",
+      "subject": 14,
+      "windows": 57
+    },
+    {
+      "file": "data\\S014\\S014R12.edf",
+      "name": "S014R12.edf",
+      "sha256": "e6ef184a364734f2cc0fce314c93ffa545660a89567475f56ddd979a2d0fbc39",
+      "subject": 14,
+      "windows": 57
+    },
+    {
+      "file": "data\\S014\\S014R14.edf",
+      "name": "S014R14.edf",
+      "sha256": "dc0139288de0668975cfde05cce9663a186ba1b2ccb3fce71fbd4bbbb206b5ba",
+      "subject": 14,
+      "windows": 57
+    },
+    {
+      "file": "data\\S015\\S015R04.edf",
+      "name": "S015R04.edf",
+      "sha256": "1721d4a066e0c28221877d0f9e7da2402bdd924a532f5f19261c429def061273",
+      "subject": 15,
+      "windows": 57
+    },
+    {
+      "file": "data\\S015\\S015R06.edf",
+      "name": "S015R06.edf",
+      "sha256": "705c63ec04c0f9096cc6b4f32eec0bcea9a0bfa8d01aed7494b67a487e014afe",
+      "subject": 15,
+      "windows": 57
+    },
+    {
+      "file": "data\\S015\\S015R08.edf",
+      "name": "S015R08.edf",
+      "sha256": "70e4dcfa5bb501007b4a502fb1ac6975128fb316de67eb825f8eee00cba9377f",
+      "subject": 15,
+      "windows": 57
+    },
+    {
+      "file": "data\\S015\\S015R10.edf",
+      "name": "S015R10.edf",
+      "sha256": "67233630176aa19faa4133355be20476cc8f571d9327943b9d35a73ecb96f519",
+      "subject": 15,
+      "windows": 57
+    },
+    {
+      "file": "data\\S015\\S015R12.edf",
+      "name": "S015R12.edf",
+      "sha256": "a5e56adba75340447849c46eb049b39799ee98d68133357741c6980f8f60c54a",
+      "subject": 15,
+      "windows": 57
+    },
+    {
+      "file": "data\\S015\\S015R14.edf",
+      "name": "S015R14.edf",
+      "sha256": "3f57b464e13807f30aacbfc2f6780bc02bf8faecea883725683177416503c875",
+      "subject": 15,
+      "windows": 57
+    },
+    {
+      "file": "data\\S016\\S016R04.edf",
+      "name": "S016R04.edf",
+      "sha256": "501fdb3cc2fb504d2948e7ce665c81e828612cf1af80a0b964b34a13803a4d6b",
+      "subject": 16,
+      "windows": 57
+    },
+    {
+      "file": "data\\S016\\S016R06.edf",
+      "name": "S016R06.edf",
+      "sha256": "8ff4a1d19384bffce8524194507bdb42946fa06da83bdb75518c9a23f9677876",
+      "subject": 16,
+      "windows": 57
+    },
+    {
+      "file": "data\\S016\\S016R08.edf",
+      "name": "S016R08.edf",
+      "sha256": "c7d59291f3d037e25c672da1bf0c202f63b7913a0f72401cb73f27deddb5ac24",
+      "subject": 16,
+      "windows": 57
+    },
+    {
+      "file": "data\\S016\\S016R10.edf",
+      "name": "S016R10.edf",
+      "sha256": "dd359a54e0811d4a08e82284cc251e1ce193f365079578f18d006cf7f1e3919c",
+      "subject": 16,
+      "windows": 57
+    },
+    {
+      "file": "data\\S016\\S016R12.edf",
+      "name": "S016R12.edf",
+      "sha256": "f4e5942da16ca0992db7884a42d0b2a16bad648fc4bbd483f2954a93ca48a931",
+      "subject": 16,
+      "windows": 57
+    },
+    {
+      "file": "data\\S016\\S016R14.edf",
+      "name": "S016R14.edf",
+      "sha256": "80dafefa87cba873be315c21c9bc805c9f3c57b50cb9d0efa9a5b8b71037b1c7",
+      "subject": 16,
+      "windows": 57
+    },
+    {
+      "file": "data\\S017\\S017R04.edf",
+      "name": "S017R04.edf",
+      "sha256": "9d13376473bae5b868c07fefde7d4ec465573b393a4831b0142a26812e5b6bf7",
+      "subject": 17,
+      "windows": 57
+    },
+    {
+      "file": "data\\S017\\S017R06.edf",
+      "name": "S017R06.edf",
+      "sha256": "0e32de926757e1a493c3df6d85955c30e0b45b0caa7f1ddac2a4cb483257891e",
+      "subject": 17,
+      "windows": 57
+    },
+    {
+      "file": "data\\S017\\S017R08.edf",
+      "name": "S017R08.edf",
+      "sha256": "902e30ad95dd3786fa3d3e0532743edf049850536cf773974fb9fbe3f4475da5",
+      "subject": 17,
+      "windows": 57
+    },
+    {
+      "file": "data\\S017\\S017R10.edf",
+      "name": "S017R10.edf",
+      "sha256": "1cb81c247ff4d726beca43e0bd37d6ff1aacf0d0c63068c6d389af327a86484b",
+      "subject": 17,
+      "windows": 57
+    },
+    {
+      "file": "data\\S017\\S017R12.edf",
+      "name": "S017R12.edf",
+      "sha256": "ffb8ee6f01d5b12337052ee1eb9e1caccade52937b6999d34925e90634d5b82e",
+      "subject": 17,
+      "windows": 57
+    },
+    {
+      "file": "data\\S017\\S017R14.edf",
+      "name": "S017R14.edf",
+      "sha256": "f95cb81454f050fc58c4d2bcb7698526e5a6cef17b157e601ec1d4abb96eb3ea",
+      "subject": 17,
+      "windows": 57
+    },
+    {
+      "file": "data\\S018\\S018R04.edf",
+      "name": "S018R04.edf",
+      "sha256": "0b726bfd4ce56c9fa7417f84f52759c40eb7cd326f06a25374034c199f5fd8bf",
+      "subject": 18,
+      "windows": 57
+    },
+    {
+      "file": "data\\S018\\S018R06.edf",
+      "name": "S018R06.edf",
+      "sha256": "c63f23d980060ac721c705567e65603808dffd0af32391c6e2528072bdaf3cec",
+      "subject": 18,
+      "windows": 57
+    },
+    {
+      "file": "data\\S018\\S018R08.edf",
+      "name": "S018R08.edf",
+      "sha256": "b417c65a63c4b70f7eedc81ad11f8b5c067be5143d343a250d9397050ec5e27e",
+      "subject": 18,
+      "windows": 57
+    },
+    {
+      "file": "data\\S018\\S018R10.edf",
+      "name": "S018R10.edf",
+      "sha256": "de1322a24dc7d95c29d64d91488cb1cf3ea30aa5953c7fbc80b1fa42d4ab44f2",
+      "subject": 18,
+      "windows": 57
+    },
+    {
+      "file": "data\\S018\\S018R12.edf",
+      "name": "S018R12.edf",
+      "sha256": "50b4e74957541c9f1f2161ec3665b58b247727b50ed9284f1d173b9b77d1feef",
+      "subject": 18,
+      "windows": 57
+    },
+    {
+      "file": "data\\S018\\S018R14.edf",
+      "name": "S018R14.edf",
+      "sha256": "33e7d70d1b51cb549dbe2785e85414e3c82b039c4dbfb71be40c2bcd48136dcc",
+      "subject": 18,
+      "windows": 57
+    },
+    {
+      "file": "data\\S019\\S019R04.edf",
+      "name": "S019R04.edf",
+      "sha256": "97eda5477ba1fa369a3718b332a0d5ce6a71e37b5153d6472d65b430103a3d06",
+      "subject": 19,
+      "windows": 57
+    },
+    {
+      "file": "data\\S019\\S019R06.edf",
+      "name": "S019R06.edf",
+      "sha256": "1b0ad7d85228488fe95410bcb88108d41cd8bc2f9b078cf8c0641ed1e8656f42",
+      "subject": 19,
+      "windows": 57
+    },
+    {
+      "file": "data\\S019\\S019R08.edf",
+      "name": "S019R08.edf",
+      "sha256": "ae16abeb147d185bf9bd6e1ceff37d95f73fa2b3d03561225a35447d72cc8020",
+      "subject": 19,
+      "windows": 57
+    },
+    {
+      "file": "data\\S019\\S019R10.edf",
+      "name": "S019R10.edf",
+      "sha256": "809a866319f3dca5bc549d4ed8bb36a891ba270d4aee23950cb5e85c2819fdbe",
+      "subject": 19,
+      "windows": 57
+    },
+    {
+      "file": "data\\S019\\S019R12.edf",
+      "name": "S019R12.edf",
+      "sha256": "a3c4942a316f2cc431aaa358288b3c8f55fffa7b832ebca26705f68f007983ea",
+      "subject": 19,
+      "windows": 57
+    },
+    {
+      "file": "data\\S019\\S019R14.edf",
+      "name": "S019R14.edf",
+      "sha256": "f1c4268a5d230b83417494012193d3511dd8d4de5930a9ebbb03ad2e26a75dd2",
+      "subject": 19,
+      "windows": 57
+    },
+    {
+      "file": "data\\S020\\S020R04.edf",
+      "name": "S020R04.edf",
+      "sha256": "3ff2fd30d246987573897d429b8a6c51cca3f1ea4cfcf8815c49e1f6f6512013",
+      "subject": 20,
+      "windows": 57
+    },
+    {
+      "file": "data\\S020\\S020R06.edf",
+      "name": "S020R06.edf",
+      "sha256": "6e127745b2b1031bb274f72063b954a79b584163e17c964aa8e859c878498145",
+      "subject": 20,
+      "windows": 57
+    },
+    {
+      "file": "data\\S020\\S020R08.edf",
+      "name": "S020R08.edf",
+      "sha256": "05314b692cd4c103071ed616e36f7dec96116f2b5251e0912a35d65782ae9205",
+      "subject": 20,
+      "windows": 57
+    },
+    {
+      "file": "data\\S020\\S020R10.edf",
+      "name": "S020R10.edf",
+      "sha256": "aef44481a6fe1a8e732450ef594b3167bca2fbd01bb23a29d7ec79a670f0a658",
+      "subject": 20,
+      "windows": 57
+    },
+    {
+      "file": "data\\S020\\S020R12.edf",
+      "name": "S020R12.edf",
+      "sha256": "63ef2b1452fe4a93a84c501f10fc35a234d87eece20f0b563b373229b9b8ae7d",
+      "subject": 20,
+      "windows": 57
+    },
+    {
+      "file": "data\\S020\\S020R14.edf",
+      "name": "S020R14.edf",
+      "sha256": "1d9a26f8c38886fa4d700deb86100e56df958b2507875f45adbac7c98de15ed8",
+      "subject": 20,
+      "windows": 57
+    },
+    {
+      "file": "data\\S021\\S021R04.edf",
+      "name": "S021R04.edf",
+      "sha256": "9481518d6a0b086d782ba17e78fe12575500ce3c7f25071f29adc5eae093c863",
+      "subject": 21,
+      "windows": 58
+    },
+    {
+      "file": "data\\S021\\S021R06.edf",
+      "name": "S021R06.edf",
+      "sha256": "6b27c8a6782a213bc37bd0ef13c156699a8087107b6bb8893f24c526cba684c2",
+      "subject": 21,
+      "windows": 58
+    },
+    {
+      "file": "data\\S021\\S021R08.edf",
+      "name": "S021R08.edf",
+      "sha256": "8abd01e9b2a9c563469beac4d632727d9b341438b93aea76258ea180de2ac6e5",
+      "subject": 21,
+      "windows": 58
+    },
+    {
+      "file": "data\\S021\\S021R10.edf",
+      "name": "S021R10.edf",
+      "sha256": "6e5ea8c53bba188385f86ae619dfe3282679deba4e651ca46ee1c91c06b2c9b1",
+      "subject": 21,
+      "windows": 58
+    },
+    {
+      "file": "data\\S021\\S021R12.edf",
+      "name": "S021R12.edf",
+      "sha256": "326023193bc901b74d1fcd5e7a88f064643a41842fef121fa031d9f628cbf3ea",
+      "subject": 21,
+      "windows": 58
+    },
+    {
+      "file": "data\\S021\\S021R14.edf",
+      "name": "S021R14.edf",
+      "sha256": "76c2f56b68c08ee48dd151faf5d10d432421ecb33a938ca9b440adeed546015d",
+      "subject": 21,
+      "windows": 58
+    },
+    {
+      "file": "data\\S022\\S022R04.edf",
+      "name": "S022R04.edf",
+      "sha256": "d2f48578f30b4edea2e138e74854a09e36887f8833a3e0f48cb2346ead82b201",
+      "subject": 22,
+      "windows": 58
+    },
+    {
+      "file": "data\\S022\\S022R06.edf",
+      "name": "S022R06.edf",
+      "sha256": "0133a61ecfdfbd3dbb8c0d678076d9f67836b6fa90c34e35369cce7d4854914a",
+      "subject": 22,
+      "windows": 58
+    },
+    {
+      "file": "data\\S022\\S022R08.edf",
+      "name": "S022R08.edf",
+      "sha256": "8f890909113d536152b987caff0d70c73468b0332dca478783e665598697367a",
+      "subject": 22,
+      "windows": 58
+    },
+    {
+      "file": "data\\S022\\S022R10.edf",
+      "name": "S022R10.edf",
+      "sha256": "4162c067a5d3b1bacd9614234baa0af9a75c269926de688c50227c39567ea49e",
+      "subject": 22,
+      "windows": 58
+    },
+    {
+      "file": "data\\S022\\S022R12.edf",
+      "name": "S022R12.edf",
+      "sha256": "46f0835897374fdc2dbc634bc4c16a61cd03a4ca25506cf923b922629b07674d",
+      "subject": 22,
+      "windows": 58
+    },
+    {
+      "file": "data\\S022\\S022R14.edf",
+      "name": "S022R14.edf",
+      "sha256": "115ee66ec70617c149079edb9a5e823b1b218a885f5a80b56f754ad745a632b0",
+      "subject": 22,
+      "windows": 58
+    },
+    {
+      "file": "data\\S023\\S023R04.edf",
+      "name": "S023R04.edf",
+      "sha256": "16ebfe43b2510115dbf1b15a00a429cfbd6b3a1443c2bed08e6755282e06f3c2",
+      "subject": 23,
+      "windows": 57
+    },
+    {
+      "file": "data\\S023\\S023R06.edf",
+      "name": "S023R06.edf",
+      "sha256": "2b903a9f5bd0ce741321e887274e5114d81a4138fd61a7baabacd83b630b4dd6",
+      "subject": 23,
+      "windows": 57
+    },
+    {
+      "file": "data\\S023\\S023R08.edf",
+      "name": "S023R08.edf",
+      "sha256": "70f7e8d4af5500e2114eea7db8c50d7c4b822fbd7c92c8907018e3aa094f4ffc",
+      "subject": 23,
+      "windows": 57
+    },
+    {
+      "file": "data\\S023\\S023R10.edf",
+      "name": "S023R10.edf",
+      "sha256": "402074b10f0e8689441f60a53e8439a80c43ba456f0cfe245a84d1fc27c3fe1f",
+      "subject": 23,
+      "windows": 57
+    },
+    {
+      "file": "data\\S023\\S023R12.edf",
+      "name": "S023R12.edf",
+      "sha256": "366faf95b5e6142e8c6cd9b55da2005533b199983ef0599d73d1535179e7ca5b",
+      "subject": 23,
+      "windows": 57
+    },
+    {
+      "file": "data\\S023\\S023R14.edf",
+      "name": "S023R14.edf",
+      "sha256": "6d8ac157a1c9559c29aaefdead7748e0853a3eacc54e7b855b97e17653a4c53c",
+      "subject": 23,
+      "windows": 57
+    },
+    {
+      "file": "data\\S024\\S024R04.edf",
+      "name": "S024R04.edf",
+      "sha256": "fe32b65b90079a307b05c42602aa66b3c79e09726ce9457e1d95242b102c6ba1",
+      "subject": 24,
+      "windows": 57
+    },
+    {
+      "file": "data\\S024\\S024R06.edf",
+      "name": "S024R06.edf",
+      "sha256": "f4553ab40c7b8334a61f1f880d9cad635af87210fb59de6ab5b84ec79af0c296",
+      "subject": 24,
+      "windows": 57
+    },
+    {
+      "file": "data\\S024\\S024R08.edf",
+      "name": "S024R08.edf",
+      "sha256": "863899a80ad93a9ed8871be3bb775f8e74bf777dbf7a2c3da50e1433ceb3b50c",
+      "subject": 24,
+      "windows": 57
+    },
+    {
+      "file": "data\\S024\\S024R10.edf",
+      "name": "S024R10.edf",
+      "sha256": "ef34765f73a46e40ee2c59acc9a15d308765da781da11ce01197ee6e21f41c0f",
+      "subject": 24,
+      "windows": 57
+    },
+    {
+      "file": "data\\S024\\S024R12.edf",
+      "name": "S024R12.edf",
+      "sha256": "f6287534159e552ed194cd1e3d44719e5ac162691779fd1a6fa3ae535cc036df",
+      "subject": 24,
+      "windows": 57
+    },
+    {
+      "file": "data\\S024\\S024R14.edf",
+      "name": "S024R14.edf",
+      "sha256": "774fb0c7d2bd28ab25364a1761d042725081a1ccb77f7dbd80d6b32be18252bd",
+      "subject": 24,
+      "windows": 57
+    },
+    {
+      "file": "data\\S025\\S025R04.edf",
+      "name": "S025R04.edf",
+      "sha256": "25ee02ebfe5c2b2a652a295835d7a4da653c5e6b390084b7c78a4daa64336381",
+      "subject": 25,
+      "windows": 57
+    },
+    {
+      "file": "data\\S025\\S025R06.edf",
+      "name": "S025R06.edf",
+      "sha256": "f11f802c5ed1087c08cab562ae165fa0eec1c13fce7a203427e210c0940dabab",
+      "subject": 25,
+      "windows": 57
+    },
+    {
+      "file": "data\\S025\\S025R08.edf",
+      "name": "S025R08.edf",
+      "sha256": "eca94875e6b247b85ee541ccca3118d259132e96212fcd059ccc943f48c2dd56",
+      "subject": 25,
+      "windows": 57
+    },
+    {
+      "file": "data\\S025\\S025R10.edf",
+      "name": "S025R10.edf",
+      "sha256": "93c2e8893122eae1ea5c83f02f08c54847b6dde32814ef1c7b0d390d3a2d3f0c",
+      "subject": 25,
+      "windows": 57
+    },
+    {
+      "file": "data\\S025\\S025R12.edf",
+      "name": "S025R12.edf",
+      "sha256": "94a0c6cb21c67381221fdf364c8eadd17ce3b70021c579d0721c22d04c6d2523",
+      "subject": 25,
+      "windows": 57
+    },
+    {
+      "file": "data\\S025\\S025R14.edf",
+      "name": "S025R14.edf",
+      "sha256": "470766d1886c2c43076606110cc79b995808717abd7c109419ac8cb9924ce6dd",
+      "subject": 25,
+      "windows": 57
+    },
+    {
+      "file": "data\\S026\\S026R04.edf",
+      "name": "S026R04.edf",
+      "sha256": "1e6bb923f94a3b28354244ea4302d213e1656bb309fe3b3ab069e9dc0b2d62ea",
+      "subject": 26,
+      "windows": 57
+    },
+    {
+      "file": "data\\S026\\S026R06.edf",
+      "name": "S026R06.edf",
+      "sha256": "3866938781e7784301ba3a0f61e753f4fe0b5117a787c61e1f7b5e5c30c0000c",
+      "subject": 26,
+      "windows": 57
+    },
+    {
+      "file": "data\\S026\\S026R08.edf",
+      "name": "S026R08.edf",
+      "sha256": "2c035db71fdf3615a23be361328ff9e9017feb97c097b49a4f6c8aff2c36f1d8",
+      "subject": 26,
+      "windows": 57
+    },
+    {
+      "file": "data\\S026\\S026R10.edf",
+      "name": "S026R10.edf",
+      "sha256": "b8ee20e9711cc6deae83ca355a3665616d61d0114c263db49138230a71189eb3",
+      "subject": 26,
+      "windows": 57
+    },
+    {
+      "file": "data\\S026\\S026R12.edf",
+      "name": "S026R12.edf",
+      "sha256": "681a772c11bbdd917acbf081308f8854c972afb4bf8a05d50fdef1b1c86feff2",
+      "subject": 26,
+      "windows": 57
+    },
+    {
+      "file": "data\\S026\\S026R14.edf",
+      "name": "S026R14.edf",
+      "sha256": "829b319606b77a21a3c7a4a3906e2c6f2301ae1f6b0d1003c6f3d4eb41297f27",
+      "subject": 26,
+      "windows": 57
+    },
+    {
+      "file": "data\\S027\\S027R04.edf",
+      "name": "S027R04.edf",
+      "sha256": "4089acd89834f5aae1ea194c2d42b469b3dff95700554dbb4f0da68e91d94d48",
+      "subject": 27,
+      "windows": 57
+    },
+    {
+      "file": "data\\S027\\S027R06.edf",
+      "name": "S027R06.edf",
+      "sha256": "ca8bce6ff67b1815190481926ed96c73dbf0dbde4a2cab4f1545be725d04d685",
+      "subject": 27,
+      "windows": 57
+    },
+    {
+      "file": "data\\S027\\S027R08.edf",
+      "name": "S027R08.edf",
+      "sha256": "bb50d3febb694639ff3d90cedae79d6f9531f4d6824919ebcc843254acc8cd96",
+      "subject": 27,
+      "windows": 57
+    },
+    {
+      "file": "data\\S027\\S027R10.edf",
+      "name": "S027R10.edf",
+      "sha256": "9fab75ae533d35878ef06a2e8ec6c623fcad251511a8c2dc81df8c332603b707",
+      "subject": 27,
+      "windows": 57
+    },
+    {
+      "file": "data\\S027\\S027R12.edf",
+      "name": "S027R12.edf",
+      "sha256": "d782cd20eb82862f4bb6f74f4fbd507ff2610480f581ccbc6ab885a60be94ac6",
+      "subject": 27,
+      "windows": 57
+    },
+    {
+      "file": "data\\S027\\S027R14.edf",
+      "name": "S027R14.edf",
+      "sha256": "3035250ffd4e397cf1475df74263c66af7e2e9e04bad3319de9f92ebde448745",
+      "subject": 27,
+      "windows": 57
+    },
+    {
+      "file": "data\\S028\\S028R04.edf",
+      "name": "S028R04.edf",
+      "sha256": "deee0e2e89467831f8d6d6ad4b142bbe5ffcf79a1e4dc993e1a52b5face5604a",
+      "subject": 28,
+      "windows": 57
+    },
+    {
+      "file": "data\\S028\\S028R06.edf",
+      "name": "S028R06.edf",
+      "sha256": "04ad2d3a29a0f76a5f8840940bf87fbdcf6acb5d95c677e5bd69b2d259053d3d",
+      "subject": 28,
+      "windows": 57
+    },
+    {
+      "file": "data\\S028\\S028R08.edf",
+      "name": "S028R08.edf",
+      "sha256": "f4faed4d95f419e54b95e5232155fa77af1a1a0a739bdc12b3bdfc6edb5f0a79",
+      "subject": 28,
+      "windows": 57
+    },
+    {
+      "file": "data\\S028\\S028R10.edf",
+      "name": "S028R10.edf",
+      "sha256": "d6eca0c406b75892a351c65d108546d27ed2d51fd31c0967427fa6115f6097a1",
+      "subject": 28,
+      "windows": 57
+    },
+    {
+      "file": "data\\S028\\S028R12.edf",
+      "name": "S028R12.edf",
+      "sha256": "ce460f08c9ece9756e66c7e413e565d106676c865bd9a4fe6aa19097ff693bf7",
+      "subject": 28,
+      "windows": 57
+    },
+    {
+      "file": "data\\S028\\S028R14.edf",
+      "name": "S028R14.edf",
+      "sha256": "3a2732e2965c9d8a56c1244bba7640b688177b6d2a13e7da4e3d934d25e00db9",
+      "subject": 28,
+      "windows": 57
+    },
+    {
+      "file": "data\\S029\\S029R04.edf",
+      "name": "S029R04.edf",
+      "sha256": "4674f7e44919af804dfd99a38004f6b9ae62b21eacd61ca389df55aa18a00f01",
+      "subject": 29,
+      "windows": 55
+    },
+    {
+      "file": "data\\S029\\S029R06.edf",
+      "name": "S029R06.edf",
+      "sha256": "0ca802caa9950b5277730fad8b5e8afb0363b0df99dfebe2a7c8a0229e6d2760",
+      "subject": 29,
+      "windows": 55
+    },
+    {
+      "file": "data\\S029\\S029R08.edf",
+      "name": "S029R08.edf",
+      "sha256": "a77d299e99458745c7010d023698208f6b0d56cd5f2a74628688d08a600df781",
+      "subject": 29,
+      "windows": 55
+    },
+    {
+      "file": "data\\S029\\S029R10.edf",
+      "name": "S029R10.edf",
+      "sha256": "86340bf35f707ee4194c4440a5bbdc1938b885f2ae0bb425cd3f37a82d352133",
+      "subject": 29,
+      "windows": 55
+    },
+    {
+      "file": "data\\S029\\S029R12.edf",
+      "name": "S029R12.edf",
+      "sha256": "9d01ce9be2230b87a47050e0fcdbbfde4ff10144b9466fd286b618e59a81473a",
+      "subject": 29,
+      "windows": 55
+    },
+    {
+      "file": "data\\S029\\S029R14.edf",
+      "name": "S029R14.edf",
+      "sha256": "de0767217b8a403b9670e09ae75d301bfca1e31c4c08cef8678091a038ed9fc2",
+      "subject": 29,
+      "windows": 55
+    },
+    {
+      "file": "data\\S030\\S030R04.edf",
+      "name": "S030R04.edf",
+      "sha256": "41305848c93a818493e0bbfb965d01433bdce1b48e9ea1b355e88e08f5c20f20",
+      "subject": 30,
+      "windows": 55
+    },
+    {
+      "file": "data\\S030\\S030R06.edf",
+      "name": "S030R06.edf",
+      "sha256": "15b136ad592e0f6fd705ac06588ad6bc300c1b6adbbf5a1437ff6a6fdb2be046",
+      "subject": 30,
+      "windows": 55
+    },
+    {
+      "file": "data\\S030\\S030R08.edf",
+      "name": "S030R08.edf",
+      "sha256": "6d4742bae0754084c96a1b14ff6430203b9d71b619fe9b33b420aa3d6fb83d28",
+      "subject": 30,
+      "windows": 55
+    },
+    {
+      "file": "data\\S030\\S030R10.edf",
+      "name": "S030R10.edf",
+      "sha256": "ebd59f99c05f284e1cae773c3d00622d45b137e388951b566d8dc3d48ccfafa7",
+      "subject": 30,
+      "windows": 55
+    },
+    {
+      "file": "data\\S030\\S030R12.edf",
+      "name": "S030R12.edf",
+      "sha256": "c1e5ffc5f0876254f77021f0a478bb374e1ef3c1388f8e90694e984aa085ac90",
+      "subject": 30,
+      "windows": 55
+    },
+    {
+      "file": "data\\S030\\S030R14.edf",
+      "name": "S030R14.edf",
+      "sha256": "569adaf14287ac5944c1492ed853d934f1b7e44f1bb89297fdacb0071f81e110",
+      "subject": 30,
+      "windows": 55
+    },
+    {
+      "file": "data\\S031\\S031R04.edf",
+      "name": "S031R04.edf",
+      "sha256": "514a2b800313549f00e927f8f322eac9a381b715b8728b835f0986fa4f7d5096",
+      "subject": 31,
+      "windows": 57
+    },
+    {
+      "file": "data\\S031\\S031R06.edf",
+      "name": "S031R06.edf",
+      "sha256": "ac5b92e882911bc3d4c5d1410a9baca5282536cbe1d183f6333b8fbf9ce8ab54",
+      "subject": 31,
+      "windows": 57
+    },
+    {
+      "file": "data\\S031\\S031R08.edf",
+      "name": "S031R08.edf",
+      "sha256": "b4cc77950c0f364cceb1ab55559a40c3ffe7a5b2fd5146a8ffa0243a35897e6a",
+      "subject": 31,
+      "windows": 57
+    },
+    {
+      "file": "data\\S031\\S031R10.edf",
+      "name": "S031R10.edf",
+      "sha256": "0967dba784038babf1459f8afb6a1b6ae57e51e591a8d84896d5c81736fd4a18",
+      "subject": 31,
+      "windows": 57
+    },
+    {
+      "file": "data\\S031\\S031R12.edf",
+      "name": "S031R12.edf",
+      "sha256": "6bfe914504368ce54822eac53598d9d53b251b39b17e9a7090dd64619fcee982",
+      "subject": 31,
+      "windows": 57
+    },
+    {
+      "file": "data\\S031\\S031R14.edf",
+      "name": "S031R14.edf",
+      "sha256": "bf60fcc7c476f9e7b0b23710f0c62edd6ed3364698db305fd76925f052c27f5a",
+      "subject": 31,
+      "windows": 57
+    },
+    {
+      "file": "data\\S032\\S032R04.edf",
+      "name": "S032R04.edf",
+      "sha256": "ae89d2c1dd10b26c8d382ddda0f6681723ab994168d0e94b4051c43d83bce694",
+      "subject": 32,
+      "windows": 58
+    },
+    {
+      "file": "data\\S032\\S032R06.edf",
+      "name": "S032R06.edf",
+      "sha256": "48b8480f6b38c9130c433d907db9b695198d432da837bddc720eb93099bc1ba5",
+      "subject": 32,
+      "windows": 58
+    },
+    {
+      "file": "data\\S032\\S032R08.edf",
+      "name": "S032R08.edf",
+      "sha256": "d707e791b0439e6b0c2401af9bcb90085272a857fa138f2b0c7d9bb20cf638a6",
+      "subject": 32,
+      "windows": 58
+    },
+    {
+      "file": "data\\S032\\S032R10.edf",
+      "name": "S032R10.edf",
+      "sha256": "ad4e5d446db449d64f10910c6aeac448fc258859257cc5e7f3948478985518e7",
+      "subject": 32,
+      "windows": 58
+    },
+    {
+      "file": "data\\S032\\S032R12.edf",
+      "name": "S032R12.edf",
+      "sha256": "86ec0265944349a8e801a96924a33cbf8834197e312cca86a576bc4be4057844",
+      "subject": 32,
+      "windows": 58
+    },
+    {
+      "file": "data\\S032\\S032R14.edf",
+      "name": "S032R14.edf",
+      "sha256": "03dc57e9d57878a08ec8201f903b4c3d7539f3cdce3793088139e6974327f88d",
+      "subject": 32,
+      "windows": 58
+    },
+    {
+      "file": "data\\S033\\S033R04.edf",
+      "name": "S033R04.edf",
+      "sha256": "d4520b8cafbbf03ce8d2159bb727f0f6032c1e9533bbc275f1fa4ddcb9cf135d",
+      "subject": 33,
+      "windows": 57
+    },
+    {
+      "file": "data\\S033\\S033R06.edf",
+      "name": "S033R06.edf",
+      "sha256": "772144edd7d06ab31cc649a6c460e43125e9eb13801064276529899f4b51cf01",
+      "subject": 33,
+      "windows": 57
+    },
+    {
+      "file": "data\\S033\\S033R08.edf",
+      "name": "S033R08.edf",
+      "sha256": "0ee2a5a00463bbc650852de790943bc5af90547bc325bbc65be19e9b16eaf0a1",
+      "subject": 33,
+      "windows": 57
+    },
+    {
+      "file": "data\\S033\\S033R10.edf",
+      "name": "S033R10.edf",
+      "sha256": "3e4a4eea41ce75b89fd2027c06115b30e6ff36ba14906dc6915441faecd4869f",
+      "subject": 33,
+      "windows": 57
+    },
+    {
+      "file": "data\\S033\\S033R12.edf",
+      "name": "S033R12.edf",
+      "sha256": "a2968d5f651e72700096a652c3dd2fd34f51e9c381bef25c329dad3a3e2b319f",
+      "subject": 33,
+      "windows": 57
+    },
+    {
+      "file": "data\\S033\\S033R14.edf",
+      "name": "S033R14.edf",
+      "sha256": "eb372e2cb331dbc63087439c5dd18da0610f4309e68c2297949c897c6a0d6a98",
+      "subject": 33,
+      "windows": 57
+    },
+    {
+      "file": "data\\S034\\S034R04.edf",
+      "name": "S034R04.edf",
+      "sha256": "16500fe53e24fd3683538d894bc85214a41801e172787e68fd7e1dc5a42bb56c",
+      "subject": 34,
+      "windows": 58
+    },
+    {
+      "file": "data\\S034\\S034R06.edf",
+      "name": "S034R06.edf",
+      "sha256": "c801d9aada4694ed376b3b1804003c1c5bec9dff51797504ff0f2b93f9c6a580",
+      "subject": 34,
+      "windows": 55
+    },
+    {
+      "file": "data\\S034\\S034R08.edf",
+      "name": "S034R08.edf",
+      "sha256": "01d92913e2d1f2bd5eba5d16f1ce03a150f6dba999db83a442e4d6a754fd4c44",
+      "subject": 34,
+      "windows": 55
+    },
+    {
+      "file": "data\\S034\\S034R10.edf",
+      "name": "S034R10.edf",
+      "sha256": "9f35f25a3894e5438e2c4673605ba0804c5998e4e75ec1fc5662503f50c77293",
+      "subject": 34,
+      "windows": 55
+    },
+    {
+      "file": "data\\S034\\S034R12.edf",
+      "name": "S034R12.edf",
+      "sha256": "e7e7b75d6af726120e7482462e429a9faab0b1509eee0a73e064f972c4ed9779",
+      "subject": 34,
+      "windows": 55
+    },
+    {
+      "file": "data\\S034\\S034R14.edf",
+      "name": "S034R14.edf",
+      "sha256": "fab8316da4a5398cda818d57bd9db5f016a3c500ae387bac4e65f9c5eedcf1aa",
+      "subject": 34,
+      "windows": 55
+    },
+    {
+      "file": "data\\S035\\S035R04.edf",
+      "name": "S035R04.edf",
+      "sha256": "a8f13980108a70cc3d410ab231588bf76928e51ef9234650be443ae9cb4bfab3",
+      "subject": 35,
+      "windows": 58
+    },
+    {
+      "file": "data\\S035\\S035R06.edf",
+      "name": "S035R06.edf",
+      "sha256": "5324d829c96aca9fe7a0662090dff6b541693e00b782fb3bd07136896a3ddb9f",
+      "subject": 35,
+      "windows": 58
+    },
+    {
+      "file": "data\\S035\\S035R08.edf",
+      "name": "S035R08.edf",
+      "sha256": "ef619d2dc6be970660c2a7ecbff9d084633c3fb023627604283b9606ea7fb668",
+      "subject": 35,
+      "windows": 58
+    },
+    {
+      "file": "data\\S035\\S035R10.edf",
+      "name": "S035R10.edf",
+      "sha256": "dd4df070d8b01f68173410835b3d932f4f9a8779191c0518c0933c38bbadcc94",
+      "subject": 35,
+      "windows": 58
+    },
+    {
+      "file": "data\\S035\\S035R12.edf",
+      "name": "S035R12.edf",
+      "sha256": "2358c7e90652d3c687fbcda65ae4ad4a0faca39dbd736c06ea1d8e20173671dd",
+      "subject": 35,
+      "windows": 58
+    },
+    {
+      "file": "data\\S035\\S035R14.edf",
+      "name": "S035R14.edf",
+      "sha256": "4192067f79a42c47fc73338bca078246f2325f88f5627893efb1a1b5550bcffb",
+      "subject": 35,
+      "windows": 58
+    },
+    {
+      "file": "data\\S036\\S036R04.edf",
+      "name": "S036R04.edf",
+      "sha256": "c4646d8128095e80fbebfd03dd6c77ebb3491fad49f9824c74f3e4861d9a9d04",
+      "subject": 36,
+      "windows": 57
+    },
+    {
+      "file": "data\\S036\\S036R06.edf",
+      "name": "S036R06.edf",
+      "sha256": "116ffdcab798c901b6fb13763417dba611275d4f22c405248f84144cebd33b43",
+      "subject": 36,
+      "windows": 57
+    },
+    {
+      "file": "data\\S036\\S036R08.edf",
+      "name": "S036R08.edf",
+      "sha256": "60ab89e8d0ecba687a40908643caaa4c7f4bf6ef92abb8d5c3c31201315eab2b",
+      "subject": 36,
+      "windows": 57
+    },
+    {
+      "file": "data\\S036\\S036R10.edf",
+      "name": "S036R10.edf",
+      "sha256": "7a675ef450988c75998d3ddca96f3773e611ba79d6aee5c09d51dc63e9a1a246",
+      "subject": 36,
+      "windows": 57
+    },
+    {
+      "file": "data\\S036\\S036R12.edf",
+      "name": "S036R12.edf",
+      "sha256": "ce79efbd62a81e00a6b7e98bbb80e2d8c0c4bf5c23ab1c1a036884044d5978df",
+      "subject": 36,
+      "windows": 57
+    },
+    {
+      "file": "data\\S036\\S036R14.edf",
+      "name": "S036R14.edf",
+      "sha256": "84c2ffe0f52ec16ab7b188b2713173b635a3a8beeecf575d77b118b795e6738d",
+      "subject": 36,
+      "windows": 57
+    },
+    {
+      "file": "data\\S051\\S051R04.edf",
+      "name": "S051R04.edf",
+      "sha256": "f1560c8e23d36805035cbd36496630af7fe2a16d7676b91df7ec8f2d039b2cd8",
+      "subject": 51,
+      "windows": 58
+    },
+    {
+      "file": "data\\S051\\S051R06.edf",
+      "name": "S051R06.edf",
+      "sha256": "40860d44894450c46d5dc9fe2afaf7bac8415cc5345532b7d1c121cb6bdd4cd2",
+      "subject": 51,
+      "windows": 58
+    },
+    {
+      "file": "data\\S051\\S051R08.edf",
+      "name": "S051R08.edf",
+      "sha256": "548006fe57af6638963b64e36efff127e1581c9f27ac932c7d4f318fcd0008ee",
+      "subject": 51,
+      "windows": 58
+    },
+    {
+      "file": "data\\S051\\S051R10.edf",
+      "name": "S051R10.edf",
+      "sha256": "2f1d5ca3ba1b7a9b3d5193db62a36586b29905a2ea42633219befab290cf552a",
+      "subject": 51,
+      "windows": 58
+    },
+    {
+      "file": "data\\S051\\S051R12.edf",
+      "name": "S051R12.edf",
+      "sha256": "a89b20cfa7435430bd00d59a884e1c9afbd5190636c63ad9d65de5917922d986",
+      "subject": 51,
+      "windows": 58
+    },
+    {
+      "file": "data\\S051\\S051R14.edf",
+      "name": "S051R14.edf",
+      "sha256": "1a97ab81c5f3e4ab30c8fc11f6509b81975aa726b214a65f7f17829e25b91b10",
+      "subject": 51,
+      "windows": 58
+    },
+    {
+      "file": "data\\S052\\S052R04.edf",
+      "name": "S052R04.edf",
+      "sha256": "a519ee3e292f1d8317b69f8bf39e3c6ace26dd5084baf5824f8954b42fc2c8c4",
+      "subject": 52,
+      "windows": 57
+    },
+    {
+      "file": "data\\S052\\S052R06.edf",
+      "name": "S052R06.edf",
+      "sha256": "b8e9e0add922295c01a91cc2b88c540dbf8c3076f77d97ffe726fa952442db03",
+      "subject": 52,
+      "windows": 57
+    },
+    {
+      "file": "data\\S052\\S052R08.edf",
+      "name": "S052R08.edf",
+      "sha256": "b9583eccd78acef6f7bbb65318f6b1d3fec1ca88ab6e470cd5f97722635379e8",
+      "subject": 52,
+      "windows": 57
+    },
+    {
+      "file": "data\\S052\\S052R10.edf",
+      "name": "S052R10.edf",
+      "sha256": "4d8eb059c2fe2823ffde762b986df2ac941d7ad761b8006fff1719fd863dac22",
+      "subject": 52,
+      "windows": 57
+    },
+    {
+      "file": "data\\S052\\S052R12.edf",
+      "name": "S052R12.edf",
+      "sha256": "bd07d4c56f8d31a0fef2a31926a98c11104d21e9b127f84b02743cacc9e6eb40",
+      "subject": 52,
+      "windows": 57
+    },
+    {
+      "file": "data\\S052\\S052R14.edf",
+      "name": "S052R14.edf",
+      "sha256": "55a5eec629950b7d895830a3643d3692d47e8509426b2660aaad8798b905a038",
+      "subject": 52,
+      "windows": 57
+    },
+    {
+      "file": "data\\S053\\S053R04.edf",
+      "name": "S053R04.edf",
+      "sha256": "90703ee0a3f4880dfb4bac085c883ce4b0349e7de9d9d4485fae4fb0f2a8d78a",
+      "subject": 53,
+      "windows": 57
+    },
+    {
+      "file": "data\\S053\\S053R06.edf",
+      "name": "S053R06.edf",
+      "sha256": "9151463be662a8961ad6e26b3ac320e1f3fa22792e3a5a48685f1fdea17518e7",
+      "subject": 53,
+      "windows": 57
+    },
+    {
+      "file": "data\\S053\\S053R08.edf",
+      "name": "S053R08.edf",
+      "sha256": "21c33cc1ab60d7d392b99f1a00df4d4d8024db6f46d0e3f55f53e6321eaeefb0",
+      "subject": 53,
+      "windows": 57
+    },
+    {
+      "file": "data\\S053\\S053R10.edf",
+      "name": "S053R10.edf",
+      "sha256": "af5fc64c8dddefe50ae7d3f12b2f31f3ef1f4b3e72dd5972399205e5a37035bc",
+      "subject": 53,
+      "windows": 57
+    },
+    {
+      "file": "data\\S053\\S053R12.edf",
+      "name": "S053R12.edf",
+      "sha256": "d151fcac368e31dbe81495377f734a1c2ed898587696503253e197324c884ed0",
+      "subject": 53,
+      "windows": 57
+    },
+    {
+      "file": "data\\S053\\S053R14.edf",
+      "name": "S053R14.edf",
+      "sha256": "6f555682d43d8e95f69dc2805bd305d253147b28b6641ee038956ee667a96233",
+      "subject": 53,
+      "windows": 57
+    },
+    {
+      "file": "data\\S054\\S054R04.edf",
+      "name": "S054R04.edf",
+      "sha256": "c2caf79d559efa0dbade6c67290c2840a75d9b9266b242286aab64ea048facfc",
+      "subject": 54,
+      "windows": 57
+    },
+    {
+      "file": "data\\S054\\S054R06.edf",
+      "name": "S054R06.edf",
+      "sha256": "b2ec60edb8b8c1a6cea288d328a13b5ebedc3a6d3e9df4ca97f9b2d9de0f5fab",
+      "subject": 54,
+      "windows": 57
+    },
+    {
+      "file": "data\\S054\\S054R08.edf",
+      "name": "S054R08.edf",
+      "sha256": "8fccdcfa00d100148b350b772557a39b8252ceec048da5e0da93e1273cdc8c88",
+      "subject": 54,
+      "windows": 57
+    },
+    {
+      "file": "data\\S054\\S054R10.edf",
+      "name": "S054R10.edf",
+      "sha256": "17828d840d9f134ad5129aa66f8842e267a5c5945126dde28fe4c621d0b61f87",
+      "subject": 54,
+      "windows": 57
+    },
+    {
+      "file": "data\\S054\\S054R12.edf",
+      "name": "S054R12.edf",
+      "sha256": "2e1807664cfff1512a8a9ef5ff105e3a19a6c7ebf30dcc6a321244a46f943cf8",
+      "subject": 54,
+      "windows": 57
+    },
+    {
+      "file": "data\\S054\\S054R14.edf",
+      "name": "S054R14.edf",
+      "sha256": "6c3ea5618b7e8ac1289f042ff45f55cf017f2e76e0512e7fbda0d2c33c3c5e3f",
+      "subject": 54,
+      "windows": 57
+    },
+    {
+      "file": "data\\S055\\S055R04.edf",
+      "name": "S055R04.edf",
+      "sha256": "5626401f88b26ca66d9621f300a98c0fd80bba41438380dddba05111c8721d36",
+      "subject": 55,
+      "windows": 57
+    },
+    {
+      "file": "data\\S055\\S055R06.edf",
+      "name": "S055R06.edf",
+      "sha256": "db7897ba36039a65f10d8197a3947c6c64d9ed478b9ba21a1a443440243a06af",
+      "subject": 55,
+      "windows": 57
+    },
+    {
+      "file": "data\\S055\\S055R08.edf",
+      "name": "S055R08.edf",
+      "sha256": "808e0060198a3c0189860aa2b92b768f1764c4441eee72af3a01d6014dd81176",
+      "subject": 55,
+      "windows": 57
+    },
+    {
+      "file": "data\\S055\\S055R10.edf",
+      "name": "S055R10.edf",
+      "sha256": "6ec12775870d4e1a563ea51f7eca8dc75528bb283e10dfdf9817066afded8ecb",
+      "subject": 55,
+      "windows": 57
+    },
+    {
+      "file": "data\\S055\\S055R12.edf",
+      "name": "S055R12.edf",
+      "sha256": "2e9307c91262be0c77efaebd886f75b7e3c11729a9688cada4b5767e7f7490a1",
+      "subject": 55,
+      "windows": 57
+    },
+    {
+      "file": "data\\S055\\S055R14.edf",
+      "name": "S055R14.edf",
+      "sha256": "e96ddb32c6f99774a78634ee17e2f8da83a84ac51eb2a3de02262bfde2549f30",
+      "subject": 55,
+      "windows": 57
+    },
+    {
+      "file": "data\\S056\\S056R04.edf",
+      "name": "S056R04.edf",
+      "sha256": "a618b25fc7570d8fe836949761a53e9a9a61cad59e99ac53e09bccca78155c14",
+      "subject": 56,
+      "windows": 57
+    },
+    {
+      "file": "data\\S056\\S056R06.edf",
+      "name": "S056R06.edf",
+      "sha256": "6ce8cd28af985d32ab874784e311f06ae0c2fbf0b9ef4817bc0c561bc4abbd0b",
+      "subject": 56,
+      "windows": 57
+    },
+    {
+      "file": "data\\S056\\S056R08.edf",
+      "name": "S056R08.edf",
+      "sha256": "0fa0554aafcc78c38f2e7d65f5941c528d26741194a1eeea8801225c44799db8",
+      "subject": 56,
+      "windows": 57
+    },
+    {
+      "file": "data\\S056\\S056R10.edf",
+      "name": "S056R10.edf",
+      "sha256": "3d4f919505b19d346f4d81a8af960119113de7d69ca04effd0d6756ba7e926bd",
+      "subject": 56,
+      "windows": 57
+    },
+    {
+      "file": "data\\S056\\S056R12.edf",
+      "name": "S056R12.edf",
+      "sha256": "c47457c3baec40f4b7205cd1fdd878ab5855cfe0d32fe00655639101efddd69c",
+      "subject": 56,
+      "windows": 57
+    },
+    {
+      "file": "data\\S056\\S056R14.edf",
+      "name": "S056R14.edf",
+      "sha256": "281285940d65a262d8544c4ce035bd24720fc5bac685d5e557654aa0470afe2a",
+      "subject": 56,
+      "windows": 57
+    },
+    {
+      "file": "data\\S057\\S057R04.edf",
+      "name": "S057R04.edf",
+      "sha256": "53d8515a722509864bd45b148d02730770f540ef56f44cb1e161fdec6978a0a3",
+      "subject": 57,
+      "windows": 58
+    },
+    {
+      "file": "data\\S057\\S057R06.edf",
+      "name": "S057R06.edf",
+      "sha256": "4f03601e2259a409efad3ade660609c937960ef4dfa564c70deab294f5700c9b",
+      "subject": 57,
+      "windows": 58
+    },
+    {
+      "file": "data\\S057\\S057R08.edf",
+      "name": "S057R08.edf",
+      "sha256": "bb2842570aa4a89021f710397914cd810dac010cac428b75173adcc2fbf30a28",
+      "subject": 57,
+      "windows": 58
+    },
+    {
+      "file": "data\\S057\\S057R10.edf",
+      "name": "S057R10.edf",
+      "sha256": "c7c581aa6f0b7d21e348034fc4f22c3ce66ca81533a3b30252c6b8be10f0d5e8",
+      "subject": 57,
+      "windows": 58
+    },
+    {
+      "file": "data\\S057\\S057R12.edf",
+      "name": "S057R12.edf",
+      "sha256": "a893824591d10cd67a04b1273ed436bff4522e14c1d6b6745f2e75348267d7b1",
+      "subject": 57,
+      "windows": 58
+    },
+    {
+      "file": "data\\S057\\S057R14.edf",
+      "name": "S057R14.edf",
+      "sha256": "0994c41b6b5b114b14d85e8af5c4a4cd9d54cee8dacfb780ec922d8af2c59b25",
+      "subject": 57,
+      "windows": 58
+    },
+    {
+      "file": "data\\S058\\S058R04.edf",
+      "name": "S058R04.edf",
+      "sha256": "4e52357fdd5f23f7acff7de83d870b946d3225885ea77b60f2ef6c2f889221d0",
+      "subject": 58,
+      "windows": 57
+    },
+    {
+      "file": "data\\S058\\S058R06.edf",
+      "name": "S058R06.edf",
+      "sha256": "299a82dbf807ad746e2adf9ed15fc373f60e9b5770ea8a39c76e1a46e1e41360",
+      "subject": 58,
+      "windows": 57
+    },
+    {
+      "file": "data\\S058\\S058R08.edf",
+      "name": "S058R08.edf",
+      "sha256": "156b9fd913d2277dcf4fd553f77b9a842992671d3f0b250e16c485b66c3aebf2",
+      "subject": 58,
+      "windows": 57
+    },
+    {
+      "file": "data\\S058\\S058R10.edf",
+      "name": "S058R10.edf",
+      "sha256": "889d23e02b38dae04ef10f756badfeb26f7675af6481a9a033e6b84913e5999e",
+      "subject": 58,
+      "windows": 57
+    },
+    {
+      "file": "data\\S058\\S058R12.edf",
+      "name": "S058R12.edf",
+      "sha256": "ec035945aa497928bca1ae1387f50f06b68f346a992e9525afd3f91f74c081da",
+      "subject": 58,
+      "windows": 57
+    },
+    {
+      "file": "data\\S058\\S058R14.edf",
+      "name": "S058R14.edf",
+      "sha256": "09de80fabf5bfdbc914150d0bb1af7e53f59be055dd2823534fc9d47f9584764",
+      "subject": 58,
+      "windows": 57
+    },
+    {
+      "file": "data\\S059\\S059R04.edf",
+      "name": "S059R04.edf",
+      "sha256": "904e79d95c362eab86e46e0a1addbe3b80ba802b98b372c63b8872537fcd9bbe",
+      "subject": 59,
+      "windows": 57
+    },
+    {
+      "file": "data\\S059\\S059R06.edf",
+      "name": "S059R06.edf",
+      "sha256": "c7ccb0ab2969a4f1d5c522e66299c08d8db2c39c9ad977a9be7613132b4bb46d",
+      "subject": 59,
+      "windows": 57
+    },
+    {
+      "file": "data\\S059\\S059R08.edf",
+      "name": "S059R08.edf",
+      "sha256": "9c96400ddc6cddc13df50bc49a564365e8f3e24fd9fac3b6fa494cb939c9c627",
+      "subject": 59,
+      "windows": 57
+    },
+    {
+      "file": "data\\S059\\S059R10.edf",
+      "name": "S059R10.edf",
+      "sha256": "20becd179b2aff43d00c5c5a11faf39a820cb59c8d43f2668d9458dddda9ddd8",
+      "subject": 59,
+      "windows": 57
+    },
+    {
+      "file": "data\\S059\\S059R12.edf",
+      "name": "S059R12.edf",
+      "sha256": "ed9b66b031f545783a98ccc77915ee74b1f9b0471a6edb601408b63b7320121f",
+      "subject": 59,
+      "windows": 57
+    },
+    {
+      "file": "data\\S059\\S059R14.edf",
+      "name": "S059R14.edf",
+      "sha256": "341c60903abc18408b921bef74bfaa5dbed75d886f13c55b25090afa23690c16",
+      "subject": 59,
+      "windows": 57
+    },
+    {
+      "file": "data\\S060\\S060R04.edf",
+      "name": "S060R04.edf",
+      "sha256": "9547bdc9013bf74161abaae66f3f30453c159a4a0ad7f030a1d527538250ab59",
+      "subject": 60,
+      "windows": 57
+    },
+    {
+      "file": "data\\S060\\S060R06.edf",
+      "name": "S060R06.edf",
+      "sha256": "19abfd9e28c5d02166a4ef1753ba504c745faee53d28c4943f53a577c76e5b32",
+      "subject": 60,
+      "windows": 57
+    },
+    {
+      "file": "data\\S060\\S060R08.edf",
+      "name": "S060R08.edf",
+      "sha256": "5f6411e04fc1fa14636a78f15a8bb49dfbd765fd5f7d9c3c3357044a9037aaec",
+      "subject": 60,
+      "windows": 57
+    },
+    {
+      "file": "data\\S060\\S060R10.edf",
+      "name": "S060R10.edf",
+      "sha256": "93ba02bbc1b91007849214d6cf0330402d55d993357bb70bfd8dc781f96464a3",
+      "subject": 60,
+      "windows": 57
+    },
+    {
+      "file": "data\\S060\\S060R12.edf",
+      "name": "S060R12.edf",
+      "sha256": "8b1954f873ac2e1c741522541e4d02e1ff8beede7434a5ccff36cc356d9b95c0",
+      "subject": 60,
+      "windows": 57
+    },
+    {
+      "file": "data\\S060\\S060R14.edf",
+      "name": "S060R14.edf",
+      "sha256": "546122a56dd778291a7867d913093f1605b85ebbbc63cfcb5bae93cb360a0d96",
+      "subject": 60,
+      "windows": 57
+    },
+    {
+      "file": "data\\S061\\S061R04.edf",
+      "name": "S061R04.edf",
+      "sha256": "788c7f7d524dc1e483e49e81f36920a65c464ae54dece6c96ce48b7d168a22ae",
+      "subject": 61,
+      "windows": 58
+    },
+    {
+      "file": "data\\S061\\S061R06.edf",
+      "name": "S061R06.edf",
+      "sha256": "24dbe6c1d0465c3bd447413a5b28920ea0dd241c05762fef4f19b5bae3a7cc78",
+      "subject": 61,
+      "windows": 58
+    },
+    {
+      "file": "data\\S061\\S061R08.edf",
+      "name": "S061R08.edf",
+      "sha256": "9cd27a3563ba90dd3ca373b0da2be78b64c7e4858cbc9954cf4f503f39809aac",
+      "subject": 61,
+      "windows": 58
+    },
+    {
+      "file": "data\\S061\\S061R10.edf",
+      "name": "S061R10.edf",
+      "sha256": "9502b545c2e86b5403dcfcb98c32f7738c6918d9e21c893b61ee0f5f12a0773a",
+      "subject": 61,
+      "windows": 58
+    },
+    {
+      "file": "data\\S061\\S061R12.edf",
+      "name": "S061R12.edf",
+      "sha256": "e16007dff642ce2bd6275e806525a0d66d0829f39b6b7e7a8fe18cb3fcea498a",
+      "subject": 61,
+      "windows": 58
+    },
+    {
+      "file": "data\\S061\\S061R14.edf",
+      "name": "S061R14.edf",
+      "sha256": "5a6711078c8d3114c4708f012b4ad5a9f60f615ea9fd1e9874f348e5ee4d6926",
+      "subject": 61,
+      "windows": 58
+    },
+    {
+      "file": "data\\S062\\S062R04.edf",
+      "name": "S062R04.edf",
+      "sha256": "a054c47a0c59c1a375061a59144160ada314be8ad42ad7bb3971c490572c0324",
+      "subject": 62,
+      "windows": 57
+    },
+    {
+      "file": "data\\S062\\S062R06.edf",
+      "name": "S062R06.edf",
+      "sha256": "bb609b4819f7e10634350762ccb52d9b04df6746baa95b0c73b9d4f36c857a15",
+      "subject": 62,
+      "windows": 57
+    },
+    {
+      "file": "data\\S062\\S062R08.edf",
+      "name": "S062R08.edf",
+      "sha256": "0653afdbaee66604e8f9f9161e5cfbb24fda28d9dfbd48b8a343a73a544c5e91",
+      "subject": 62,
+      "windows": 57
+    },
+    {
+      "file": "data\\S062\\S062R10.edf",
+      "name": "S062R10.edf",
+      "sha256": "1d1f19e928275c373dd8611a5fba6af15fca64768101ff35b443e47cc7df8b6f",
+      "subject": 62,
+      "windows": 57
+    },
+    {
+      "file": "data\\S062\\S062R12.edf",
+      "name": "S062R12.edf",
+      "sha256": "f95f21cde281182535aac5a41be11bcd12c1939a485535bf551e6da3f3ffe6f3",
+      "subject": 62,
+      "windows": 57
+    },
+    {
+      "file": "data\\S062\\S062R14.edf",
+      "name": "S062R14.edf",
+      "sha256": "40d5eeb86b99c22b7fefc5a08d638d9be9bb5b8240b661451a71574b2c6d21ef",
+      "subject": 62,
+      "windows": 57
+    },
+    {
+      "file": "data\\S063\\S063R04.edf",
+      "name": "S063R04.edf",
+      "sha256": "b3f74fe891fd3b0da76d7c42b624c8ac2b31c566e2c5d017b779ce5b2b4c8989",
+      "subject": 63,
+      "windows": 57
+    },
+    {
+      "file": "data\\S063\\S063R06.edf",
+      "name": "S063R06.edf",
+      "sha256": "75495dff156daef37b3d008791930822aade0ef6b9f8a69ff473d71d8189d7d2",
+      "subject": 63,
+      "windows": 57
+    },
+    {
+      "file": "data\\S063\\S063R08.edf",
+      "name": "S063R08.edf",
+      "sha256": "76fae5c78ea8a2c05a6f7231b5eb8fb2b46a6001344197916a87306c786ef241",
+      "subject": 63,
+      "windows": 57
+    },
+    {
+      "file": "data\\S063\\S063R10.edf",
+      "name": "S063R10.edf",
+      "sha256": "6ca54d65cfa0768f22e7ddeaed4043860731f8e0fb777b08b78525875b656a26",
+      "subject": 63,
+      "windows": 57
+    },
+    {
+      "file": "data\\S063\\S063R12.edf",
+      "name": "S063R12.edf",
+      "sha256": "fe724c2eff756b9b2079c0028e719837ed8a2e3cc90341065ba31f073c04ef5e",
+      "subject": 63,
+      "windows": 57
+    },
+    {
+      "file": "data\\S063\\S063R14.edf",
+      "name": "S063R14.edf",
+      "sha256": "a32cdf01125535e453c311aef70a400c7483d4a09c00751c38d2b522168f2510",
+      "subject": 63,
+      "windows": 57
+    },
+    {
+      "file": "data\\S064\\S064R04.edf",
+      "name": "S064R04.edf",
+      "sha256": "c4fd5e8940ff3c9809023886c770dc3ca374adcfa93b85784d749241918ee5e1",
+      "subject": 64,
+      "windows": 58
+    },
+    {
+      "file": "data\\S064\\S064R06.edf",
+      "name": "S064R06.edf",
+      "sha256": "95acb614f05f3ec49fa426fd474ad02bf26b8f093e837584961472559ae1ffd6",
+      "subject": 64,
+      "windows": 58
+    },
+    {
+      "file": "data\\S064\\S064R08.edf",
+      "name": "S064R08.edf",
+      "sha256": "c0abcac7f314a6a8e921f3a3e100feeb7454f3fffaee325a89930660c5f0bb6e",
+      "subject": 64,
+      "windows": 58
+    },
+    {
+      "file": "data\\S064\\S064R10.edf",
+      "name": "S064R10.edf",
+      "sha256": "c1e0330c970bb6b82a6501027da9de5b62ced4fe5b1fb85db11a3d6c3a8a5a41",
+      "subject": 64,
+      "windows": 55
+    },
+    {
+      "file": "data\\S064\\S064R12.edf",
+      "name": "S064R12.edf",
+      "sha256": "d3f5426e082f27bf037e9ad16336a763b95b00578ef426cb1389830cf40058dd",
+      "subject": 64,
+      "windows": 55
+    },
+    {
+      "file": "data\\S064\\S064R14.edf",
+      "name": "S064R14.edf",
+      "sha256": "330c6c6384fb9a7cf686ed9f230d180cb70a863ec824fccf1a55e047b1696aab",
+      "subject": 64,
+      "windows": 55
+    },
+    {
+      "file": "data\\S065\\S065R04.edf",
+      "name": "S065R04.edf",
+      "sha256": "3fc9b1712f959c02a8b6588a77e879d6d9a89d0ec4e746fafb40c2a469d66fb6",
+      "subject": 65,
+      "windows": 58
+    },
+    {
+      "file": "data\\S065\\S065R06.edf",
+      "name": "S065R06.edf",
+      "sha256": "cccc62bb8932916489019988e831812a9e38e48d0045a52d395358790203c3d1",
+      "subject": 65,
+      "windows": 58
+    },
+    {
+      "file": "data\\S065\\S065R08.edf",
+      "name": "S065R08.edf",
+      "sha256": "ec531cbf9279eda222e9b873129c34b8bf33f0fcfcdeb790e1c4b5a1146dfd85",
+      "subject": 65,
+      "windows": 58
+    },
+    {
+      "file": "data\\S065\\S065R10.edf",
+      "name": "S065R10.edf",
+      "sha256": "1fab43de441d8fb8266264f03b8a72984d41ace8c1ce1bcc04fc084ae550739b",
+      "subject": 65,
+      "windows": 58
+    },
+    {
+      "file": "data\\S065\\S065R12.edf",
+      "name": "S065R12.edf",
+      "sha256": "578268f2055e302e5bc3248f8dbfbbd63c8c60b300f4082b4213add5c03e7a2f",
+      "subject": 65,
+      "windows": 58
+    },
+    {
+      "file": "data\\S065\\S065R14.edf",
+      "name": "S065R14.edf",
+      "sha256": "13f91f949f5ec9e1937a7e3722da005338ea6e00abe879eef6144185bea1858c",
+      "subject": 65,
+      "windows": 58
+    },
+    {
+      "file": "data\\S066\\S066R04.edf",
+      "name": "S066R04.edf",
+      "sha256": "c92f6dbe450f79af5e76a61188c012ce7140899ef23a4adc5ea74ffcd1c36fec",
+      "subject": 66,
+      "windows": 58
+    },
+    {
+      "file": "data\\S066\\S066R06.edf",
+      "name": "S066R06.edf",
+      "sha256": "545722e46baeb21596eacd15e46e6236a925daf0283c23804950973900a4c22a",
+      "subject": 66,
+      "windows": 58
+    },
+    {
+      "file": "data\\S066\\S066R08.edf",
+      "name": "S066R08.edf",
+      "sha256": "60bf15a0629829bc2e0c615639c0f288e9b1e963a086293ee95da8a4d70f3b24",
+      "subject": 66,
+      "windows": 58
+    },
+    {
+      "file": "data\\S066\\S066R10.edf",
+      "name": "S066R10.edf",
+      "sha256": "9705bb7c458b9220de25f6ecea44c046c25558c62bc975e7a3acf2b2354bf54c",
+      "subject": 66,
+      "windows": 58
+    },
+    {
+      "file": "data\\S066\\S066R12.edf",
+      "name": "S066R12.edf",
+      "sha256": "a3e8b2021df910995ad9792dfc2ec025ce1b858cba8946cab2bcab9899b51e2a",
+      "subject": 66,
+      "windows": 58
+    },
+    {
+      "file": "data\\S066\\S066R14.edf",
+      "name": "S066R14.edf",
+      "sha256": "788e35ffccd4ad43f92c6a42465aba7b781109aec6e6a6fbc4851b96e68e929f",
+      "subject": 66,
+      "windows": 58
+    },
+    {
+      "file": "data\\S067\\S067R04.edf",
+      "name": "S067R04.edf",
+      "sha256": "dbdadbd4a88eb8fda3fd90835ac8a0257101c3b58dd08fc272892d707a560fbf",
+      "subject": 67,
+      "windows": 57
+    },
+    {
+      "file": "data\\S067\\S067R06.edf",
+      "name": "S067R06.edf",
+      "sha256": "88c56ace75081e57c1b66f781831e4c82403aecd472e2883ea2cd696acdde5f7",
+      "subject": 67,
+      "windows": 57
+    },
+    {
+      "file": "data\\S067\\S067R08.edf",
+      "name": "S067R08.edf",
+      "sha256": "838faf306afb01abe27febd1a0992f9ee46bf522073aa94bd625eef578f98480",
+      "subject": 67,
+      "windows": 57
+    },
+    {
+      "file": "data\\S067\\S067R10.edf",
+      "name": "S067R10.edf",
+      "sha256": "6cdfae4ec7f0ff4b034296a7bc15c92cd6eb6db0536bf21dbb83520b604cc9a9",
+      "subject": 67,
+      "windows": 57
+    },
+    {
+      "file": "data\\S067\\S067R12.edf",
+      "name": "S067R12.edf",
+      "sha256": "88607f444d64af64f30578bfd1019ff837a0139ad7985235a6401b4edcc1f388",
+      "subject": 67,
+      "windows": 57
+    },
+    {
+      "file": "data\\S067\\S067R14.edf",
+      "name": "S067R14.edf",
+      "sha256": "2b5dd5b0a424ebb04c1d89b0f97532cfda4c4af1bc1c4c1c441b9ba05e3f0d15",
+      "subject": 67,
+      "windows": 57
+    },
+    {
+      "file": "data\\S068\\S068R04.edf",
+      "name": "S068R04.edf",
+      "sha256": "7009d509684ab0b13b0253178ebf2b715a7ced2dee2b409969f088c3094f272f",
+      "subject": 68,
+      "windows": 57
+    },
+    {
+      "file": "data\\S068\\S068R06.edf",
+      "name": "S068R06.edf",
+      "sha256": "81a71170f71fd313c373612f474c6bc051481d5a831cba3f37e7b06c1d9935f4",
+      "subject": 68,
+      "windows": 57
+    },
+    {
+      "file": "data\\S068\\S068R08.edf",
+      "name": "S068R08.edf",
+      "sha256": "d49374089836e11880347909fb5a358d6834303153e074f230be6caf0c66aa16",
+      "subject": 68,
+      "windows": 57
+    },
+    {
+      "file": "data\\S068\\S068R10.edf",
+      "name": "S068R10.edf",
+      "sha256": "12250b352069cdef00d68d872a5c110a1098e5e7be6a77c0658f95ebea52a6a4",
+      "subject": 68,
+      "windows": 57
+    },
+    {
+      "file": "data\\S068\\S068R12.edf",
+      "name": "S068R12.edf",
+      "sha256": "966c9fe51563d5dd048482211d01eb1005130ebc14b5bc6ac89097b96ba9a5ab",
+      "subject": 68,
+      "windows": 57
+    },
+    {
+      "file": "data\\S068\\S068R14.edf",
+      "name": "S068R14.edf",
+      "sha256": "d5cba484c5cb43dc0bf4cdf4cb0ff098803b9d4b1f3fd8dd6c3f79006b58ba9d",
+      "subject": 68,
+      "windows": 57
+    },
+    {
+      "file": "data\\S069\\S069R04.edf",
+      "name": "S069R04.edf",
+      "sha256": "31d86ad9d97e919e9705503bcd47f391a75e1b89f327bfe4656eb76b41fc628b",
+      "subject": 69,
+      "windows": 57
+    },
+    {
+      "file": "data\\S069\\S069R06.edf",
+      "name": "S069R06.edf",
+      "sha256": "670e54ba92e9781c033d2d360f50ebb156723ffc2ab77d1e88f0d68a247cd96c",
+      "subject": 69,
+      "windows": 57
+    },
+    {
+      "file": "data\\S069\\S069R08.edf",
+      "name": "S069R08.edf",
+      "sha256": "72a1bc8c4b7790aa730a92029fb18cc9a9894d3934411d3b02f5bf6806f4c3af",
+      "subject": 69,
+      "windows": 57
+    },
+    {
+      "file": "data\\S069\\S069R10.edf",
+      "name": "S069R10.edf",
+      "sha256": "6d404692f34d3da6dfadd926d862bba22072377d1b3c38c18928b8f0d0203073",
+      "subject": 69,
+      "windows": 57
+    },
+    {
+      "file": "data\\S069\\S069R12.edf",
+      "name": "S069R12.edf",
+      "sha256": "c47fb991214b23a3e30fcdc62d8bca21f4df7765417bba5ebc89255f5043fb7c",
+      "subject": 69,
+      "windows": 57
+    },
+    {
+      "file": "data\\S069\\S069R14.edf",
+      "name": "S069R14.edf",
+      "sha256": "4fcba35e3c96f6083afe2124813a6847893c811fddb7848a640ebbebdc1c60fa",
+      "subject": 69,
+      "windows": 57
+    },
+    {
+      "file": "data\\S070\\S070R04.edf",
+      "name": "S070R04.edf",
+      "sha256": "ac0f01d6df57bd65645c2c6a5b6685d38b11727bf41927fdca90ef7e2d601482",
+      "subject": 70,
+      "windows": 57
+    },
+    {
+      "file": "data\\S070\\S070R06.edf",
+      "name": "S070R06.edf",
+      "sha256": "94aaeafdd41b40b187a9517590531be5559cd86d21bb729bf797d32d4de584d1",
+      "subject": 70,
+      "windows": 57
+    },
+    {
+      "file": "data\\S070\\S070R08.edf",
+      "name": "S070R08.edf",
+      "sha256": "8c3737b379124d86fe35ccbe37164773c97926d6c7731007dbf54722848e685f",
+      "subject": 70,
+      "windows": 57
+    },
+    {
+      "file": "data\\S070\\S070R10.edf",
+      "name": "S070R10.edf",
+      "sha256": "a0235c84275a4066a7905b0b3322d604213c00c803d59ed9b55b912d9cdd89b6",
+      "subject": 70,
+      "windows": 57
+    },
+    {
+      "file": "data\\S070\\S070R12.edf",
+      "name": "S070R12.edf",
+      "sha256": "9519f622bb5de5cd8f24eb6a765888a78a28bd17446fc9a41ec13ba84b75a0db",
+      "subject": 70,
+      "windows": 57
+    },
+    {
+      "file": "data\\S070\\S070R14.edf",
+      "name": "S070R14.edf",
+      "sha256": "3661f01ba04678982e2efdd3823c1ac1f9b3bc254b1fbc7982b28c5a7ddeeb4d",
+      "subject": 70,
+      "windows": 57
+    },
+    {
+      "file": "data\\S071\\S071R04.edf",
+      "name": "S071R04.edf",
+      "sha256": "746cf8cb98ec73c251059675f4c5b956c9e8db11bd0de7b7785950e53ebb4647",
+      "subject": 71,
+      "windows": 58
+    },
+    {
+      "file": "data\\S071\\S071R06.edf",
+      "name": "S071R06.edf",
+      "sha256": "e3ccdfd753bde27a09107acfd381fe97d3efb253826d211373559051bae81199",
+      "subject": 71,
+      "windows": 58
+    },
+    {
+      "file": "data\\S071\\S071R08.edf",
+      "name": "S071R08.edf",
+      "sha256": "0fe7edfcff87102410fde01bbb9a4770b20ac6359f3bd77dbbc3551cd2ce35cc",
+      "subject": 71,
+      "windows": 58
+    },
+    {
+      "file": "data\\S071\\S071R10.edf",
+      "name": "S071R10.edf",
+      "sha256": "363b6fcf3c4c82b8a7c7e4af8a4a68e4861004c3838f15c7e80b34cf2649ea10",
+      "subject": 71,
+      "windows": 58
+    },
+    {
+      "file": "data\\S071\\S071R12.edf",
+      "name": "S071R12.edf",
+      "sha256": "54ab787be535020ba05284d323656d201776261b78e2d9f903a8b4b573dc6be2",
+      "subject": 71,
+      "windows": 58
+    },
+    {
+      "file": "data\\S071\\S071R14.edf",
+      "name": "S071R14.edf",
+      "sha256": "6e682c11303810dbddbc47aea87f7e5f9c2d800e1cc28147daf7215488251c5f",
+      "subject": 71,
+      "windows": 58
+    },
+    {
+      "file": "data\\S072\\S072R04.edf",
+      "name": "S072R04.edf",
+      "sha256": "854bc325b4913798858d5ad099c953c6a018cbbb73a1dbf465882ea2f965d5f9",
+      "subject": 72,
+      "windows": 55
+    },
+    {
+      "file": "data\\S072\\S072R06.edf",
+      "name": "S072R06.edf",
+      "sha256": "1b615047f9d42fd7e0da4f649348ebf2b1d929c6b81852898189dfbaeac47901",
+      "subject": 72,
+      "windows": 55
+    },
+    {
+      "file": "data\\S072\\S072R08.edf",
+      "name": "S072R08.edf",
+      "sha256": "94bfc11c4720ca4a52dd683f74dba027c47a3e00a634ec15c816f7ff3801ba8f",
+      "subject": 72,
+      "windows": 55
+    },
+    {
+      "file": "data\\S072\\S072R10.edf",
+      "name": "S072R10.edf",
+      "sha256": "29700aafb0ceb72983447355ff62479f7ac371db4fbee7c35e2b9427412f647a",
+      "subject": 72,
+      "windows": 55
+    },
+    {
+      "file": "data\\S072\\S072R12.edf",
+      "name": "S072R12.edf",
+      "sha256": "8d4b7877af0a9f04c281ce539c65085ab41d21cdb97b28282f55ab26f5dd6afc",
+      "subject": 72,
+      "windows": 58
+    },
+    {
+      "file": "data\\S072\\S072R14.edf",
+      "name": "S072R14.edf",
+      "sha256": "45cf02bea1f4db899aec41ab64a7eae44b4d6e2fc2fbac0109400e84706a6602",
+      "subject": 72,
+      "windows": 55
+    },
+    {
+      "file": "data\\S073\\S073R04.edf",
+      "name": "S073R04.edf",
+      "sha256": "b7545db1ffdc782d1012419b18a823c35d6f6fa96e3f7c836f08e3d799aff5f4",
+      "subject": 73,
+      "windows": 55
+    },
+    {
+      "file": "data\\S073\\S073R06.edf",
+      "name": "S073R06.edf",
+      "sha256": "22b272fcefe3337a277ec3b3becf14b2cf78409e878c8e5bd73e44e803b75eed",
+      "subject": 73,
+      "windows": 55
+    },
+    {
+      "file": "data\\S073\\S073R08.edf",
+      "name": "S073R08.edf",
+      "sha256": "df5ac3bbcadd037c1698db4e3f36ba4f752c6571775c7780c3ec5a778025f909",
+      "subject": 73,
+      "windows": 55
+    },
+    {
+      "file": "data\\S073\\S073R10.edf",
+      "name": "S073R10.edf",
+      "sha256": "9a02aad8afcdb74ac200b42b662cb1cd524aad7a6352992339486ca67644f606",
+      "subject": 73,
+      "windows": 55
+    },
+    {
+      "file": "data\\S073\\S073R12.edf",
+      "name": "S073R12.edf",
+      "sha256": "da24f28f7a880c97e25a45e0f9eb86dbe7aeb13b651e6cef0f99afe2aa1f425f",
+      "subject": 73,
+      "windows": 55
+    },
+    {
+      "file": "data\\S073\\S073R14.edf",
+      "name": "S073R14.edf",
+      "sha256": "0d2d955cd5175eff84083b78808f28dfc2a808f6d1f3870f2de5edd21d479f80",
+      "subject": 73,
+      "windows": 55
+    },
+    {
+      "file": "data\\S074\\S074R04.edf",
+      "name": "S074R04.edf",
+      "sha256": "ea84e05235eb45067eb84f19aa09c4c5d429af1e9d865ee5eae1b2aaab46a081",
+      "subject": 74,
+      "windows": 58
+    },
+    {
+      "file": "data\\S074\\S074R06.edf",
+      "name": "S074R06.edf",
+      "sha256": "c7213e39ce5e307c6619762169d0c07823db7fade9cd2eaa6696fa0ac658c008",
+      "subject": 74,
+      "windows": 55
+    },
+    {
+      "file": "data\\S074\\S074R08.edf",
+      "name": "S074R08.edf",
+      "sha256": "e594ad62e81f3948d52e1bf5b896598543e4c739e06df596160dd379af59b99f",
+      "subject": 74,
+      "windows": 55
+    },
+    {
+      "file": "data\\S074\\S074R10.edf",
+      "name": "S074R10.edf",
+      "sha256": "25261ebba19c4f04b7fe9597287a49a97e91268941c9fd3609ec0a7f53fcd5e6",
+      "subject": 74,
+      "windows": 55
+    },
+    {
+      "file": "data\\S074\\S074R12.edf",
+      "name": "S074R12.edf",
+      "sha256": "f6ea6103b34721b8d2d8e1175d305491303cf5f028879791f14443da810d1c7a",
+      "subject": 74,
+      "windows": 55
+    },
+    {
+      "file": "data\\S074\\S074R14.edf",
+      "name": "S074R14.edf",
+      "sha256": "a6b678a0c9f505a58fe9b6c769276a84a4785743a3866529febf5f489e41d6d9",
+      "subject": 74,
+      "windows": 55
+    },
+    {
+      "file": "data\\S075\\S075R04.edf",
+      "name": "S075R04.edf",
+      "sha256": "87714f913602a939c24e3ce672a689ce20f966c5d19d5f699f898a94cca4c086",
+      "subject": 75,
+      "windows": 57
+    },
+    {
+      "file": "data\\S075\\S075R06.edf",
+      "name": "S075R06.edf",
+      "sha256": "b07163bf94520e29c548541fd33ab783ae9953009f4357e6aa57dd6f1d81af88",
+      "subject": 75,
+      "windows": 57
+    },
+    {
+      "file": "data\\S075\\S075R08.edf",
+      "name": "S075R08.edf",
+      "sha256": "12c3c5d354210080fff50cd4bb475cf89df420c18b0a1e675dee817a79b380ba",
+      "subject": 75,
+      "windows": 57
+    },
+    {
+      "file": "data\\S075\\S075R10.edf",
+      "name": "S075R10.edf",
+      "sha256": "5d683e7fcc9f0d168f8ba02b226ba4bfe0b00bd26216310522e24c139ef71314",
+      "subject": 75,
+      "windows": 57
+    },
+    {
+      "file": "data\\S075\\S075R12.edf",
+      "name": "S075R12.edf",
+      "sha256": "6c33faf3fad9d274e8e7718c6dc2df6e8d54e5478638684530b7f854961b0eec",
+      "subject": 75,
+      "windows": 57
+    },
+    {
+      "file": "data\\S075\\S075R14.edf",
+      "name": "S075R14.edf",
+      "sha256": "4805ec2a2ecefc95562a0f2178e2fd3aba647559674d13fd5c46a2f2dc27ef8e",
+      "subject": 75,
+      "windows": 57
+    },
+    {
+      "file": "data\\S076\\S076R04.edf",
+      "name": "S076R04.edf",
+      "sha256": "48efdb5438f403e40a95262b12bcfe0147d581610c57ae33ed71c639068a04e8",
+      "subject": 76,
+      "windows": 55
+    },
+    {
+      "file": "data\\S076\\S076R06.edf",
+      "name": "S076R06.edf",
+      "sha256": "77739b23f5c793eddec3f39523c08c0dd1794cbee1886bfe34fc32c94700f557",
+      "subject": 76,
+      "windows": 55
+    },
+    {
+      "file": "data\\S076\\S076R08.edf",
+      "name": "S076R08.edf",
+      "sha256": "b7177ac5c852f96bc54093baafb7fcf0036cabd1263b8dfc2ab594105df3ead8",
+      "subject": 76,
+      "windows": 55
+    },
+    {
+      "file": "data\\S076\\S076R10.edf",
+      "name": "S076R10.edf",
+      "sha256": "64735a5159983af2f17f6405284ce59abb176211178e9ffa6bf2142bebd1055a",
+      "subject": 76,
+      "windows": 55
+    },
+    {
+      "file": "data\\S076\\S076R12.edf",
+      "name": "S076R12.edf",
+      "sha256": "6e9353b6b73166048fe7477a7f76b25a768d56bb0490188f5c8186506e96c47a",
+      "subject": 76,
+      "windows": 55
+    },
+    {
+      "file": "data\\S076\\S076R14.edf",
+      "name": "S076R14.edf",
+      "sha256": "51114d952fde1e67627aa2abe33ffbdaf29653097cdc81c559f16d08226c0aad",
+      "subject": 76,
+      "windows": 55
+    },
+    {
+      "file": "data\\S077\\S077R04.edf",
+      "name": "S077R04.edf",
+      "sha256": "cdccce472114bda440a3eb03fa0a1bf32d9dec5753a105736672389bff46d9d9",
+      "subject": 77,
+      "windows": 57
+    },
+    {
+      "file": "data\\S077\\S077R06.edf",
+      "name": "S077R06.edf",
+      "sha256": "002a49d4320ef6dbc9daa93471a6f2e7e4036b49fe87e7cd29927f1803333c35",
+      "subject": 77,
+      "windows": 57
+    },
+    {
+      "file": "data\\S077\\S077R08.edf",
+      "name": "S077R08.edf",
+      "sha256": "c0bea153dc620d85e59fd9115459a07da82c137b4e836c1752d1a350cbdedab7",
+      "subject": 77,
+      "windows": 57
+    },
+    {
+      "file": "data\\S077\\S077R10.edf",
+      "name": "S077R10.edf",
+      "sha256": "794f13c06350ac4f14523c20edbe60185d3a464e72ae50fecd9074b9d5bc5352",
+      "subject": 77,
+      "windows": 57
+    },
+    {
+      "file": "data\\S077\\S077R12.edf",
+      "name": "S077R12.edf",
+      "sha256": "09e9310ea5e0a9a17a0f0d48e9d2cd3b36bca4c4901c4ef246b2b789d08e1927",
+      "subject": 77,
+      "windows": 57
+    },
+    {
+      "file": "data\\S077\\S077R14.edf",
+      "name": "S077R14.edf",
+      "sha256": "d02fd15e9745107464dc057d0936bbab18a55e1fec8e652c85b9f17f28171a71",
+      "subject": 77,
+      "windows": 57
+    },
+    {
+      "file": "data\\S078\\S078R04.edf",
+      "name": "S078R04.edf",
+      "sha256": "4448c6889ea396f851dd48708509b0620974421768814d18d1d5b0f6f22c60c4",
+      "subject": 78,
+      "windows": 57
+    },
+    {
+      "file": "data\\S078\\S078R06.edf",
+      "name": "S078R06.edf",
+      "sha256": "1623a5be10e9f4ac175476f00e8b0637b7a63a0253fff92eb7ac561bb21be749",
+      "subject": 78,
+      "windows": 57
+    },
+    {
+      "file": "data\\S078\\S078R08.edf",
+      "name": "S078R08.edf",
+      "sha256": "a008d9c403db430abd52d91a04955431b675eb283d3fb9db80e75feb08e3fe39",
+      "subject": 78,
+      "windows": 57
+    },
+    {
+      "file": "data\\S078\\S078R10.edf",
+      "name": "S078R10.edf",
+      "sha256": "222df3b50cc0eff62d6fbbc2182e3365a74d996997e9b4219f904201310623c5",
+      "subject": 78,
+      "windows": 57
+    },
+    {
+      "file": "data\\S078\\S078R12.edf",
+      "name": "S078R12.edf",
+      "sha256": "e4f6f983bf941c4f713b353a79594af49095e7f002b102ec086a93dec3aa37f5",
+      "subject": 78,
+      "windows": 57
+    },
+    {
+      "file": "data\\S078\\S078R14.edf",
+      "name": "S078R14.edf",
+      "sha256": "9bc71363b71480789c601f6d9cb90aa8bc690567a54a2474af2d9f2fd8c6e37c",
+      "subject": 78,
+      "windows": 57
+    },
+    {
+      "file": "data\\S079\\S079R04.edf",
+      "name": "S079R04.edf",
+      "sha256": "5538f0fbeb647ea7577e448856433edd3c3884516ef6bc5bf10d601cc62824ac",
+      "subject": 79,
+      "windows": 58
+    },
+    {
+      "file": "data\\S079\\S079R06.edf",
+      "name": "S079R06.edf",
+      "sha256": "1d7a8f7c0bb7f17ddb08cfac1bd77bbe79acd1973cd920dd34fcfdb684cdd6a6",
+      "subject": 79,
+      "windows": 58
+    },
+    {
+      "file": "data\\S079\\S079R08.edf",
+      "name": "S079R08.edf",
+      "sha256": "e65556abef6b586d84ebbb2e0a42caeb493f58af9c3d62ee4d41dbf43ceff973",
+      "subject": 79,
+      "windows": 58
+    },
+    {
+      "file": "data\\S079\\S079R10.edf",
+      "name": "S079R10.edf",
+      "sha256": "51ab713a7c33dd19f805f91cc03c62525d0d4c4b746cedaa3a26f2ea67f49471",
+      "subject": 79,
+      "windows": 58
+    },
+    {
+      "file": "data\\S079\\S079R12.edf",
+      "name": "S079R12.edf",
+      "sha256": "0350def02e230173edb8d69c7e66fb22155d00530fb7ce9e945921e0ab6abf95",
+      "subject": 79,
+      "windows": 58
+    },
+    {
+      "file": "data\\S079\\S079R14.edf",
+      "name": "S079R14.edf",
+      "sha256": "f3f3119d4f31164076e5d6668b931ddf1730961a7a9f7e198106ed0232adc217",
+      "subject": 79,
+      "windows": 58
+    },
+    {
+      "file": "data\\S080\\S080R04.edf",
+      "name": "S080R04.edf",
+      "sha256": "39a8fcd0b3e2e7f7e33c54e867036d5bf43350e6525278d42c39cf6e3f642796",
+      "subject": 80,
+      "windows": 57
+    },
+    {
+      "file": "data\\S080\\S080R06.edf",
+      "name": "S080R06.edf",
+      "sha256": "aa562fdab20e7bb423562f3e5d61c0b821e3912bb29353fbd1032df7d78ac34e",
+      "subject": 80,
+      "windows": 57
+    },
+    {
+      "file": "data\\S080\\S080R08.edf",
+      "name": "S080R08.edf",
+      "sha256": "b0f8d997cf95924f44e7a6fe44e525d22f66c4760587cd7589d4430d210c2d0b",
+      "subject": 80,
+      "windows": 57
+    },
+    {
+      "file": "data\\S080\\S080R10.edf",
+      "name": "S080R10.edf",
+      "sha256": "8171d40610e3f67b030e5e8f99b39e2751e559398acce78a339962bb43fc1801",
+      "subject": 80,
+      "windows": 57
+    },
+    {
+      "file": "data\\S080\\S080R12.edf",
+      "name": "S080R12.edf",
+      "sha256": "a0b99813248b36ff650076e0fe38f205e84a6f26e18bce0a43c5510a4cd933f7",
+      "subject": 80,
+      "windows": 57
+    },
+    {
+      "file": "data\\S080\\S080R14.edf",
+      "name": "S080R14.edf",
+      "sha256": "3fe341ba3fc26f7646e874235bd651eee3b490546c07a4d06421694d357c6a91",
+      "subject": 80,
+      "windows": 57
+    },
+    {
+      "file": "data\\S081\\S081R04.edf",
+      "name": "S081R04.edf",
+      "sha256": "abb5db7c9c42a09fe10644c0a071d8511b1a31b0014258e0b076cd9195b0ed2f",
+      "subject": 81,
+      "windows": 57
+    },
+    {
+      "file": "data\\S081\\S081R06.edf",
+      "name": "S081R06.edf",
+      "sha256": "726507264648754d688db166ebec9836b7be70025eebcbb8ede1ca9e47f74e53",
+      "subject": 81,
+      "windows": 57
+    },
+    {
+      "file": "data\\S081\\S081R08.edf",
+      "name": "S081R08.edf",
+      "sha256": "7faa1f739438962a64487e2132aabdc5c9528430a5f8e374f4b5a9106cc70fa6",
+      "subject": 81,
+      "windows": 57
+    },
+    {
+      "file": "data\\S081\\S081R10.edf",
+      "name": "S081R10.edf",
+      "sha256": "a8cf1995bc0c09a2a50bf889759ab4c1076735bf6a6144bd73a9ff3e845d885a",
+      "subject": 81,
+      "windows": 57
+    },
+    {
+      "file": "data\\S081\\S081R12.edf",
+      "name": "S081R12.edf",
+      "sha256": "48e0a4562e2355a3737b412fc54259c7174269f5e6012448fed56253854950a8",
+      "subject": 81,
+      "windows": 57
+    },
+    {
+      "file": "data\\S081\\S081R14.edf",
+      "name": "S081R14.edf",
+      "sha256": "1ff930fd50f5b1710395ee4e4680ba050f01c776b3d6605609cf2446793159fd",
+      "subject": 81,
+      "windows": 57
+    },
+    {
+      "file": "data\\S082\\S082R04.edf",
+      "name": "S082R04.edf",
+      "sha256": "b3e4c74b4cbbf1aaec1af0c3613fc9d2a27d6d96ac62c7907551a87fa9bf0bbd",
+      "subject": 82,
+      "windows": 57
+    },
+    {
+      "file": "data\\S082\\S082R06.edf",
+      "name": "S082R06.edf",
+      "sha256": "1fc2e82fe3d7cac5dc6d1b36f7e427f82dd881d8795e7c1ffaaad4309df741f5",
+      "subject": 82,
+      "windows": 57
+    },
+    {
+      "file": "data\\S082\\S082R08.edf",
+      "name": "S082R08.edf",
+      "sha256": "47ba5b30c2427a7dd4117f26ac5491a0bdf9a2e5a619bfc418ee59b3941042c9",
+      "subject": 82,
+      "windows": 57
+    },
+    {
+      "file": "data\\S082\\S082R10.edf",
+      "name": "S082R10.edf",
+      "sha256": "c7fc55b18d9be4cdc9faa3b16cfb2814139a7d3c8264e9cdb2b6a5ded49298d2",
+      "subject": 82,
+      "windows": 57
+    },
+    {
+      "file": "data\\S082\\S082R12.edf",
+      "name": "S082R12.edf",
+      "sha256": "a389f918554ba206ee4330deaafe1e21750fb44317401628841ee6e2e9b83a8a",
+      "subject": 82,
+      "windows": 57
+    },
+    {
+      "file": "data\\S082\\S082R14.edf",
+      "name": "S082R14.edf",
+      "sha256": "09c317d8cc56eb914443ad400d1167b60c10ab73766894ddf2934223e30e4aee",
+      "subject": 82,
+      "windows": 57
+    },
+    {
+      "file": "data\\S083\\S083R04.edf",
+      "name": "S083R04.edf",
+      "sha256": "8e28c29d9d6203a35237b30878a1678b677e762561ee6f55854661284d9b3a21",
+      "subject": 83,
+      "windows": 58
+    },
+    {
+      "file": "data\\S083\\S083R06.edf",
+      "name": "S083R06.edf",
+      "sha256": "4a715e03ec3c310eb02d9bf03b2e16f65cf3a892a033956fbd60210c202fe751",
+      "subject": 83,
+      "windows": 58
+    },
+    {
+      "file": "data\\S083\\S083R08.edf",
+      "name": "S083R08.edf",
+      "sha256": "cb1c0b233d3a0e618c4ef16f80cc5c2cfd400162aed06847c6e24b1d6cd2add6",
+      "subject": 83,
+      "windows": 58
+    },
+    {
+      "file": "data\\S083\\S083R10.edf",
+      "name": "S083R10.edf",
+      "sha256": "8772357764f7bb97617443ab303c47d851e0a1f0ba30c9f485507aaa0e0b48fd",
+      "subject": 83,
+      "windows": 58
+    },
+    {
+      "file": "data\\S083\\S083R12.edf",
+      "name": "S083R12.edf",
+      "sha256": "7fa028930f6c461c054e1d22e6026f954688b99817232e88f13892c4d7e2dd91",
+      "subject": 83,
+      "windows": 58
+    },
+    {
+      "file": "data\\S083\\S083R14.edf",
+      "name": "S083R14.edf",
+      "sha256": "b94a229fa28185fc61737b30c0df46a3b40712d6f16f10bbfa369789b9010cd7",
+      "subject": 83,
+      "windows": 58
+    },
+    {
+      "file": "data\\S084\\S084R04.edf",
+      "name": "S084R04.edf",
+      "sha256": "0b79d12851eb2fc57b8fb94c29fc78d228c2125233a0a4ab36581d83e1136456",
+      "subject": 84,
+      "windows": 57
+    },
+    {
+      "file": "data\\S084\\S084R06.edf",
+      "name": "S084R06.edf",
+      "sha256": "361908a101cab206d5cf84f47b813dd6ed436fa773b2a17ea97a3b2206b97cbe",
+      "subject": 84,
+      "windows": 57
+    },
+    {
+      "file": "data\\S084\\S084R08.edf",
+      "name": "S084R08.edf",
+      "sha256": "4228f23c5c8579ed84d2de2a35d33b90ade7202ff18df9e404aad44395acea75",
+      "subject": 84,
+      "windows": 57
+    },
+    {
+      "file": "data\\S084\\S084R10.edf",
+      "name": "S084R10.edf",
+      "sha256": "6c2096104cb26769e84b982f625ebdccc2de28b5b2f45c3a7c4fa398eb564f3d",
+      "subject": 84,
+      "windows": 57
+    },
+    {
+      "file": "data\\S084\\S084R12.edf",
+      "name": "S084R12.edf",
+      "sha256": "7e726571c4a9b7513e9e0afce0546a9fb221f13681e70e2d29a02725e608451b",
+      "subject": 84,
+      "windows": 57
+    },
+    {
+      "file": "data\\S084\\S084R14.edf",
+      "name": "S084R14.edf",
+      "sha256": "d24540d0dae99f7453bbcf4acb93d299747ad65844ee4f4ef7d846e7ed912309",
+      "subject": 84,
+      "windows": 57
+    },
+    {
+      "file": "data\\S085\\S085R04.edf",
+      "name": "S085R04.edf",
+      "sha256": "da0fbebf6dd7074cb3b71769f2a32259249b360e8ff03d832e99a02ae7a55090",
+      "subject": 85,
+      "windows": 57
+    },
+    {
+      "file": "data\\S085\\S085R06.edf",
+      "name": "S085R06.edf",
+      "sha256": "b5a691952339b9159eeda0ff49d33a1a05869254398761e4da70a5aca445e1a3",
+      "subject": 85,
+      "windows": 57
+    },
+    {
+      "file": "data\\S085\\S085R08.edf",
+      "name": "S085R08.edf",
+      "sha256": "7da6a14c5b2722ddfa3962cb0b5580e3a5207c77154a6bac05c73d7f75e4409e",
+      "subject": 85,
+      "windows": 57
+    },
+    {
+      "file": "data\\S085\\S085R10.edf",
+      "name": "S085R10.edf",
+      "sha256": "9d9fb1173e754a9b1ed6cd430c2f4b5418e52ae89878ad51c7f79d7a10244d60",
+      "subject": 85,
+      "windows": 57
+    },
+    {
+      "file": "data\\S085\\S085R12.edf",
+      "name": "S085R12.edf",
+      "sha256": "bd78d9b98a9ba10ac7ba51cc213970da2f2c7a7f3238714b362017306d53983f",
+      "subject": 85,
+      "windows": 57
+    },
+    {
+      "file": "data\\S085\\S085R14.edf",
+      "name": "S085R14.edf",
+      "sha256": "77a596bc1306b966accaf331af8501c3cc6dbdf66b0213993a11b189afc01a9f",
+      "subject": 85,
+      "windows": 57
+    },
+    {
+      "file": "data\\S086\\S086R04.edf",
+      "name": "S086R04.edf",
+      "sha256": "606f9e327b219cbd980f4cb5d83497052a07d927415d1769b039bf0ed7eda693",
+      "subject": 86,
+      "windows": 58
+    },
+    {
+      "file": "data\\S086\\S086R06.edf",
+      "name": "S086R06.edf",
+      "sha256": "370494eb367603a1bb5e16ae5a41c0c85f359c2c0d727bed2a2658ed3dd2b612",
+      "subject": 86,
+      "windows": 58
+    },
+    {
+      "file": "data\\S086\\S086R08.edf",
+      "name": "S086R08.edf",
+      "sha256": "221dca79488392aa00b3462fcfa6a21b185e5814cf6534ca35b24780aa1da799",
+      "subject": 86,
+      "windows": 58
+    },
+    {
+      "file": "data\\S086\\S086R10.edf",
+      "name": "S086R10.edf",
+      "sha256": "2ebdf1e349101b21c3e9e9c5a24f8b6546bc7c30691c6f7cb599087554a5fc69",
+      "subject": 86,
+      "windows": 58
+    },
+    {
+      "file": "data\\S086\\S086R12.edf",
+      "name": "S086R12.edf",
+      "sha256": "966b7d92a7e7d3981d56dbf0e159fbfb3fbaf2d955e3573e384918b24431284d",
+      "subject": 86,
+      "windows": 58
+    },
+    {
+      "file": "data\\S086\\S086R14.edf",
+      "name": "S086R14.edf",
+      "sha256": "712b7758f35dbec80272ac5671e567eb1a61a898a8a05c77a47286955c8e6074",
+      "subject": 86,
+      "windows": 58
+    },
+    {
+      "file": "data\\S087\\S087R04.edf",
+      "name": "S087R04.edf",
+      "sha256": "4f1599825e6aae94add2c0ebcf8bcb23a65bed258cfb89a73a06a6861fc586c3",
+      "subject": 87,
+      "windows": 57
+    },
+    {
+      "file": "data\\S087\\S087R06.edf",
+      "name": "S087R06.edf",
+      "sha256": "bce28b9526a4dfbc28502e3b2d2586a133900fa946ae1b2d7e19752a23d08ebe",
+      "subject": 87,
+      "windows": 57
+    },
+    {
+      "file": "data\\S087\\S087R08.edf",
+      "name": "S087R08.edf",
+      "sha256": "58ec622ce0deaebeb43334c3f255e81b01e612751cb0b13d2471b2ce98fb67bb",
+      "subject": 87,
+      "windows": 57
+    },
+    {
+      "file": "data\\S087\\S087R10.edf",
+      "name": "S087R10.edf",
+      "sha256": "83d8cc5669b446e85209bc1d3cbcfdd915dbbb910634d096122ef2581b2e3d6f",
+      "subject": 87,
+      "windows": 57
+    },
+    {
+      "file": "data\\S087\\S087R12.edf",
+      "name": "S087R12.edf",
+      "sha256": "1fc744ced6882cc083447d4228f2868ad8cd3708506491adaf6b949e1e1aefc8",
+      "subject": 87,
+      "windows": 57
+    },
+    {
+      "file": "data\\S087\\S087R14.edf",
+      "name": "S087R14.edf",
+      "sha256": "203089c991c61a6701bfbb1e413bbd0bbb5e0a103179852422eab0640e232a14",
+      "subject": 87,
+      "windows": 57
+    },
+    {
+      "file": "data\\S089\\S089R04.edf",
+      "name": "S089R04.edf",
+      "sha256": "59b477c2e08b85fd3efe774945f6becc5073d654bf0f5b911d45dcf30b92c8a9",
+      "subject": 89,
+      "windows": 55
+    },
+    {
+      "file": "data\\S089\\S089R06.edf",
+      "name": "S089R06.edf",
+      "sha256": "7762f48f45a3b446d508942e05bdc9081c897abbe0b6a57651a494da1dba8c27",
+      "subject": 89,
+      "windows": 55
+    },
+    {
+      "file": "data\\S089\\S089R08.edf",
+      "name": "S089R08.edf",
+      "sha256": "ee2d004c55381ccbc5f75062e714da9705c7e8cac1d4193952d646399f3ef7e6",
+      "subject": 89,
+      "windows": 55
+    },
+    {
+      "file": "data\\S089\\S089R10.edf",
+      "name": "S089R10.edf",
+      "sha256": "4a3dbca5c67c12590dc5b9c1faf95587030bc3029a810ecbc7193d5e07f72a87",
+      "subject": 89,
+      "windows": 55
+    },
+    {
+      "file": "data\\S089\\S089R12.edf",
+      "name": "S089R12.edf",
+      "sha256": "2fcf2f10853418d0ca8184e008b29ce2d49a4762c0f5e82aa71298925ab2abf4",
+      "subject": 89,
+      "windows": 55
+    },
+    {
+      "file": "data\\S089\\S089R14.edf",
+      "name": "S089R14.edf",
+      "sha256": "8693681084d9a31a2373e1206a31a5255a098e377986dae311f40b1945aa14f1",
+      "subject": 89,
+      "windows": 55
+    },
+    {
+      "file": "data\\S090\\S090R04.edf",
+      "name": "S090R04.edf",
+      "sha256": "693e109389bc37367ab66ff558171a2fdbcf74bdcace569303e7da8c0f9f8a58",
+      "subject": 90,
+      "windows": 57
+    },
+    {
+      "file": "data\\S090\\S090R06.edf",
+      "name": "S090R06.edf",
+      "sha256": "07c41b448f75aa807e63018fe370a017e00f6d82b8d23be59ed8969e4091492a",
+      "subject": 90,
+      "windows": 57
+    },
+    {
+      "file": "data\\S090\\S090R08.edf",
+      "name": "S090R08.edf",
+      "sha256": "9585057959bbaae8a4b6ef81546a88a3ae1d6e95bbc7dfb1dd6a846d46af0637",
+      "subject": 90,
+      "windows": 57
+    },
+    {
+      "file": "data\\S090\\S090R10.edf",
+      "name": "S090R10.edf",
+      "sha256": "53184bb4b5b4785bb80819ee6779f6684b5b17b7bdc0be4bfa1113c2c723adb1",
+      "subject": 90,
+      "windows": 57
+    },
+    {
+      "file": "data\\S090\\S090R12.edf",
+      "name": "S090R12.edf",
+      "sha256": "8cc1a80be7f14683b645e7443854c6cd938e31049be92344adc58a9e4c586554",
+      "subject": 90,
+      "windows": 57
+    },
+    {
+      "file": "data\\S090\\S090R14.edf",
+      "name": "S090R14.edf",
+      "sha256": "2b900c0724f97e41416ffabc40ff8de4bc2e3333f808169bd2e5c9b4be5c9f76",
+      "subject": 90,
+      "windows": 57
+    },
+    {
+      "file": "data\\S091\\S091R04.edf",
+      "name": "S091R04.edf",
+      "sha256": "285b7884315a91e2d565aa74f208b1c13a9386af477cc7c6dc8253efcd5d1f25",
+      "subject": 91,
+      "windows": 57
+    },
+    {
+      "file": "data\\S091\\S091R06.edf",
+      "name": "S091R06.edf",
+      "sha256": "b7d61422c998c20a1321c1dc8a1c4f8f33e47b31f8021f4f396ee3fce010f672",
+      "subject": 91,
+      "windows": 57
+    },
+    {
+      "file": "data\\S091\\S091R08.edf",
+      "name": "S091R08.edf",
+      "sha256": "d38c2dff0d43f699c7c2bde4387d52745f5073a827c2d41200e0aef9371015af",
+      "subject": 91,
+      "windows": 57
+    },
+    {
+      "file": "data\\S091\\S091R10.edf",
+      "name": "S091R10.edf",
+      "sha256": "1acf6fe5f95741ceb0db5a4bb741bdd8dd45e99530dd2e159c11ace48707a703",
+      "subject": 91,
+      "windows": 57
+    },
+    {
+      "file": "data\\S091\\S091R12.edf",
+      "name": "S091R12.edf",
+      "sha256": "3c17be3adc32ebdf36b4addb89fb78b0b0d0aed352497795aedd8f17cea30b4e",
+      "subject": 91,
+      "windows": 57
+    },
+    {
+      "file": "data\\S091\\S091R14.edf",
+      "name": "S091R14.edf",
+      "sha256": "1182c440b3bbee1cec62695b426e6d6021e86f2b40902c9579e2385bd9c6d53d",
+      "subject": 91,
+      "windows": 57
+    },
+    {
+      "file": "data\\S093\\S093R04.edf",
+      "name": "S093R04.edf",
+      "sha256": "cab05a2b51874a488cb968bb6c76afb883a7057e384c0af1b7a766e34f4a1de2",
+      "subject": 93,
+      "windows": 57
+    },
+    {
+      "file": "data\\S093\\S093R06.edf",
+      "name": "S093R06.edf",
+      "sha256": "fe0a178f7fcfcb2f60d9981e7d5c57caf1cffbac74b73e248b1f4ddcda8cd07f",
+      "subject": 93,
+      "windows": 57
+    },
+    {
+      "file": "data\\S093\\S093R08.edf",
+      "name": "S093R08.edf",
+      "sha256": "54d9a7c0997e29abaa6ffec4a48e32555fff894d83e778c5e974452665835d4d",
+      "subject": 93,
+      "windows": 57
+    },
+    {
+      "file": "data\\S093\\S093R10.edf",
+      "name": "S093R10.edf",
+      "sha256": "6f0f8189513bf06f9a0d7e694ad12b7efe948195f4b077a57706936b79dc6e6a",
+      "subject": 93,
+      "windows": 57
+    },
+    {
+      "file": "data\\S093\\S093R12.edf",
+      "name": "S093R12.edf",
+      "sha256": "3fea038b8ee2551bfa67f17a6dd668a30e70817996102b7b30dd7f8d7451bd47",
+      "subject": 93,
+      "windows": 57
+    },
+    {
+      "file": "data\\S093\\S093R14.edf",
+      "name": "S093R14.edf",
+      "sha256": "d061f438e28cebbadad78943f0d70cefc79b82b20ffc8d9421239ed5cf912aa5",
+      "subject": 93,
+      "windows": 57
+    },
+    {
+      "file": "data\\S094\\S094R04.edf",
+      "name": "S094R04.edf",
+      "sha256": "41b63eedefea1796e9289de2ead00b6e03bc6f8319cabe1cd293c981c4cfc406",
+      "subject": 94,
+      "windows": 57
+    },
+    {
+      "file": "data\\S094\\S094R06.edf",
+      "name": "S094R06.edf",
+      "sha256": "ff3769b67a9d0ef29467c4fe73ab47134557baae366284dff40c4e217cecb006",
+      "subject": 94,
+      "windows": 57
+    },
+    {
+      "file": "data\\S094\\S094R08.edf",
+      "name": "S094R08.edf",
+      "sha256": "a265132a093b20b1366ebdd17e77628a0b4feb3b02cf7c037fb092a03a1f47dd",
+      "subject": 94,
+      "windows": 57
+    },
+    {
+      "file": "data\\S094\\S094R10.edf",
+      "name": "S094R10.edf",
+      "sha256": "187f1af97f51fb5add42e3b511e70ce7ae19d30982f9e7c2901c9ee1aefd15c1",
+      "subject": 94,
+      "windows": 57
+    },
+    {
+      "file": "data\\S094\\S094R12.edf",
+      "name": "S094R12.edf",
+      "sha256": "2f70c608f9e291559ca1e135824ea1c8aa44eccdae35bd18705d5574abc68523",
+      "subject": 94,
+      "windows": 57
+    },
+    {
+      "file": "data\\S094\\S094R14.edf",
+      "name": "S094R14.edf",
+      "sha256": "4111e5c2b5d385cc8f0e5c7ba9757d8deac4cd9c969e44c4008593e78a5f7c70",
+      "subject": 94,
+      "windows": 57
+    },
+    {
+      "file": "data\\S095\\S095R04.edf",
+      "name": "S095R04.edf",
+      "sha256": "d6e647c36b24df0524c32d896328b876a079ae75be41aa665c5fb0871ace1430",
+      "subject": 95,
+      "windows": 58
+    },
+    {
+      "file": "data\\S095\\S095R06.edf",
+      "name": "S095R06.edf",
+      "sha256": "8f6847f949aba7a3aa2b5b2394e847a1ef5473f4dfe426792c7c8e75c13afe1b",
+      "subject": 95,
+      "windows": 58
+    },
+    {
+      "file": "data\\S095\\S095R08.edf",
+      "name": "S095R08.edf",
+      "sha256": "e3a48b8a9582fc7286a014902b73cdfec56c3cb1b4376822b5275178ef7d363d",
+      "subject": 95,
+      "windows": 58
+    },
+    {
+      "file": "data\\S095\\S095R10.edf",
+      "name": "S095R10.edf",
+      "sha256": "d3456f0afc83bf51ea717fdc7f379df64555397b3cd52951b8f4e0ba8bf3b220",
+      "subject": 95,
+      "windows": 58
+    },
+    {
+      "file": "data\\S095\\S095R12.edf",
+      "name": "S095R12.edf",
+      "sha256": "ec1661503c6628bda69ba9aff83004bd9528e282707e83f243dc906bcd64caec",
+      "subject": 95,
+      "windows": 58
+    },
+    {
+      "file": "data\\S095\\S095R14.edf",
+      "name": "S095R14.edf",
+      "sha256": "e38842403578f1438e2946e72257fa3ba5d8d422cc0303f35b50d3f2471c8aa5",
+      "subject": 95,
+      "windows": 58
+    },
+    {
+      "file": "data\\S096\\S096R04.edf",
+      "name": "S096R04.edf",
+      "sha256": "c39a9977ef6b916ec4183e678a0eedb12695ce9084e2a43fade39a6038cc907f",
+      "subject": 96,
+      "windows": 58
+    },
+    {
+      "file": "data\\S096\\S096R06.edf",
+      "name": "S096R06.edf",
+      "sha256": "f69902e69dc0894d9bbb2aa64a154571cd60d867c885578a35bb312ef6f9b831",
+      "subject": 96,
+      "windows": 58
+    },
+    {
+      "file": "data\\S096\\S096R08.edf",
+      "name": "S096R08.edf",
+      "sha256": "6dfcfa5182fc32ca2aa8bf74722f43cd992b2bce64cb7fc15a4ba13a9533fe10",
+      "subject": 96,
+      "windows": 58
+    },
+    {
+      "file": "data\\S096\\S096R10.edf",
+      "name": "S096R10.edf",
+      "sha256": "b5e8594fb191adf76d6f29a1607cde6435b25616b0fab99bc18f24adedb17dc3",
+      "subject": 96,
+      "windows": 58
+    },
+    {
+      "file": "data\\S096\\S096R12.edf",
+      "name": "S096R12.edf",
+      "sha256": "a55f541160ec1f29086e8ecc7e54ee60fd5d0ec9edbd40313c30bd4c7695c81d",
+      "subject": 96,
+      "windows": 58
+    },
+    {
+      "file": "data\\S096\\S096R14.edf",
+      "name": "S096R14.edf",
+      "sha256": "ad6c2bb5130d2c4379d08069f45be5bd6e16e2cf52d3d46c480a211ad4fc0c0c",
+      "subject": 96,
+      "windows": 58
+    },
+    {
+      "file": "data\\S097\\S097R04.edf",
+      "name": "S097R04.edf",
+      "sha256": "b179e92e1d5ff926d6aa88bf3c748201c8368312fb31b1d2bfb8bdd033c67cce",
+      "subject": 97,
+      "windows": 57
+    },
+    {
+      "file": "data\\S097\\S097R06.edf",
+      "name": "S097R06.edf",
+      "sha256": "f75339f76c9fdc59aff27e03ed839898bb9b3dea36ded727ff5287b85c274b79",
+      "subject": 97,
+      "windows": 57
+    },
+    {
+      "file": "data\\S097\\S097R08.edf",
+      "name": "S097R08.edf",
+      "sha256": "d36269db5e812dfe12879bdf3ecd1d1f7dc0319d59f897dae352e5e19532cb98",
+      "subject": 97,
+      "windows": 57
+    },
+    {
+      "file": "data\\S097\\S097R10.edf",
+      "name": "S097R10.edf",
+      "sha256": "6acfd4c3295829d636f686910d28b41a73fa1b6a26ae4d1a7fe30578f1049e7a",
+      "subject": 97,
+      "windows": 57
+    },
+    {
+      "file": "data\\S097\\S097R12.edf",
+      "name": "S097R12.edf",
+      "sha256": "afab0765b4ee4d03198c1e0a18a0f285c84d6734dbd1cf305886cf0d7464f433",
+      "subject": 97,
+      "windows": 57
+    },
+    {
+      "file": "data\\S097\\S097R14.edf",
+      "name": "S097R14.edf",
+      "sha256": "76520698cbd9ae79cfa6ababc8627fc60469dfd0f307eb4acf3ca96b5e67e099",
+      "subject": 97,
+      "windows": 57
+    },
+    {
+      "file": "data\\S098\\S098R04.edf",
+      "name": "S098R04.edf",
+      "sha256": "9bae31bf3add196cc4588f279b3a372112331b5b385eec4490f09a23c29a9468",
+      "subject": 98,
+      "windows": 57
+    },
+    {
+      "file": "data\\S098\\S098R06.edf",
+      "name": "S098R06.edf",
+      "sha256": "d07ce4a4f2d6eab3e8f0b3b45285302c9551a6562cb31a247f160d5d702e6b73",
+      "subject": 98,
+      "windows": 57
+    },
+    {
+      "file": "data\\S098\\S098R08.edf",
+      "name": "S098R08.edf",
+      "sha256": "e357cf8d5236aa3b63e212bccd663e8f07d8b98952d3ae301eca861a63736c19",
+      "subject": 98,
+      "windows": 57
+    },
+    {
+      "file": "data\\S098\\S098R10.edf",
+      "name": "S098R10.edf",
+      "sha256": "e7f29d50b356234f59f36e3f2e239864e40696bafa7f856f295900064ed8519a",
+      "subject": 98,
+      "windows": 57
+    },
+    {
+      "file": "data\\S098\\S098R12.edf",
+      "name": "S098R12.edf",
+      "sha256": "7523f3be8c00b0ffaf151c4e5f4b3407a88d499b65aeb8b37e6c37bdbed5bb01",
+      "subject": 98,
+      "windows": 57
+    },
+    {
+      "file": "data\\S098\\S098R14.edf",
+      "name": "S098R14.edf",
+      "sha256": "cd8fe3074a59818a00e8749cd0a3b9ada624955b56acf7cc81bc20824a7370bd",
+      "subject": 98,
+      "windows": 57
+    },
+    {
+      "file": "data\\S099\\S099R04.edf",
+      "name": "S099R04.edf",
+      "sha256": "c463ad89dc08d0d5e6fd9f766b0e1c743b802290d93a3c496a9faf3b8ed6032d",
+      "subject": 99,
+      "windows": 57
+    },
+    {
+      "file": "data\\S099\\S099R06.edf",
+      "name": "S099R06.edf",
+      "sha256": "02a19ca40ac26693a6763d2ebcdfae9e588dbc32cf6675cc236f0c9c17809899",
+      "subject": 99,
+      "windows": 57
+    },
+    {
+      "file": "data\\S099\\S099R08.edf",
+      "name": "S099R08.edf",
+      "sha256": "6c5630263f0e2a23e2ec4c57c00831ced0469b3fc4c8dc79cee7216bb85a4810",
+      "subject": 99,
+      "windows": 57
+    },
+    {
+      "file": "data\\S099\\S099R10.edf",
+      "name": "S099R10.edf",
+      "sha256": "d3b233a2403e3d00777830137377c4fd3bb4c9130a137439c6ecdd3e39066fef",
+      "subject": 99,
+      "windows": 57
+    },
+    {
+      "file": "data\\S099\\S099R12.edf",
+      "name": "S099R12.edf",
+      "sha256": "79a4364092c5678b43071c5907afe061974346751bd90a2d8eabdc7ef8808e32",
+      "subject": 99,
+      "windows": 57
+    },
+    {
+      "file": "data\\S099\\S099R14.edf",
+      "name": "S099R14.edf",
+      "sha256": "1a56b53c56685a91872ca0e57ed2cc13f88fd70b0bdfa369f1cc2ae19dd19f34",
+      "subject": 99,
+      "windows": 57
+    },
+    {
+      "file": "data\\S100\\S100R04.edf",
+      "name": "S100R04.edf",
+      "sha256": "0b8af6ed149b8b8d05a5d25da8896c6b555a199002acc0705dc1c5a01e489ea4",
+      "subject": 100,
+      "windows": 69
+    },
+    {
+      "file": "data\\S100\\S100R06.edf",
+      "name": "S100R06.edf",
+      "sha256": "e57c7986d7814bd142c3cbd525d9602bf00023d397a5e9a89e4646cfae0a8163",
+      "subject": 100,
+      "windows": 69
+    },
+    {
+      "file": "data\\S100\\S100R08.edf",
+      "name": "S100R08.edf",
+      "sha256": "8371eec06d0b1ff62d10e016124e3bc2db411ab6764fea572fb2d1f25a6afd97",
+      "subject": 100,
+      "windows": 69
+    },
+    {
+      "file": "data\\S100\\S100R10.edf",
+      "name": "S100R10.edf",
+      "sha256": "e68dbed45e873cf275dc2174c7b56ba2fb2ac2ecf162bc7ba7cff5ed0d789cc6",
+      "subject": 100,
+      "windows": 69
+    },
+    {
+      "file": "data\\S100\\S100R12.edf",
+      "name": "S100R12.edf",
+      "sha256": "6dbc4350c7e26c46b96ece5cd7ae2cdf1a9303d237d7089216e5facbc1d25538",
+      "subject": 100,
+      "windows": 69
+    },
+    {
+      "file": "data\\S100\\S100R14.edf",
+      "name": "S100R14.edf",
+      "sha256": "e80cc42dc4b5dca4cd37bff1a44d971452d265d825f893cb52a6b71d61922882",
+      "subject": 100,
+      "windows": 69
+    },
+    {
+      "file": "data\\S101\\S101R04.edf",
+      "name": "S101R04.edf",
+      "sha256": "6618bca949e60277dc7a6a23e9fcc5e1d582165550fa31b391a132b2b30b2ace",
+      "subject": 101,
+      "windows": 58
+    },
+    {
+      "file": "data\\S101\\S101R06.edf",
+      "name": "S101R06.edf",
+      "sha256": "1a4573d0f58b9431883c95b5f4d7695d352632f7d0d40698f4cc82081561e23f",
+      "subject": 101,
+      "windows": 58
+    },
+    {
+      "file": "data\\S101\\S101R08.edf",
+      "name": "S101R08.edf",
+      "sha256": "6e3be34d8b83eac9aca9438049e9de0a8026d6d861e1a0cde5a2df3b4c225331",
+      "subject": 101,
+      "windows": 58
+    },
+    {
+      "file": "data\\S101\\S101R10.edf",
+      "name": "S101R10.edf",
+      "sha256": "e90eeb58bf74f072e1a7382befc414f5f4c6a88cfd0c46e67b59bb59c09e404e",
+      "subject": 101,
+      "windows": 58
+    },
+    {
+      "file": "data\\S101\\S101R12.edf",
+      "name": "S101R12.edf",
+      "sha256": "89538acbaec07991b51b64bb1dd2b7e3927a4436f02028410de95d06e85f683c",
+      "subject": 101,
+      "windows": 58
+    },
+    {
+      "file": "data\\S101\\S101R14.edf",
+      "name": "S101R14.edf",
+      "sha256": "ea43cff7ba5813903ce1695cbdac51c5ffecac98e09c974e3e63645dec45f9d1",
+      "subject": 101,
+      "windows": 58
+    },
+    {
+      "file": "data\\S102\\S102R04.edf",
+      "name": "S102R04.edf",
+      "sha256": "a66ad16f27f36c7fd126e15d47eae464e52c906eb5777c9188f392d0db97169e",
+      "subject": 102,
+      "windows": 55
+    },
+    {
+      "file": "data\\S102\\S102R06.edf",
+      "name": "S102R06.edf",
+      "sha256": "2275d9b0af1689c652d0846747eef993479998941fe7dbd3fc1206e39922b67d",
+      "subject": 102,
+      "windows": 55
+    },
+    {
+      "file": "data\\S102\\S102R08.edf",
+      "name": "S102R08.edf",
+      "sha256": "6155ab874f65352641325fa1a308cca891820821572a28cae81a87740a046883",
+      "subject": 102,
+      "windows": 55
+    },
+    {
+      "file": "data\\S102\\S102R10.edf",
+      "name": "S102R10.edf",
+      "sha256": "0dd5cabe19f4a7be3e907a69b752c41d459da617fe1b4110ed4bf8400a912666",
+      "subject": 102,
+      "windows": 55
+    },
+    {
+      "file": "data\\S102\\S102R12.edf",
+      "name": "S102R12.edf",
+      "sha256": "bdfca4e013a18c8f43c424fd3acf604c231b1405e12c86dc7dd902b427d235a0",
+      "subject": 102,
+      "windows": 55
+    },
+    {
+      "file": "data\\S102\\S102R14.edf",
+      "name": "S102R14.edf",
+      "sha256": "9c983d89d2df07f4477a73b17c5226166f859498f1f859fa64ca92ea3b144427",
+      "subject": 102,
+      "windows": 58
+    },
+    {
+      "file": "data\\S103\\S103R04.edf",
+      "name": "S103R04.edf",
+      "sha256": "a4c707cbd94c08bb37718f9c7d03c7259389e4e43e9418f3887de35acfb1125f",
+      "subject": 103,
+      "windows": 58
+    },
+    {
+      "file": "data\\S103\\S103R06.edf",
+      "name": "S103R06.edf",
+      "sha256": "1f716bfca1542c8a270fa5ec298ac2bc5d2fb47590d2d9ef1209c3ba2cde95bc",
+      "subject": 103,
+      "windows": 58
+    },
+    {
+      "file": "data\\S103\\S103R08.edf",
+      "name": "S103R08.edf",
+      "sha256": "9a594869f6cfff74f5d448abd2268870fa98c57381bdfb3eeb7bf7372daabf2d",
+      "subject": 103,
+      "windows": 58
+    },
+    {
+      "file": "data\\S103\\S103R10.edf",
+      "name": "S103R10.edf",
+      "sha256": "ecc2b6bf5823c8aee52aeb1093804a42139993110ad49cf584a78e87b6c63c93",
+      "subject": 103,
+      "windows": 58
+    },
+    {
+      "file": "data\\S103\\S103R12.edf",
+      "name": "S103R12.edf",
+      "sha256": "96ea0eb56fb4470b1be09516ccd0561b857748abed9c6afd5302b24c32430aca",
+      "subject": 103,
+      "windows": 58
+    },
+    {
+      "file": "data\\S103\\S103R14.edf",
+      "name": "S103R14.edf",
+      "sha256": "0b97a59662e0f0cd76ee688f4080ccf71a93bb5db06d0dadc82c970c4aa62f92",
+      "subject": 103,
+      "windows": 58
+    },
+    {
+      "file": "data\\S104\\S104R04.edf",
+      "name": "S104R04.edf",
+      "sha256": "21f1d57c977b6dd8e9d3e1a5893431cf4bf0a142c850e273cb34f7e0864dedab",
+      "subject": 104,
+      "windows": 57
+    },
+    {
+      "file": "data\\S104\\S104R06.edf",
+      "name": "S104R06.edf",
+      "sha256": "b32a0d5028810a98f7712b58ec2c6009f135d0727d03abd0debbeb3cc9190277",
+      "subject": 104,
+      "windows": 57
+    },
+    {
+      "file": "data\\S104\\S104R08.edf",
+      "name": "S104R08.edf",
+      "sha256": "505ca2e90c3476a945714776461c10ce6112ad70b5893b2ac80722b56d26693f",
+      "subject": 104,
+      "windows": 49
+    },
+    {
+      "file": "data\\S104\\S104R10.edf",
+      "name": "S104R10.edf",
+      "sha256": "2fa882510d50bd3492537b204eeaa5f29e646bb81388ec119276aff07d8ddd94",
+      "subject": 104,
+      "windows": 57
+    },
+    {
+      "file": "data\\S104\\S104R12.edf",
+      "name": "S104R12.edf",
+      "sha256": "541340f418003d02928cfd51baeead5dcf82a405bc6dc20499e129d43dd8e8d2",
+      "subject": 104,
+      "windows": 57
+    },
+    {
+      "file": "data\\S104\\S104R14.edf",
+      "name": "S104R14.edf",
+      "sha256": "f1f07d0e2801a69d6dd1991273efbdef58edb92220425168ca195fabc7373327",
+      "subject": 104,
+      "windows": 57
+    },
+    {
+      "file": "data\\S105\\S105R04.edf",
+      "name": "S105R04.edf",
+      "sha256": "218e3e8ba2bc171a3c6dd5891e6cd604c8fec4f32fe2d4c274732ef880264180",
+      "subject": 105,
+      "windows": 57
+    },
+    {
+      "file": "data\\S105\\S105R06.edf",
+      "name": "S105R06.edf",
+      "sha256": "f80b5f1ae34d833fc370e17a8e369609240a43f2dcad050eed9b393a32cc4475",
+      "subject": 105,
+      "windows": 57
+    },
+    {
+      "file": "data\\S105\\S105R08.edf",
+      "name": "S105R08.edf",
+      "sha256": "52bca66d6e03db2c45e6cf560f54d13abe113ad3fca5396ac4c6fda7796e36c1",
+      "subject": 105,
+      "windows": 57
+    },
+    {
+      "file": "data\\S105\\S105R10.edf",
+      "name": "S105R10.edf",
+      "sha256": "3367bdaef3d66d056ec64c553ecb2fecf7fb19677b0d310e4fa6c7501052b7c5",
+      "subject": 105,
+      "windows": 57
+    },
+    {
+      "file": "data\\S105\\S105R12.edf",
+      "name": "S105R12.edf",
+      "sha256": "926fe3afca0077495884cbd67a09761d0a7cbb956c37dc7c140165798b510891",
+      "subject": 105,
+      "windows": 57
+    },
+    {
+      "file": "data\\S105\\S105R14.edf",
+      "name": "S105R14.edf",
+      "sha256": "cd55636e49e04b863df13ab0aa09bc5294eef100f8bc055cbc528f316c415aa6",
+      "subject": 105,
+      "windows": 57
+    },
+    {
+      "file": "data\\S106\\S106R04.edf",
+      "name": "S106R04.edf",
+      "sha256": "7d7599596aacb4635049041a26635e1e14b6b96437a3304701a2a3d7f7cc8c05",
+      "subject": 106,
+      "windows": 58
+    },
+    {
+      "file": "data\\S106\\S106R06.edf",
+      "name": "S106R06.edf",
+      "sha256": "d36e4c2a47438a8c4bd92caae50c73825e7927b4011f44bef010a43982a99022",
+      "subject": 106,
+      "windows": 58
+    },
+    {
+      "file": "data\\S106\\S106R08.edf",
+      "name": "S106R08.edf",
+      "sha256": "e75bafd408f19d7c04d86479a414c0cc29be39150f20b9e676dfb40843f34792",
+      "subject": 106,
+      "windows": 58
+    },
+    {
+      "file": "data\\S106\\S106R10.edf",
+      "name": "S106R10.edf",
+      "sha256": "42a957d437ba3b040aba7f84da7d0d30989268f5dffd9e9824436ac99eead107",
+      "subject": 106,
+      "windows": 58
+    },
+    {
+      "file": "data\\S106\\S106R12.edf",
+      "name": "S106R12.edf",
+      "sha256": "1ea2b9ed0d8f02557b21bee5b70514b641e68321b3363cc3325b942832005a99",
+      "subject": 106,
+      "windows": 58
+    },
+    {
+      "file": "data\\S106\\S106R14.edf",
+      "name": "S106R14.edf",
+      "sha256": "27e090ed4774109e03a7b986ebf7f8f617eef959906987a8f98e4599e285b653",
+      "subject": 106,
+      "windows": 58
+    },
+    {
+      "file": "data\\S107\\S107R04.edf",
+      "name": "S107R04.edf",
+      "sha256": "7a4eb02e295694a920cc1db2b57bce8024b131dbbd1960310f4c5ac78d614371",
+      "subject": 107,
+      "windows": 58
+    },
+    {
+      "file": "data\\S107\\S107R06.edf",
+      "name": "S107R06.edf",
+      "sha256": "f164b842f5743e05ae7c67e4a190527b6f53cd7c4d6b8e7e34ee8c4f494c137e",
+      "subject": 107,
+      "windows": 58
+    },
+    {
+      "file": "data\\S107\\S107R08.edf",
+      "name": "S107R08.edf",
+      "sha256": "0561cb71fa613df859d632d315cd694a686a0d871ee6661d645bc7e9355a6f0b",
+      "subject": 107,
+      "windows": 58
+    },
+    {
+      "file": "data\\S107\\S107R10.edf",
+      "name": "S107R10.edf",
+      "sha256": "447972429a3a7ee6e6bbabd66b2dc3182b2ee8afa60b8dc354dd9b90837cd269",
+      "subject": 107,
+      "windows": 58
+    },
+    {
+      "file": "data\\S107\\S107R12.edf",
+      "name": "S107R12.edf",
+      "sha256": "1f61ae883dcb0973b8aae174b588eb352e3d55cd32006cd3a083bf019ece19a9",
+      "subject": 107,
+      "windows": 58
+    },
+    {
+      "file": "data\\S107\\S107R14.edf",
+      "name": "S107R14.edf",
+      "sha256": "1a9669549bca2d45e36cd14ad90df230987fadb9eba18af366054390599025f9",
+      "subject": 107,
+      "windows": 58
+    },
+    {
+      "file": "data\\S108\\S108R04.edf",
+      "name": "S108R04.edf",
+      "sha256": "7c56ee104d1b080834992d79fcfdf9f995965f0a416a66fed454784486d97d40",
+      "subject": 108,
+      "windows": 57
+    },
+    {
+      "file": "data\\S108\\S108R06.edf",
+      "name": "S108R06.edf",
+      "sha256": "79c8e5268af37c118dd3b380918b58ccbd90ef51a44f571d6b718929322be16b",
+      "subject": 108,
+      "windows": 57
+    },
+    {
+      "file": "data\\S108\\S108R08.edf",
+      "name": "S108R08.edf",
+      "sha256": "472179c1c0efd3662cbd47ae8ab1be2aef9ec8db8344c086f79c3ac2cd5b5fd3",
+      "subject": 108,
+      "windows": 57
+    },
+    {
+      "file": "data\\S108\\S108R10.edf",
+      "name": "S108R10.edf",
+      "sha256": "da4adc3a144f5699b4a4facd89dc85a4617170ae84828ad0a909d154979751a8",
+      "subject": 108,
+      "windows": 57
+    },
+    {
+      "file": "data\\S108\\S108R12.edf",
+      "name": "S108R12.edf",
+      "sha256": "424aa46e174d38f3395647a591c20aedcecf29989f98a6006a77502af9a2add7",
+      "subject": 108,
+      "windows": 57
+    },
+    {
+      "file": "data\\S108\\S108R14.edf",
+      "name": "S108R14.edf",
+      "sha256": "c51f9e98fc6c4dab6a73fe3ec7363e3ae2c721cde414a46cf4e1fad1bf9d81ff",
+      "subject": 108,
+      "windows": 57
+    },
+    {
+      "file": "data\\S109\\S109R04.edf",
+      "name": "S109R04.edf",
+      "sha256": "c267b8aa26c70924fc9cb9fc8596b351a83894490bab95325f738d68829aab3e",
+      "subject": 109,
+      "windows": 57
+    },
+    {
+      "file": "data\\S109\\S109R06.edf",
+      "name": "S109R06.edf",
+      "sha256": "5a685c86cf1e3d85e6c7aa58d7d9eabf048d0e1192951777f30f97dfb675bf3e",
+      "subject": 109,
+      "windows": 57
+    },
+    {
+      "file": "data\\S109\\S109R08.edf",
+      "name": "S109R08.edf",
+      "sha256": "879f8c8cda430e95bcda881f9cb1ede5e0693c9b83849d659e60082dd3e8706d",
+      "subject": 109,
+      "windows": 57
+    },
+    {
+      "file": "data\\S109\\S109R10.edf",
+      "name": "S109R10.edf",
+      "sha256": "b147611b45da6fd50f0df50f78be9b4782f85a1d5b43edfc0d428ec519bf5012",
+      "subject": 109,
+      "windows": 57
+    },
+    {
+      "file": "data\\S109\\S109R12.edf",
+      "name": "S109R12.edf",
+      "sha256": "b9f0f477c70ce519595b74c887af790c78c77a7f67279fabc7fba2989ee59782",
+      "subject": 109,
+      "windows": 57
+    },
+    {
+      "file": "data\\S109\\S109R14.edf",
+      "name": "S109R14.edf",
+      "sha256": "40ff8875daf98e4614854d1bb6bdf97b85b386b9caddc0dc944414fec0d049fe",
+      "subject": 109,
+      "windows": 57
+    }
+  ],
+  "val": [
+    {
+      "file": "data\\S037\\S037R04.edf",
+      "name": "S037R04.edf",
+      "sha256": "058d115743bbd3a114a21aa839415312b7210f4aabba8260ec7b9b471430c17a",
+      "subject": 37,
+      "windows": 128
+    },
+    {
+      "file": "data\\S037\\S037R06.edf",
+      "name": "S037R06.edf",
+      "sha256": "7aa020ed64d5fbbacbb5d44fb6aaf1fef2bc6d97c5e55a2827f7620055652b34",
+      "subject": 37,
+      "windows": 128
+    },
+    {
+      "file": "data\\S037\\S037R08.edf",
+      "name": "S037R08.edf",
+      "sha256": "7b21a0f65631f91e46812aac3a2c3d46b9da9e847b2d0289f618419827973e4d",
+      "subject": 37,
+      "windows": 128
+    },
+    {
+      "file": "data\\S037\\S037R10.edf",
+      "name": "S037R10.edf",
+      "sha256": "89a3de5959e5855294d1b86d14b1648909d4c2657fba6a2da289d00364eafd03",
+      "subject": 37,
+      "windows": 128
+    },
+    {
+      "file": "data\\S037\\S037R12.edf",
+      "name": "S037R12.edf",
+      "sha256": "ca053b2a09045e39cd0ecf2d7f50e4c067a515becfaaa7ade1f4dd4a06f91b6a",
+      "subject": 37,
+      "windows": 128
+    },
+    {
+      "file": "data\\S037\\S037R14.edf",
+      "name": "S037R14.edf",
+      "sha256": "a3c62714157519822f6820b551505a2329b01ae4359ba6f1099e99b513418dd5",
+      "subject": 37,
+      "windows": 128
+    },
+    {
+      "file": "data\\S038\\S038R04.edf",
+      "name": "S038R04.edf",
+      "sha256": "45e64556375b00e2a2541ed5e14f96c79f4b86c18d54fcb1bafb2508c1ef06f2",
+      "subject": 38,
+      "windows": 127
+    },
+    {
+      "file": "data\\S038\\S038R06.edf",
+      "name": "S038R06.edf",
+      "sha256": "bded2cfd25b9240d522d3e5858a6325b0ae13d46ed9cb01c5dad5634c6136227",
+      "subject": 38,
+      "windows": 127
+    },
+    {
+      "file": "data\\S038\\S038R08.edf",
+      "name": "S038R08.edf",
+      "sha256": "2f5146836f84423a5dc0a274f4d9da645bf7e485a5100d74cf98508bdac29b69",
+      "subject": 38,
+      "windows": 127
+    },
+    {
+      "file": "data\\S038\\S038R10.edf",
+      "name": "S038R10.edf",
+      "sha256": "c358329a87e97ea80a3daf5702e9d7114e954bd98dca5a157702ed096f3b04ac",
+      "subject": 38,
+      "windows": 127
+    },
+    {
+      "file": "data\\S038\\S038R12.edf",
+      "name": "S038R12.edf",
+      "sha256": "edb6693591ebc3e273004339ec6d5eb7b11c60604828cca5e61e0d4df8eb22c1",
+      "subject": 38,
+      "windows": 127
+    },
+    {
+      "file": "data\\S038\\S038R14.edf",
+      "name": "S038R14.edf",
+      "sha256": "160da28cda376cf3e4206f7892f9efcf9342cc701bd9136a31d57d71048451f6",
+      "subject": 38,
+      "windows": 127
+    },
+    {
+      "file": "data\\S039\\S039R04.edf",
+      "name": "S039R04.edf",
+      "sha256": "57302f5f9cd1714693e52b7785a839666da1560ee88b00779fe7f18f56899324",
+      "subject": 39,
+      "windows": 127
+    },
+    {
+      "file": "data\\S039\\S039R06.edf",
+      "name": "S039R06.edf",
+      "sha256": "8512ad15c7d2f497fd1d48753b10f81d6dfde4a1c27434499cf1f50e4e066b32",
+      "subject": 39,
+      "windows": 127
+    },
+    {
+      "file": "data\\S039\\S039R08.edf",
+      "name": "S039R08.edf",
+      "sha256": "4f5f011e61932f4f5998692bd6324c70b2286191dca137e340afbd4f9b7b93ae",
+      "subject": 39,
+      "windows": 127
+    },
+    {
+      "file": "data\\S039\\S039R10.edf",
+      "name": "S039R10.edf",
+      "sha256": "4e1fe26c20c3990f2a197c6f4090613de90eab0699c4606daa9bfca9eaefdd77",
+      "subject": 39,
+      "windows": 127
+    },
+    {
+      "file": "data\\S039\\S039R12.edf",
+      "name": "S039R12.edf",
+      "sha256": "19078a959cce7c535e92c6fdc557dbd01c162549784a409af79929d9c4f20e16",
+      "subject": 39,
+      "windows": 127
+    },
+    {
+      "file": "data\\S039\\S039R14.edf",
+      "name": "S039R14.edf",
+      "sha256": "29a2f92b3a9ddad0d55ff5440eea81b69fcf6b21e62e33c3dbfdb42fc1398190",
+      "subject": 39,
+      "windows": 127
+    },
+    {
+      "file": "data\\S040\\S040R04.edf",
+      "name": "S040R04.edf",
+      "sha256": "7e57eaba05275c3238d5fc60b1e696ffab146d578449abe50113f8b0dc388c12",
+      "subject": 40,
+      "windows": 127
+    },
+    {
+      "file": "data\\S040\\S040R06.edf",
+      "name": "S040R06.edf",
+      "sha256": "82f87f29942e399a8d0f996ee8132b8f0028f159826bf31416e1b98a5676017f",
+      "subject": 40,
+      "windows": 127
+    },
+    {
+      "file": "data\\S040\\S040R08.edf",
+      "name": "S040R08.edf",
+      "sha256": "941d55ce92107bf7cab012df55566d5dedb0f7b0f13a408dd0a4feeae2d16da8",
+      "subject": 40,
+      "windows": 127
+    },
+    {
+      "file": "data\\S040\\S040R10.edf",
+      "name": "S040R10.edf",
+      "sha256": "5d6089202962ef26fa68fec40221916256c07e0fb7017fed0dd63ad9a9fe3fe6",
+      "subject": 40,
+      "windows": 127
+    },
+    {
+      "file": "data\\S040\\S040R12.edf",
+      "name": "S040R12.edf",
+      "sha256": "4039c3d1a84f9cf689592549332130bfcd37e6739d8e978046f1427af22b10d5",
+      "subject": 40,
+      "windows": 127
+    },
+    {
+      "file": "data\\S040\\S040R14.edf",
+      "name": "S040R14.edf",
+      "sha256": "e439a81cf9c84fb35c9764ba5e760806fa638bb99fe0c222f9fca85e948cb72c",
+      "subject": 40,
+      "windows": 127
+    },
+    {
+      "file": "data\\S041\\S041R04.edf",
+      "name": "S041R04.edf",
+      "sha256": "d814dd4d8d3d1e3853051e48cd3ac5e4761c3ed33a509d3c06ec946b9394c534",
+      "subject": 41,
+      "windows": 128
+    },
+    {
+      "file": "data\\S041\\S041R06.edf",
+      "name": "S041R06.edf",
+      "sha256": "171ccfca39f773142019df61be511b23536720e385ad4e38e92c4c9a24a8870e",
+      "subject": 41,
+      "windows": 128
+    },
+    {
+      "file": "data\\S041\\S041R08.edf",
+      "name": "S041R08.edf",
+      "sha256": "daba914c30b37217f9ed61f4f79157f9e23372ed083260c47edcbda4359c97f1",
+      "subject": 41,
+      "windows": 128
+    },
+    {
+      "file": "data\\S041\\S041R10.edf",
+      "name": "S041R10.edf",
+      "sha256": "4c75369bddd2fc10cbf7777bbb1c7c289547ab6f10bf05ebe4a9bbd37d9fedc4",
+      "subject": 41,
+      "windows": 128
+    },
+    {
+      "file": "data\\S041\\S041R12.edf",
+      "name": "S041R12.edf",
+      "sha256": "99f13ffe9ca9d9a3d680360b91555e73f190d91948c80ab8415b901b42350bc0",
+      "subject": 41,
+      "windows": 128
+    },
+    {
+      "file": "data\\S041\\S041R14.edf",
+      "name": "S041R14.edf",
+      "sha256": "dd94f1e4d2b83ccf6b984922886bcbdb9a2923ae8ea0756699114c50526399e8",
+      "subject": 41,
+      "windows": 128
+    },
+    {
+      "file": "data\\S042\\S042R04.edf",
+      "name": "S042R04.edf",
+      "sha256": "278f745b79a507e87c4a4fe97542416b7723ee66e6960a459d43995486cf60bf",
+      "subject": 42,
+      "windows": 127
+    },
+    {
+      "file": "data\\S042\\S042R06.edf",
+      "name": "S042R06.edf",
+      "sha256": "d4bcaf4ed157911a326c61770386a2d9c95dd8e60d8b3d035efc8266dea1292b",
+      "subject": 42,
+      "windows": 127
+    },
+    {
+      "file": "data\\S042\\S042R08.edf",
+      "name": "S042R08.edf",
+      "sha256": "b277ee780d7ed612958ca36ea7db2be9797001d5afcaf1dc20cf554dd774d18f",
+      "subject": 42,
+      "windows": 127
+    },
+    {
+      "file": "data\\S042\\S042R10.edf",
+      "name": "S042R10.edf",
+      "sha256": "a414c5017fa91f1f099174fa99bd13b3391b68fa1473cb0b6642debf264365f1",
+      "subject": 42,
+      "windows": 127
+    },
+    {
+      "file": "data\\S042\\S042R12.edf",
+      "name": "S042R12.edf",
+      "sha256": "e327ec08604c1a835bd0082c79c2b4f44ec22c1e0b39d12ca7be6c80d1acc8d9",
+      "subject": 42,
+      "windows": 127
+    },
+    {
+      "file": "data\\S042\\S042R14.edf",
+      "name": "S042R14.edf",
+      "sha256": "c5292099a382f2a0279cfc29f3a86322e8b607f5329f2295524faa528b7f23fb",
+      "subject": 42,
+      "windows": 127
+    },
+    {
+      "file": "data\\S043\\S043R04.edf",
+      "name": "S043R04.edf",
+      "sha256": "e841bfd7c22f200ed1999fd56466b9c13b05c5bfaf0c1ee30a2685827a137b85",
+      "subject": 43,
+      "windows": 127
+    },
+    {
+      "file": "data\\S043\\S043R06.edf",
+      "name": "S043R06.edf",
+      "sha256": "d58bdfae3036681d8f041ebd230537fe396023f8c42ed6f54003627b50c0dcd6",
+      "subject": 43,
+      "windows": 127
+    },
+    {
+      "file": "data\\S043\\S043R08.edf",
+      "name": "S043R08.edf",
+      "sha256": "9359ced76df3828782fe5ab696efdef57b54e87be5363f2f3f07f8d4b3ac0adb",
+      "subject": 43,
+      "windows": 127
+    },
+    {
+      "file": "data\\S043\\S043R10.edf",
+      "name": "S043R10.edf",
+      "sha256": "050765b97761f0943cfd1f95fdb707a2b7cf52b26b8a2899a140bcaf502d3a20",
+      "subject": 43,
+      "windows": 127
+    },
+    {
+      "file": "data\\S043\\S043R12.edf",
+      "name": "S043R12.edf",
+      "sha256": "514e5dd961671fbc4e1e23f852ac6e82320be1ef8b65383602c368f6de946909",
+      "subject": 43,
+      "windows": 127
+    },
+    {
+      "file": "data\\S043\\S043R14.edf",
+      "name": "S043R14.edf",
+      "sha256": "60940854f70ceaf6fd2438544df485283deb3e6dbb2037b48a8f981e9d8e0fc8",
+      "subject": 43,
+      "windows": 127
+    }
+  ],
+  "test": [
+    {
+      "file": "data\\S044\\S044R04.edf",
+      "name": "S044R04.edf",
+      "sha256": "5da0315dd8b4e33769cbaf69b91e88845cd460f406fc0c72b793bc1f6b2229d2",
+      "subject": 44,
+      "windows": 127
+    },
+    {
+      "file": "data\\S044\\S044R06.edf",
+      "name": "S044R06.edf",
+      "sha256": "d16e19dd5d5ecb9b871c11ca624ad8471c3088a3500a65314ec04f3056551e44",
+      "subject": 44,
+      "windows": 127
+    },
+    {
+      "file": "data\\S044\\S044R08.edf",
+      "name": "S044R08.edf",
+      "sha256": "5f85b54550e4f648712fbd56a6edda9df6d93f0169b057dcd79ffc0a20224988",
+      "subject": 44,
+      "windows": 127
+    },
+    {
+      "file": "data\\S044\\S044R10.edf",
+      "name": "S044R10.edf",
+      "sha256": "0d7bf36388fd847667152db2d79177868cd25981779cd66edbccdbb5646d7c58",
+      "subject": 44,
+      "windows": 127
+    },
+    {
+      "file": "data\\S044\\S044R12.edf",
+      "name": "S044R12.edf",
+      "sha256": "84d09ee270206ab1f93595cb00d28b51af2cee24f4dc44c23a38464db833d463",
+      "subject": 44,
+      "windows": 127
+    },
+    {
+      "file": "data\\S044\\S044R14.edf",
+      "name": "S044R14.edf",
+      "sha256": "717ec3207574cd4152200d6f57d531bcb9c699b4f321d34754d055407bc0a542",
+      "subject": 44,
+      "windows": 127
+    },
+    {
+      "file": "data\\S045\\S045R04.edf",
+      "name": "S045R04.edf",
+      "sha256": "655d2602c087d8f9efa32722bb32aceed76cab3c72570516df12e41458a25482",
+      "subject": 45,
+      "windows": 127
+    },
+    {
+      "file": "data\\S045\\S045R06.edf",
+      "name": "S045R06.edf",
+      "sha256": "0a2348d5e52f55836b1154606d89d530f0fc914885cc334ec430c304f7a0627a",
+      "subject": 45,
+      "windows": 127
+    },
+    {
+      "file": "data\\S045\\S045R08.edf",
+      "name": "S045R08.edf",
+      "sha256": "8e3ac9f836029bfdca587290743f5b7a190f2470f55fcdccbecf9eb7bb3aa40a",
+      "subject": 45,
+      "windows": 127
+    },
+    {
+      "file": "data\\S045\\S045R10.edf",
+      "name": "S045R10.edf",
+      "sha256": "309184404b1ef8d649d7e8c6177b48a75fb4eaa655eb49d96a797f92b79d3b67",
+      "subject": 45,
+      "windows": 127
+    },
+    {
+      "file": "data\\S045\\S045R12.edf",
+      "name": "S045R12.edf",
+      "sha256": "171f3487729fbbea555c923c74b8ce1e0f408aab10205cc95d2f498ba3220b2b",
+      "subject": 45,
+      "windows": 127
+    },
+    {
+      "file": "data\\S045\\S045R14.edf",
+      "name": "S045R14.edf",
+      "sha256": "b7cb236b51fc8acf948277e703c2bfb04fe5515e3036a7a1d1c8df5a5333a837",
+      "subject": 45,
+      "windows": 127
+    },
+    {
+      "file": "data\\S046\\S046R04.edf",
+      "name": "S046R04.edf",
+      "sha256": "ed0b219b3b7f3a340b504a801044b8a6c9c33095a59a3dfab535c6a06abd0670",
+      "subject": 46,
+      "windows": 130
+    },
+    {
+      "file": "data\\S046\\S046R06.edf",
+      "name": "S046R06.edf",
+      "sha256": "a7e2bb4b01b80d2a367d92755a106f908a09716da557f527876d6feef610482b",
+      "subject": 46,
+      "windows": 130
+    },
+    {
+      "file": "data\\S046\\S046R08.edf",
+      "name": "S046R08.edf",
+      "sha256": "30e3df4eb6380358330a30b9d9906286a110c46a5eae2a991e83ced4a2abe3b4",
+      "subject": 46,
+      "windows": 130
+    },
+    {
+      "file": "data\\S046\\S046R10.edf",
+      "name": "S046R10.edf",
+      "sha256": "884de1d68843591d3e82f99a1b9c88e1bd9293ce0dede387c14a66446c6f74bb",
+      "subject": 46,
+      "windows": 130
+    },
+    {
+      "file": "data\\S046\\S046R12.edf",
+      "name": "S046R12.edf",
+      "sha256": "3238e8feb6b1faeb6130cc813b0c147eff986e9332cbffe7b0dd9c5a87975c1b",
+      "subject": 46,
+      "windows": 130
+    },
+    {
+      "file": "data\\S046\\S046R14.edf",
+      "name": "S046R14.edf",
+      "sha256": "1583e16bc35be30f73901d64a976852fdf89fbf11cefb7b71473875497a9110e",
+      "subject": 46,
+      "windows": 130
+    },
+    {
+      "file": "data\\S047\\S047R04.edf",
+      "name": "S047R04.edf",
+      "sha256": "67a0ab9dbf9e0164fbe16036ec578b89056fdfe8efdb1eb4aa441502a23b5a5a",
+      "subject": 47,
+      "windows": 127
+    },
+    {
+      "file": "data\\S047\\S047R06.edf",
+      "name": "S047R06.edf",
+      "sha256": "49d91dcc440c3579b89a557d2aadf39c3fd80f1ae219e91c6d4fc8c36c880562",
+      "subject": 47,
+      "windows": 127
+    },
+    {
+      "file": "data\\S047\\S047R08.edf",
+      "name": "S047R08.edf",
+      "sha256": "4de761cc5ffcb89ae9a1d4e206a0397742e7a6e34e458bdf8e50883a3f7f6328",
+      "subject": 47,
+      "windows": 127
+    },
+    {
+      "file": "data\\S047\\S047R10.edf",
+      "name": "S047R10.edf",
+      "sha256": "65fa985cd59fb7c1d5e2cebea93e23608c59ebce4e4e7f69e4cc23542290dda8",
+      "subject": 47,
+      "windows": 127
+    },
+    {
+      "file": "data\\S047\\S047R12.edf",
+      "name": "S047R12.edf",
+      "sha256": "d457e75b37b82724af1b7024194e5c4858b31402b01f8b2691bc9d4bd6ea112c",
+      "subject": 47,
+      "windows": 127
+    },
+    {
+      "file": "data\\S047\\S047R14.edf",
+      "name": "S047R14.edf",
+      "sha256": "225c6e69e9f83c33c7529bc91bbd5a446df75589abb2c9d67b34f6b819561720",
+      "subject": 47,
+      "windows": 127
+    },
+    {
+      "file": "data\\S048\\S048R04.edf",
+      "name": "S048R04.edf",
+      "sha256": "0916751e1b738588b93540043b78ea96f033b83ed87141a7cde6351409020d1c",
+      "subject": 48,
+      "windows": 127
+    },
+    {
+      "file": "data\\S048\\S048R06.edf",
+      "name": "S048R06.edf",
+      "sha256": "195f272f2e56fdd9e6b3151982c59bc5bdac42cbcf26cf75846872378ec317d9",
+      "subject": 48,
+      "windows": 127
+    },
+    {
+      "file": "data\\S048\\S048R08.edf",
+      "name": "S048R08.edf",
+      "sha256": "5f519c4a10d3e18c4be0eb840be7be1022471594c46c451c3614712896feb669",
+      "subject": 48,
+      "windows": 127
+    },
+    {
+      "file": "data\\S048\\S048R10.edf",
+      "name": "S048R10.edf",
+      "sha256": "cb8c1bb4774306aacc0e3211444f9470dd0b89d73f5422b4b5c63450b495063d",
+      "subject": 48,
+      "windows": 127
+    },
+    {
+      "file": "data\\S048\\S048R12.edf",
+      "name": "S048R12.edf",
+      "sha256": "9dbd643ce614d3b1c9e07190375fb04222e065c057d468f36b1141572e1490b2",
+      "subject": 48,
+      "windows": 127
+    },
+    {
+      "file": "data\\S048\\S048R14.edf",
+      "name": "S048R14.edf",
+      "sha256": "234b83adaeb3c24523dc12a3c74a5271887cbc85ebd770095644dd373c27329b",
+      "subject": 48,
+      "windows": 127
+    },
+    {
+      "file": "data\\S049\\S049R04.edf",
+      "name": "S049R04.edf",
+      "sha256": "a481efa8e833cdc64e9f0a3a5c082ac1765462d4f134beb46a3439acb40323f8",
+      "subject": 49,
+      "windows": 127
+    },
+    {
+      "file": "data\\S049\\S049R06.edf",
+      "name": "S049R06.edf",
+      "sha256": "0d6e568a62a15ada1889fbced43069e0c2d5ca1dbb5fede5484a954af40bd079",
+      "subject": 49,
+      "windows": 127
+    },
+    {
+      "file": "data\\S049\\S049R08.edf",
+      "name": "S049R08.edf",
+      "sha256": "449bc4afe04a06d018e6a4385144253bdbea91334af3be4f59165883be2c46a5",
+      "subject": 49,
+      "windows": 127
+    },
+    {
+      "file": "data\\S049\\S049R10.edf",
+      "name": "S049R10.edf",
+      "sha256": "901196f4f5fd3d9cfec28a04d581bb0e91b43bd6c1815655f112755f7536efed",
+      "subject": 49,
+      "windows": 127
+    },
+    {
+      "file": "data\\S049\\S049R12.edf",
+      "name": "S049R12.edf",
+      "sha256": "37ac2679e0f9b35f879dd80255dad13f27fda1950a5182eddcee5cab8dc6e8ef",
+      "subject": 49,
+      "windows": 127
+    },
+    {
+      "file": "data\\S049\\S049R14.edf",
+      "name": "S049R14.edf",
+      "sha256": "22d3b7e7e6efeae214e237437447f3928214f5d174413f03a113613bb8840771",
+      "subject": 49,
+      "windows": 127
+    },
+    {
+      "file": "data\\S050\\S050R04.edf",
+      "name": "S050R04.edf",
+      "sha256": "d2068d794befef727cb907835cf04cbc357e16ef90766ca22917dd4b4649df85",
+      "subject": 50,
+      "windows": 127
+    },
+    {
+      "file": "data\\S050\\S050R06.edf",
+      "name": "S050R06.edf",
+      "sha256": "4b0d2ba3215359fe1b2a963c8ba0c94e0b10c08f33a0eb1c1da0e3bcb8c2617e",
+      "subject": 50,
+      "windows": 127
+    },
+    {
+      "file": "data\\S050\\S050R08.edf",
+      "name": "S050R08.edf",
+      "sha256": "211a70a072988cc85fbab6e28b0e0550c18d22225dda82a9471a980447eafcf9",
+      "subject": 50,
+      "windows": 127
+    },
+    {
+      "file": "data\\S050\\S050R10.edf",
+      "name": "S050R10.edf",
+      "sha256": "72174e570bfa31ece2dae5dad0ac8c242044784755bb9d6481a194a4a2b7e311",
+      "subject": 50,
+      "windows": 127
+    },
+    {
+      "file": "data\\S050\\S050R12.edf",
+      "name": "S050R12.edf",
+      "sha256": "ae1fa0a96ddbcf2f2e55f1df26fb90c4bfe439bf0bacb89c03579c0308ea1180",
+      "subject": 50,
+      "windows": 127
+    },
+    {
+      "file": "data\\S050\\S050R14.edf",
+      "name": "S050R14.edf",
+      "sha256": "4a11efcc5be7792041af8429b25cf7344e4c9c0adfa75d86bb06bbf8e870ff01",
+      "subject": 50,
+      "windows": 127
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "train": [
+    {
+      "file": "data\\S081\\S081R04.edf",
+      "name": "S081R04.edf",
+      "sha256": "abb5db7c9c42a09fe10644c0a071d8511b1a31b0014258e0b076cd9195b0ed2f",
+      "subject": 81,
+      "windows": 29
+    },
+    {
+      "file": "data\\S081\\S081R06.edf",
+      "name": "S081R06.edf",
+      "sha256": "726507264648754d688db166ebec9836b7be70025eebcbb8ede1ca9e47f74e53",
+      "subject": 81,
+      "windows": 29
+    }
+  ],
+  "val": [
+    {
+      "file": "data\\S081\\S081R12.edf",
+      "name": "S081R12.edf",
+      "sha256": "48e0a4562e2355a3737b412fc54259c7174269f5e6012448fed56253854950a8",
+      "subject": 81,
+      "windows": 127
+    },
+    {
+      "file": "data\\S081\\S081R14.edf",
+      "name": "S081R14.edf",
+      "sha256": "1ff930fd50f5b1710395ee4e4680ba050f01c776b3d6605609cf2446793159fd",
+      "subject": 81,
+      "windows": 127
+    }
+  ],
+  "test": [
+    {
+      "file": "data\\S081\\S081R08.edf",
+      "name": "S081R08.edf",
+      "sha256": "7faa1f739438962a64487e2132aabdc5c9528430a5f8e374f4b5a9106cc70fa6",
+      "subject": 81,
+      "windows": 127
+    },
+    {
+      "file": "data\\S081\\S081R10.edf",
+      "name": "S081R10.edf",
+      "sha256": "a8cf1995bc0c09a2a50bf889759ab4c1076735bf6a6144bd73a9ff3e845d885a",
+      "subject": 81,
+      "windows": 127
+    }
+  ]
+}

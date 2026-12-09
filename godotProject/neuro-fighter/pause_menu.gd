@@ -2,30 +2,38 @@ extends Control
 
 var endgame = false
 
-# Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	process_mode = Node.PROCESS_MODE_ALWAYS
+
 	SignalBus.enemy_defeated.connect(handle_win)
 	SignalBus.player_defeated.connect(handle_defeat)
+	ServerPoll.neuro_action.connect(handle_neuro_action)
 
-func handle_win() -> void: 
+func handle_win() -> void:
 	toggle_pause()
 	endgame = true
 	$RichTextLabel.text = "YOU WIN"
 
-func handle_defeat() -> void: 
+func handle_defeat() -> void:
 	toggle_pause()
 	endgame = true
 	$RichTextLabel.text = "YOU LOSE"
 
-func toggle_pause() -> void: 
-	get_tree().paused = not (get_tree().paused)
-	self.visible = not (self.visible)
-	
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	if Input.is_action_just_pressed("pause"):
-		if !endgame:
-			toggle_pause()
-		else: 
-			toggle_pause()
-			get_tree().reload_current_scene()
+func toggle_pause() -> void:
+	get_tree().paused = not get_tree().paused
+	self.visible = get_tree().paused
+
+func _input(event: InputEvent) -> void:
+	if event.is_action_pressed("pause"):
+		perform_pause()
+
+func handle_neuro_action(action: String) -> void:
+	if action == "pause":
+		perform_pause()
+
+func perform_pause() -> void:
+	if not endgame:
+		toggle_pause()
+	else:
+		get_tree().paused = false
+		get_tree().reload_current_scene()

@@ -1,0 +1,389 @@
+{
+  "accuracy": 0.33707025411061287,
+  "balanced_accuracy": 0.30654247134175544,
+  "macro_f1": 0.28860523613166367,
+  "confusion_matrix": [
+    [
+      1008,
+      399,
+      266,
+      451,
+      456
+    ],
+    [
+      156,
+      206,
+      100,
+      154,
+      96
+    ],
+    [
+      135,
+      141,
+      152,
+      133,
+      113
+    ],
+    [
+      92,
+      143,
+      111,
+      279,
+      90
+    ],
+    [
+      114,
+      155,
+      85,
+      158,
+      159
+    ]
+  ],
+  "selected": "ea",
+  "kind": "logcov",
+  "components": null,
+  "history": [
+    {
+      "mode": "raw",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.2752438931361098,
+      "val": 0.26669022425938593
+    },
+    {
+      "mode": "rest",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.29012225185773055,
+      "val": 0.2783810213634729
+    },
+    {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.3180086948261317,
+      "val": 0.2814026190128136
+    },
+    {
+      "mode": "ea",
+      "bands": [
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.2961690245919648,
+      "val": 0.2689748846311645
+    },
+    {
+      "mode": "raw",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.28927547748260896,
+      "val": 0.2554347487019601
+    },
+    {
+      "mode": "rest",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.30541371770648384,
+      "val": 0.24708279496686955
+    },
+    {
+      "mode": "rest",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "csp",
+      "components": 8,
+      "classifier": "lda",
+      "train": 0.3077378709998831,
+      "val": 0.259669764950157
+    },
+    {
+      "mode": "rest",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "csp",
+      "components": 12,
+      "classifier": "lda",
+      "train": 0.31241375230636487,
+      "val": 0.26037435804503745
+    },
+    {
+      "mode": "rest",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "csp",
+      "components": 16,
+      "classifier": "lda",
+      "train": 0.31328579500028486,
+      "val": 0.25600030137811103
+    },
+    {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "csp",
+      "components": 8,
+      "classifier": "lda",
+      "train": 0.32914807289530795,
+      "val": 0.2724016558715607
+    },
+    {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "csp",
+      "components": 12,
+      "classifier": "lda",
+      "train": 0.33762170980144973,
+      "val": 0.2769996737663869
+    },
+    {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "csp",
+      "components": 16,
+      "classifier": "lda",
+      "train": 0.3406343762088472,
+      "val": 0.2733331087646267
+    },
+    {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "kind": "csp",
+      "components": 4,
+      "classifier": "lda",
+      "train": 0.3187729451646937,
+      "val": 0.28419450384679923
+    },
+    {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "kind": "csp",
+      "components": 8,
+      "classifier": "lda",
+      "train": 0.3353450486994419,
+      "val": 0.272177059704156
+    },
+    {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "logcov",
+      "components": null,
+      "classifier": "lda",
+      "train": 0.38623234901454734,
+      "val": 0.28479051207491035
+    },
+    {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "logcov",
+      "components": null,
+      "classifier": "logistic-C0.001",
+      "train": 0.3848635215251003,
+      "val": 0.28324258511145917
+    },
+    {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "logcov",
+      "components": null,
+      "classifier": "logistic-C0.01",
+      "train": 0.385097973335027,
+      "val": 0.287487693447125
+    },
+    {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2
+      ],
+      "kind": "logcov",
+      "components": null,
+      "classifier": "logistic-C0.1",
+      "train": 0.38565514263294615,
+      "val": 0.2882447294826145
+    },
+    {
+      "mode": "ea",
+      "bands": [
+        3
+      ],
+      "kind": "logcov",
+      "components": null,
+      "classifier": "lda",
+      "train": 0.33434695802041353,
+      "val": 0.2878310871373607
+    },
+    {
+      "mode": "ea",
+      "bands": [
+        3
+      ],
+      "kind": "logcov",
+      "components": null,
+      "classifier": "logistic-C0.001",
+      "train": 0.33388560804557366,
+      "val": 0.2879470758513052
+    },
+    {
+      "mode": "ea",
+      "bands": [
+        3
+      ],
+      "kind": "logcov",
+      "components": null,
+      "classifier": "logistic-C0.01",
+      "train": 0.3343880669628244,
+      "val": 0.2884215173622886
+    },
+    {
+      "mode": "ea",
+      "bands": [
+        3
+      ],
+      "kind": "logcov",
+      "components": null,
+      "classifier": "logistic-C0.1",
+      "train": 0.33393894909554067,
+      "val": 0.28802321158919675
+    },
+    {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "kind": "logcov",
+      "components": null,
+      "classifier": "lda",
+      "train": 0.4048217197585796,
+      "val": 0.2936735453615642
+    },
+    {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "kind": "logcov",
+      "components": null,
+      "classifier": "logistic-C0.001",
+      "train": 0.39891924234231196,
+      "val": 0.2932122492008732
+    },
+    {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "kind": "logcov",
+      "components": null,
+      "classifier": "logistic-C0.01",
+      "train": 0.40756459075820095,
+      "val": 0.29177634805423847
+    },
+    {
+      "mode": "ea",
+      "bands": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "kind": "logcov",
+      "components": null,
+      "classifier": "logistic-C0.1",
+      "train": 0.40796292389498606,
+      "val": 0.29383635333261704
+    }
+  ],
+  "test_windows": 5352,
+  "bands": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "classifier": "logistic-C0.1",
+  "personal_subject": null,
+  "validation_balanced_accuracy": 0.29383635333261704,
+  "elapsed_seconds": 54.3,
+  "note": "Initial rest excluded; fully labeled windows only. Personal mode uses held-out runs of selected subject, not unseen subjects."
+}
