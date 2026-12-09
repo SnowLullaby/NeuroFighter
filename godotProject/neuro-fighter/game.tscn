@@ -1,0 +1,143 @@
+[gd_scene format=3 uid="uid://sf7ggsluaq7c"]
+
+[ext_resource type="PackedScene" uid="uid://cv24dbmb3u2si" path="res://Characher.tscn" id="1_80nbo"]
+[ext_resource type="Script" uid="uid://d2wbekrekf1rg" path="res://game.gd" id="1_fc0e3"]
+[ext_resource type="PackedScene" uid="uid://ruppr8f2mwrn" path="res://Enemy.tscn" id="2_e2o6t"]
+[ext_resource type="Texture2D" uid="uid://b22w2rdnka2pw" path="res://assets/backgr.jpg" id="3_feb5d"]
+[ext_resource type="Script" uid="uid://bcln6unrqfndd" path="res://pause_menu.gd" id="5_7jktm"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7jktm"]
+bg_color = Color(0.14406255, 0.14406255, 0.14406249, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.8431838, 0.8431839, 0.84318364, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fc0e3"]
+bg_color = Color(1, 0.3176127, 0.43787536, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ryrav"]
+bg_color = Color(0.14406255, 0.14406255, 0.14406249, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.8431838, 0.8431839, 0.84318364, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_eow3j"]
+bg_color = Color(0.1878137, 0.7490701, 0.41011858, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 10
+
+[node name="Game" type="Node2D" unique_id=1929790805 node_paths=PackedStringArray("player_bar", "enemy_bar", "pause_menu")]
+script = ExtResource("1_fc0e3")
+player_bar = NodePath("UI LAYER/PlayerBar")
+enemy_bar = NodePath("UI LAYER/EnemyBar")
+pause_menu = NodePath("UI LAYER/PauseMenu")
+
+[node name="Character" parent="." unique_id=1603846938 instance=ExtResource("1_80nbo")]
+z_index = 1
+
+[node name="Enemy" parent="." unique_id=61962005 instance=ExtResource("2_e2o6t")]
+position = Vector2(640, 309.2)
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1604333169]
+z_index = -5
+position = Vector2(636, 362)
+scale = Vector2(1.071875, 1.0861111)
+texture = ExtResource("3_feb5d")
+
+[node name="UI LAYER" type="CanvasLayer" parent="." unique_id=1138830462]
+
+[node name="PauseMenu" type="Control" parent="UI LAYER" unique_id=698647643]
+process_mode = 3
+visible = false
+z_index = 5
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("5_7jktm")
+
+[node name="ColorRect" type="ColorRect" parent="UI LAYER/PauseMenu" unique_id=276746142]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -100.0
+offset_top = -50.0
+offset_right = 100.0
+offset_bottom = 50.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.2, 0.4392157, 0.6745098, 0.7176471)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="UI LAYER/PauseMenu" unique_id=2005424054]
+layout_mode = 0
+offset_left = -98.0
+offset_top = -51.0
+offset_right = 100.0
+offset_bottom = 50.0
+theme_override_font_sizes/normal_font_size = 23
+text = "GAME PAUSED"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EnemyBar" type="ProgressBar" parent="UI LAYER" unique_id=988969430]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -313.0
+offset_top = 32.0
+offset_right = 313.0
+offset_bottom = 59.0
+grow_horizontal = 2
+theme_override_styles/background = SubResource("StyleBoxFlat_7jktm")
+theme_override_styles/fill = SubResource("StyleBoxFlat_fc0e3")
+value = 100.0
+
+[node name="PlayerBar" type="ProgressBar" parent="UI LAYER" unique_id=2118288420]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -313.0
+offset_top = -64.0
+offset_right = 313.0
+offset_bottom = -37.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/background = SubResource("StyleBoxFlat_ryrav")
+theme_override_styles/fill = SubResource("StyleBoxFlat_eow3j")
+value = 100.0
