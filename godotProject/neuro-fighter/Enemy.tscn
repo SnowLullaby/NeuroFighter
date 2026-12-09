@@ -1,0 +1,278 @@
+[gd_scene format=3 uid="uid://ruppr8f2mwrn"]
+
+[ext_resource type="Script" uid="uid://dney3y57dgh74" path="res://enemy.gd" id="1_s7bn3"]
+[ext_resource type="Texture2D" uid="uid://bax5x8ilqhg0a" path="res://assets/dedus.png" id="1_tt7e2"]
+[ext_resource type="Texture2D" uid="uid://rfkiy4hlh2j0" path="res://assets/hand-punch-power-fight-strong-fist-strength-image-hand-fist-person-human-plant-finger-transparent-png-144959.png" id="3_2hac7"]
+
+[sub_resource type="Animation" id="Animation_qp131"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Fist_Right:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-0.24, 0.24)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Fist_Right:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [1.394518]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Fist_Right:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(137.365, 175.865)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Fist_Left:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-145.96, 173.415)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Fist_Left:rotation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-1.1641346]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Fist_Left:scale")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.24, 0.24)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Dedus_golova:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_6do27"]
+resource_name = "defeat"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Dedus_golova:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(2.3784146, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(30, 700)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Fist_Left:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(2.5491211, 1),
+"update": 0,
+"values": [Vector2(-145.96, 173.415), Vector2(-200, 700)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Fist_Right:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(2.297397, 1),
+"update": 0,
+"values": [Vector2(137.365, 175.865), Vector2(340, 700)]
+}
+
+[sub_resource type="Animation" id="Animation_2hac7"]
+resource_name = "punch_left"
+length = 0.39999999999999997
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Fist_Left:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.13333334, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(-145.96, 173.415), Vector2(-71.805, 173.415), Vector2(-145.96, 173.415)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Fist_Left:rotation")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.13333334, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [-1.1641346, -0.28274333882308117, -1.1641346]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Fist_Left:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.13333334, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0.24, 0.24), Vector2(0.52, 0.52), Vector2(0.24, 0.24)]
+}
+tracks/3/type = "method"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath(".")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.13333334),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"attack_player"
+}]
+}
+
+[sub_resource type="Animation" id="Animation_e6d4v"]
+resource_name = "punch_right"
+length = 0.39999999999999997
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Fist_Right:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.13333334, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(137.365, 175.865), Vector2(100.86, 160.21), Vector2(137.365, 175.865)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Fist_Right:rotation")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.13333334, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [1.394518, 0.29321531433504755, 1.394518]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Fist_Right:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.13333334, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(-0.24, 0.24), Vector2(-0.53, 0.53), Vector2(-0.24, 0.24)]
+}
+tracks/3/type = "method"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath(".")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.13333334),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"attack_player"
+}]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_qp131"]
+_data = {
+&"RESET": SubResource("Animation_qp131"),
+&"defeat": SubResource("Animation_6do27"),
+&"punch_left": SubResource("Animation_2hac7"),
+&"punch_right": SubResource("Animation_e6d4v")
+}
+
+[node name="Enemy" type="Node2D" unique_id=61962005 node_paths=PackedStringArray("head", "aciton_timer", "anim_player")]
+script = ExtResource("1_s7bn3")
+head = NodePath("Dedus_golova")
+aciton_timer = NodePath("ActionTimer")
+anim_player = NodePath("AnimationPlayer")
+
+[node name="Dedus_golova" type="Sprite2D" parent="." unique_id=1286098627]
+modulate = Color(1, 1, 0.8, 1)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("1_tt7e2")
+
+[node name="Fist_Left" type="Sprite2D" parent="." unique_id=804388626]
+position = Vector2(-145.96, 173.415)
+rotation = -1.1641346
+scale = Vector2(0.24, 0.24)
+texture = ExtResource("3_2hac7")
+
+[node name="Fist_Right" type="Sprite2D" parent="." unique_id=795565311]
+position = Vector2(137.365, 175.865)
+rotation = 1.394518
+scale = Vector2(-0.24, 0.24)
+texture = ExtResource("3_2hac7")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1897064958]
+libraries/ = SubResource("AnimationLibrary_qp131")
+
+[node name="ActionTimer" type="Timer" parent="." unique_id=1144334775]
+wait_time = 1.5
+autostart = true
